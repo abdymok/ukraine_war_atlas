@@ -12,7 +12,8 @@
     "Do not assume every death in the relevant attack wave occurred at the same venue.",
     "Compare each lead against the fatality ledger to identify missing incidents, missing settlements, and unresolved venue classifications.",
     "A declaration may commemorate several separate incidents over a date range. Expand the declaration into one incident candidate per attack date before comparing with ledger rows.",
-    "Use local mourning declarations to split multi-settlement and multi-incident totals into separate ledger records. The Kramatorsk community's 35 deaths on 8 October comprised three separate records across Kramatorsk and Bilenke."
+    "Use local mourning declarations to split multi-settlement and multi-incident totals into separate ledger records. The Kramatorsk community's 35 deaths on 8 October comprised three separate records across Kramatorsk and Bilenke.",
+    "When a mourning notice identifies victims by residence, keep residence separate from incident settlement. The Teplodar notice includes a victim from Biliaivka community, but the fatal incident occurred at an enterprise in Teplodar community."
   ],
   "leads": [
     {
@@ -487,6 +488,38 @@
         "https://chernigiv-rada.gov.ua/news/id-172755"
       ],
       "reconciliation_status": "matched existing incident; venue detail still requires source-level disaggregation"
+    },
+    {
+      "mourning_date": "2026-12-03",
+      "declaring_authorities_or_places": [
+        "Teplodar community"
+      ],
+      "attack_dates_referenced": [
+        "2026-12-02"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Teplodar",
+          "incident_date": "2026-12-02",
+          "venue": "Private enterprise in Teplodar community; exact enterprise name not identified in the public reports reviewed",
+          "reported_deaths_at_incident": 3,
+          "fatality_context": "Three civilian men aged 36, 61 and 66 died. The third victim died in hospital after the initial report of two deaths and one injured person. The Teplodar community notice names the victims and notes that one was a resident of Biliaivka community. The deaths occurred at the enterprise attack, not at their home settlements.",
+          "ledger_status": "no matching Teplodar or Odesa-region enterprise incident found in canonical 238-record ledger extract; high-priority potential omission",
+          "priority": "high potential omission",
+          "sources": [
+            "https://trada.gov.ua/?p=91205",
+            "https://www.pravda.com.ua/news/2026/12/02/8065705/",
+            "https://www.ukrinform.ua/rubric-regions/4191066-kilkist-zagiblih-cerez-udar-rf-po-pidpriemstvu-na-odesini-zrosla-do-troh.html",
+            "https://interfax.com.ua/news/general/1246240.html",
+            "https://lb.ua/society/2026/12/02/785383_odeschini_rosiyskiy_udar.html"
+          ],
+          "important_caveat": "Do not split the deaths between Teplodar and Biliaivka by residence. The attack location is the enterprise in Teplodar community. Check the ledger scope rules and the underlying primary Odesa prosecutor statement before any addition."
+        }
+      ],
+      "source_urls": [
+        "https://trada.gov.ua/?p=91205"
+      ],
+      "reconciliation_status": "high-priority potential ledger omission; official community declaration plus Odesa regional authority and prosecutor reporting confirm three deaths"
     }
   ],
   "out_of_scope_or_contextual_hits": [
@@ -504,6 +537,7 @@
     }
   ],
   "next_reconciliation_targets": [
+    "Reconcile the three civilian deaths at a private enterprise in Teplodar community on 2 December. The mourning declaration and regional/prosecutor reporting confirm three deaths, but no matching incident appears in the canonical ledger extract.",
     "Reconcile the three confirmed civilian deaths in Pisochyn on 11 October against the canonical ledger. No matching incident record was found.",
     "Reconcile the one confirmed civilian death in Chernihiv on 21 October against the canonical ledger. No matching incident record was found.",
     "Check the October 21 Chernihiv repeat-strike source chain and determine whether this event was omitted from the ledger or already represented under a differently dated/clustered incident.",
