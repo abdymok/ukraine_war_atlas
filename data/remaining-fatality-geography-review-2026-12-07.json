@@ -14,7 +14,7 @@
     "branch": "prototype/layer-toggle-2026-12-07",
     "path": "data/settlement-crosswalk-audit-2026-12-07.json"
   },
-  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified. A place-name collision was caught during secondary-source review: the Donetsk-region Yasna Polyana death is in Kramatorsk Raion, not the same-name settlement in Volnovakha Raion. The KATOTTH reference was corrected to UA14120090090054475. Near Maslii is no longer treated as an administrative conflict. Source reporting identifies the road attack as near Maslii in Derhachi community, Kharkiv district. Its settlement point is used only as a near-location reference; the impact point remains unknown. Four additional near-location records now use named settlement reference points: near Bezruky, on the Myronivka–Dovzhyk road, near Sadove, and near Maslii. One Stepaniivka death is provisionally associated with the Novodonetske-community settlement based on date-aligned regional reporting, but a same-name settlement in Ilyinivska community remains an alternative. These references are hollow and do not claim exact impact locations.",
+  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified. A place-name collision was caught during secondary-source review: the Donetsk-region Yasna Polyana death is in Kramatorsk Raion, not the same-name settlement in Volnovakha Raion. The KATOTTH reference was corrected to UA14120090090054475. Near Maslii is no longer treated as an administrative conflict. Source reporting identifies the road attack as near Maslii in Derhachi community, Kharkiv district. Its settlement point is used only as a near-location reference; the impact point remains unknown. Four additional near-location records now use named settlement reference points: near Bezruky, on the Myronivka–Dovzhyk road, near Sadove, and near Maslii. One Stepaniivka death is provisionally associated with the Novodonetske-community settlement based on date-aligned regional reporting, but a same-name settlement in Ilyinivska community remains an alternative. These references are hollow and do not claim exact impact locations. The former Zaporizhia city-and-district aggregate is now split across two supported references after Suspilne's 11:00 update on 21 November identified one death in Kushuhum and one in Zaporizhia city. The original two-death ledger record remains intact; only the map allocation is split.",
   "summary": {
     "total_deaths": 40,
     "source_audit_statuses": {
@@ -25,8 +25,9 @@
     "provisional_settlement_candidates": 3,
     "exact_settlement_identity_recovered": 3,
     "parent_reference_only": 1,
-    "unresolved": 2,
-    "near_settlement_reference": 5
+    "unresolved": 0,
+    "near_settlement_reference": 5,
+    "source_split_location_allocated": 2
   },
   "map_rules": {
     "one_dot_per_documented_death": true,
@@ -394,10 +395,43 @@
       "incident_description": "Russian attacks across Zaporizhia city and Zaporizhia district during the 24 hours before the Nov. 21 regional bulletin killed two people and injured 22. The regional report covered 489 strikes on 48 settlements and did not allocate the two deaths to individual locations or strikes; this record preserves that source-defined attack cluster.",
       "source_urls": [
         "https://www.pravda.com.ua/eng/news/2026/11/21/8063909/",
-        "https://en.lb.ua/news/2026/11/21/50858_two_killed_22_injured_shelling.html"
+        "https://en.lb.ua/news/2026/11/21/50858_two_killed_22_injured_shelling.html",
+        "https://suspilne.media/zaporizhzhia/1455707-vijska-rf-minuloi-dobi-zavdali-majze-490-udariv-po-48-naselenih-punktah-zaporizkoi-oblasti-e-zagibli-ta-poraneni/"
       ],
-      "status": "unresolved_regional_aggregate",
-      "basis": "Source-defined cluster covers Zaporizhia city and district and does not allocate two deaths to specific settlements"
+      "status": "source_split_location_allocated",
+      "basis": "An updated Suspilne report published on 21 November and updated at 11:00 explicitly allocates the two deaths: one man killed in Kushuhum by an FPV drone and one man killed in Zaporizhia city in a UAV strike on an enterprise and preschool. The earlier regional aggregate report did not include this allocation.",
+      "source_split_allocations": [
+        {
+          "documented_deaths": 1,
+          "settlement": "Kushuhum",
+          "pcode": "UA23060110010013081",
+          "coordinates_lon_lat": [
+            35.20981,
+            47.71671
+          ],
+          "precision": "settlement_reference",
+          "basis": "Suspilne's 11:00 update identifies a 59-year-old man killed in Kushuhum; KATOTTH confirms the settlement in Kushuhum community, Zaporizhia district.",
+          "source_urls": [
+            "https://suspilne.media/zaporizhzhia/1455707-vijska-rf-minuloi-dobi-zavdali-majze-490-udariv-po-48-naselenih-punktah-zaporizkoi-oblasti-e-zagibli-ta-poraneni/",
+            "https://decentralization.gov.ua/newgromada/3924",
+            "https://mapcarta.com/13752788"
+          ]
+        },
+        {
+          "documented_deaths": 1,
+          "settlement": "Zaporizhia",
+          "pcode": "UA2306007001",
+          "coordinates_lon_lat": [
+            35.16962,
+            47.853621
+          ],
+          "precision": "city_administrative_reference",
+          "basis": "The same Suspilne update identifies a 56-year-old man killed in Zaporizhia city in a UAV strike on an enterprise and preschool; use the OCHA COD-AB v05 ADM4 city reference.",
+          "source_urls": [
+            "https://suspilne.media/zaporizhzhia/1455707-vijska-rf-minuloi-dobi-zavdaly-majze-490-udariv-po-48-naselenih-punktah-zaporizkoi-oblasti-e-zagibli-ta-poraneni/"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DON-STEPANIIVKA-2026-11-21-CIVILIAN",
