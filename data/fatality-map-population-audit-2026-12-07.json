@@ -34,29 +34,29 @@
     "previously_unmatched_deaths": 12,
     "four_city_reference_cohort_deaths": 154,
     "additional_unique_settlement_deaths_added_to_map": 268,
-    "remaining_40_screened_deaths_point_plotted": 32,
-    "point_plotted_deaths": 454,
-    "not_point_plotted_deaths": 31,
+    "remaining_40_screened_deaths_point_plotted": 37,
+    "point_plotted_deaths": 459,
+    "not_point_plotted_deaths": 26,
     "not_point_plotted_breakdown": {
-      "community_or_parent_reference_only": 5,
-      "unresolved_settlement_or_regional_aggregate": 3,
+      "community_or_parent_reference_only": 1,
+      "unresolved_settlement_or_regional_aggregate": 2,
       "no_settlement_name": 23
     },
-    "hollow_reference_deaths": 3
+    "hollow_reference_deaths": 8
   },
   "reconciliation": {
     "named_settlement_deaths": "314 unique settlement candidates + 108 city-level references + 40 previously ambiguous/unmatched = 462",
     "four_city_cohort": "Kyiv 56 + Zaporizhia 52 + Dnipro 27 + Kharkiv 19 = 154",
     "unique_settlement_cohort": "314 total, including 46 Dnipro/Kharkiv deaths already in the four-city map; 268 additional deaths added",
-    "remaining_40": "26 strong settlement candidates + 2 provisional settlement candidates + 3 exact settlement identities recovered + 1 near-settlement reference + 5 parent-only + 3 unresolved = 40",
-    "total": "454 point-plotted + 31 not point-plotted = 485"
+    "remaining_40": "26 strong settlement candidates + 3 provisional settlement candidates + 3 exact settlement identities recovered + 5 near-settlement references + 1 parent-only + 2 unresolved = 40",
+    "total": "459 point-plotted + 26 not point-plotted = 485"
   },
   "placement_method": {
     "one_dot_per_documented_civilian_death": true,
     "city_level_references": "OCHA COD-AB v05 administrative reference points",
     "settlement_level_references": "KATOTTH settlement identities with OpenStreetMap or published settlement reference coordinates",
-    "provisional_and_near_references": "Hollow crimson dots",
-    "parent_only_and_unresolved": "Not point-plotted until suitable administrative geometry or further source evidence is available",
+    "provisional_and_near_references": "Three provisional settlement matches and five near-settlement references are shown as hollow crimson dots. They remain reference anchors, not incident-impact coordinates.",
+    "parent_only_and_unresolved": "One parent-only record and two unresolved records remain unpointed until suitable administrative geometry or further source evidence is available.",
     "no_settlement_name_group": "Retained as a separate unplaced group",
     "impact_coordinates": "No administrative or settlement reference point is presented as an exact incident-impact coordinate"
   },
