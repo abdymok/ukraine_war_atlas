@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 19,
-    "records_pending_date_source_review": 219,
+    "records_independently_reconciled_date": 27,
+    "records_pending_date_source_review": 211,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -1488,9 +1488,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-10",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrainska Pravda and Ukrinform both date the fatal drone strike to Oct. 10. The incident date is confirmed. The exact settlement remains unresolved because the sources say Pokrovske community, not explicitly the village of Pokrovske."
       },
       "location_audit": {
         "status": "community_named_settlement_not_confirmed",
@@ -1527,7 +1529,27 @@
       "review_flags": [
         "settlement_may_be_community_name_not_incident_village"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/10/8057359/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.ua/rubric-regions/4173032-na-dnipropetrovini-cerez-vorozu-ataku-zaginuv-hlopcik-se-dvoe-ditej-poraneni.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-10-RESIDENTIAL-GLIDE-BOMBS",
@@ -1743,9 +1765,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-12",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Kharkiv Regional Military Administration, Interfax and Suspilne confirm the residential-building strike occurred on the evening of Oct. 12. The fourth body was recovered on Oct. 13, but the incident date remains Oct. 12."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -1773,7 +1797,27 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Interfax-Ukraine",
+          "url": "https://en.interfax.com.ua/news/general/1219028.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Kharkiv Regional Military Administration",
+          "url": "https://kharkivoda.gov.ua/news/137561",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-12-RESIDENTIAL-DRONE",
@@ -1826,9 +1870,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-12",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrainska Pravda and Kyiv City Prosecutor's Office identify the two deaths in the Darnytskyi district residential-building strike on Oct. 12. Event date and city district are confirmed."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -1837,7 +1883,27 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/12/8057686/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.net/amp/rubric-ato/4173748-death-toll-rises-to-two-after-strike-on-25-storey-building-in-kyivs-darnytskyi-district.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KYI-KYIV-2026-10-13-EVENING-BALLISTIC",
@@ -1925,9 +1991,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-13",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attack occurred on the evening of Oct. 13. The third death was confirmed by the prosecutor and police on Oct. 14, but remains assigned to the Oct. 13 incident. Do not shift the incident date to the recovery/update date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -1936,7 +2004,27 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Kyiv City Prosecutor's Office",
+          "url": "https://t.me/kyiv_pro_office/11229",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Kyiv Police",
+          "url": "https://kyiv.npu.gov.ua/news/kilkist-zahyblykh-vnaslidok-vorozhoho-udaru-po-stolytsi-zbilshylasia-do-piaty-osib-politsiia-kyieva",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KIR-KROPYVNYTSKYI-2026-10-14-DRONE-ATTACK",
@@ -2119,9 +2207,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-14",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The Holosiivsky fatality is a separate strike in the overnight attack sequence, first reported by the mayor at 06:46 on Oct. 14 and later confirmed as two deaths by police. Keep this separate from the Desniansky residential strike on Oct. 13."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -2130,7 +2220,27 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Kyiv Police",
+          "url": "https://kyiv.npu.gov.ua/news/kilkist-zahyblykh-vnaslidok-vorozhoho-udaru-po-stolytsi-zbilshylasia-do-piaty-osib-politsiia-kyieva",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.net/amp/rubric-ato/4174310-combined-russian-attack-five-killed-36-injured-in-kyiv-since-last-evening.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-VOL-LUTSK-2026-10-14-DRONE-STRIKE",
@@ -2368,9 +2478,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-17",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "DSNS and local administration reports identify the private-sector strike at about 09:20 on Oct. 17 and confirm three deaths. The event date is Oct. 17. The current location.district value 'Private residential sector' is a venue description, not an administrative district. The administrative parent is Kramatorsk Raion."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -2390,15 +2502,38 @@
         "administrative_geography_candidate": {
           "settlement": "Sloviansk",
           "district": "Kramatorsk Raion",
-          "region": "Donetsk Oblast",
+          "region": "Donetsk region",
           "katottg_id": "UA14120210010032554",
-          "status": "unique_candidate_after_record_level_region_district_filter",
-          "note": "Matches or is consistent with the ledger district field."
-        }
+          "status": "source_and_official_geography_confirmed",
+          "note": "Current canonical district field 'Private residential sector' is a venue label, not an administrative district. Keep venue in incident description and use Kramatorsk Raion for administrative geography after editorial approval."
+        },
+        "review_note": "The current district field contains 'Private residential sector', which is not an administrative district. The attack site was the private residential sector of Sloviansk. Kramatorsk Raion is the administrative district. This is a field-semantics correction candidate."
       },
       "overlap_note": null,
-      "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "review_flags": [
+        "district_field_contains_venue_not_administrative_district"
+      ],
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "State Emergency Service of Ukraine",
+          "url": "https://t.me/dsns_telegram/78029",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Suspilne Donbas",
+          "url": "https://suspilne.media/donbas/1430075-okupanti-povtorno-atakuvali-slovansk-aviabombami-vidomo-pro-dvoh-zagiblih-ta-troh-poranenih/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-10-17-RESIDENTIAL-AIRSTRIKES",
@@ -2472,9 +2607,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-17",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The high-rise strike occurred at about 03:40 on Oct. 17. The final nine-death toll was confirmed after rescue work continued, but the incident date remains Oct. 17. OHCHR's 12-death figure is a citywide total reconciled as nine in this strike plus three in the separate private-sector strike."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -2502,7 +2639,27 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/17/8058460/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato/4176644-seven-killed-in-sloviansk-as-rescue-workers-spend-five-days-clearing-rubble.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP",
@@ -2590,9 +2747,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-17",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The two Korabelnyi-district strikes occurred on Oct. 17. One man was killed at the scene and another died in hospital on Oct. 18 from injuries sustained in the same attack. Keep both deaths under the Oct. 17 incident date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -2620,7 +2779,27 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/17/8058453/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "MOST",
+          "url": "https://most.ks.ua/en/news/url/u-likarni-pomer-cholovik-travmovanij-aviaudarom-po-korabelnomu-rajonu/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE",
