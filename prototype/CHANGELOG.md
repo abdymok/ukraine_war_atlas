@@ -1,0 +1,18 @@
+# Prototype change log
+
+## 2026-12-07
+
+Created branch `prototype/oct-dec-2026-blood-map-2026-12-07` from the atlas repository's `main`.
+
+Added:
+- `prototype/oct-dec-2026-blood-map.html` — responsive Leaflet map, October–December timeline, cumulative red/yellow marks, Kyiv heart, legend, counts and evidence popups.
+- `prototype/data/december-geography-preview-2026-12-07.jsonl` — separate, prototype-only December crosswalk using explicit text matches to existing reviewed OCHA reference points.
+- `prototype/README.md` — data sources, precision rules, coverage, validation and preview instructions.
+
+Preserved:
+- The original atlas root `index.html`.
+- All original atlas files.
+- All register observation, geography and place files.
+- The existing register PR history.
+
+No register file was changed. No deployment was made. No merge or pull request was created for this prototype branch.
