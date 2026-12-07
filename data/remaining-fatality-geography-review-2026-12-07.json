@@ -14,7 +14,7 @@
     "branch": "prototype/layer-toggle-2026-12-07",
     "path": "data/settlement-crosswalk-audit-2026-12-07.json"
   },
-  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified. A place-name collision was caught during secondary-source review: the Donetsk-region Yasna Polyana death is in Kramatorsk Raion, not the same-name settlement in Volnovakha Raion. The KATOTTH reference was corrected to UA14120090090054475. Near Maslii is no longer treated as an administrative conflict. Source reporting identifies the road attack as near Maslii in Derhachi community, Kharkiv district. Its settlement point is used only as a near-location reference; the impact point remains unknown. Four additional near-location records now use named settlement reference points: near Bezruky, on the Myronivka–Dovzhyk road, near Sadove, and near Maslii. One Stepaniivka death is provisionally associated with the Novodonetske-community settlement based on date-aligned regional reporting, but a same-name settlement in Ilyinivska community remains an alternative. These references are hollow and do not claim exact impact locations. The former Zaporizhia city-and-district aggregate is now split across two supported references after Suspilne's 11:00 update on 21 November identified one death in Kushuhum and one in Zaporizhia city. The original two-death ledger record remains intact; only the map allocation is split.",
+  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified. A place-name collision was caught during secondary-source review: the Donetsk-region Yasna Polyana death is in Kramatorsk Raion, not the same-name settlement in Volnovakha Raion. The KATOTTH reference was corrected to UA14120090090054475. Near Maslii is no longer treated as an administrative conflict. Source reporting identifies the road attack as near Maslii in Derhachi community, Kharkiv district. Its settlement point is used only as a near-location reference; the impact point remains unknown. Four additional near-location records now use named settlement reference points: near Bezruky, on the Myronivka–Dovzhyk road, near Sadove, and near Maslii. One Stepaniivka death is provisionally associated with the Novodonetske-community settlement based on date-aligned regional reporting, but a same-name settlement in Ilyinivska community remains an alternative. These references are hollow and do not claim exact impact locations. The former Zaporizhia city-and-district aggregate is now split across two supported references after Suspilne's 11:00 update on 21 November identified one death in Kushuhum and one in Zaporizhia city. The original two-death ledger record remains intact; only the map allocation is split. The Krasnopillia community-only record now has a hollow community-level reference at the official administrative centre, Krasnopillia. The source still does not identify the settlement in which the strike occurred, so this is not treated as a settlement match.",
   "summary": {
     "total_deaths": 40,
     "source_audit_statuses": {
@@ -24,10 +24,11 @@
     "strong_settlement_candidates": 26,
     "provisional_settlement_candidates": 3,
     "exact_settlement_identity_recovered": 3,
-    "parent_reference_only": 1,
+    "parent_reference_only": 0,
     "unresolved": 0,
     "near_settlement_reference": 5,
-    "source_split_location_allocated": 2
+    "source_split_location_allocated": 2,
+    "community_reference": 1
   },
   "map_rules": {
     "one_dot_per_documented_death": true,
@@ -620,9 +621,19 @@
         "https://su.npu.gov.ua/news/odna-liudyna-zahynula-shche-odna-poranena-politsiia-dokumentuie-naslidky-vorozhykh-obstriliv-sumshchyny",
         "https://suspilne.media/sumy/1459125-zaginula-zinka-dvoe-ludej-travmovani-naslidki-rosijskih-obstriliv-sumsini/"
       ],
-      "status": "parent_reference_only",
-      "parent": "Krasnopillia community, Sumy region",
-      "basis": "Official police and regional reporting identify the community but do not identify the individual settlement"
+      "status": "community_reference_pending_ocha_polygon",
+      "parent": "Krasnopillia community, Sumy district",
+      "basis": "The official police and Suspilne sources identify only the Krasnopillia community, not the individual settlement. The official community listing identifies Krasnopillia as the community's administrative centre. The point is therefore a community administrative reference only, not a settlement-level or incident-impact location.",
+      "pcode": "UA59080090000092991",
+      "coordinates_lon_lat": [
+        35.2717,
+        50.7732
+      ],
+      "coordinate_source_urls": [
+        "https://decentralization.gov.ua/newgromada/4553",
+        "https://decentralization.gov.ua/newgromada/4553?page=2",
+        "https://en.wikipedia.org/wiki/Krasnopillia,_Sumy_Oblast"
+      ]
     },
     {
       "incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
