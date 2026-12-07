@@ -1,0 +1,837 @@
+{
+  "title": "Kyiv city and Kyiv Oblast residential venue screening",
+  "generated_on": "2026-12-07",
+  "status": "provisional_source_screen_review_only_not_production",
+  "branch": "prototype/layer-toggle-2026-12-07",
+  "source_files": {
+    "city_cohort": "abdymok/ukraine_war_atlast:data/facility-venue-review-2026-12-07.json",
+    "oblast_ledger": "abdymok/40:fatality-ledger/incidents.json@main"
+  },
+  "scope": "Four-city multi-fatality cohort entries for Kyiv City, plus all Kyiv Oblast fatality-ledger records currently classified under the Kyiv region. This is a venue-screening supplement and does not alter the canonical ledger.",
+  "classification_rules": [
+    "Residential venues include apartment buildings and private houses, but keep those subtypes separate.",
+    "A multi-site attack is not one venue. Assign deaths only where the source supports the relationship.",
+    "A nearby kindergarten, shop, road, hospital or other building is not the fatality venue unless deaths are attributed there.",
+    "Commercial premises such as supermarkets and shops are not residential buildings.",
+    "Emergency responders killed during a repeat strike at a fireground are recorded separately from deaths at the original residential site.",
+    "Where the source only names a district or settlement, do not invent a building type or exact address."
+  ],
+  "kyiv_city_multi_fatality_cohort": {
+    "incident_records": 14,
+    "documented_deaths": 41,
+    "records": [
+      {
+        "incident_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-07-ATTACK",
+        "date": "2026-10-07",
+        "settlement": "Kyiv",
+        "district": "Darnytsky district",
+        "deaths": 2,
+        "venue_classification": "not yet identified from the incident ledger",
+        "venue_status": "source_review_required",
+        "evidence": [
+          {
+            "publisher": "Ukrainska Pravda",
+            "url": "https://www.pravda.com.ua/eng/news/2026/10/07/8056913/",
+            "notes": "Ukrainska Pravda's article page gives an explicit byline timestamp of Oct. 7, 18:06 Kyiv time. The report's background identifies two people killed in the Darnytsky district during the overnight ballistic-missile attack."
+          },
+          {
+            "publisher": "Ukrinform, citing Kyiv Mayor Vitali Klitschko and Kyiv City Military Administration",
+            "url": "https://www.ukrinform.net/rubric-ato/4171757-missile-attack-on-kyiv-two-people-killed-damage-reported-in-several-districts.html",
+            "notes": "Reports two people killed in Darnytsky district in the overnight Oct. 7 attack and records the Kyiv City Military Administration updates."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-DESNIANSKY-2026-10-07-RESIDENTIAL-STRIKE",
+        "date": "2026-10-07",
+        "settlement": "Kyiv",
+        "district": "Desniansky district",
+        "deaths": 2,
+        "venue_classification": "not yet identified from the incident ledger",
+        "venue_status": "source_review_required",
+        "evidence": [
+          {
+            "publisher": "State Emergency Service of Ukraine",
+            "url": "https://t.me/dsns_telegram/76916",
+            "notes": "The DSNS Telegram post is dated Oct. 7. A contemporaneous Oct. 7 mirror reproduces the official post, and Interfax's 00:18 Oct. 8 report cites the same DSNS Telegram item. The original Telegram post's exact publication time is not independently established, so this remains date-only. This is the four-injured rescue update, not the later fatality confirmation."
+          },
+          {
+            "publisher": "State Emergency Service of Ukraine",
+            "url": "https://t.me/dsns_telegram/76920",
+            "notes": "Follow-up rescue update."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-10-08-SHOP-STRIKE",
+        "date": "2026-10-08",
+        "settlement": "Kyiv",
+        "district": "Solomiansky district",
+        "deaths": 3,
+        "venue_classification": "four-storey shop building",
+        "venue_status": "facility_type_supported_name_not_identified",
+        "evidence": [
+          {
+            "publisher": "Ukrainska Pravda, citing Kyiv Mayor Vitali Klitschko and Kyiv police",
+            "url": "https://www.pravda.com.ua/eng/news/2026/10/08/8057019/",
+            "notes": "Ukrainska Pravda's English and Ukrainian Oct. 8 archives list this report at 11:44 Kyiv time and mark it as updated. This is the archive-visible update time, not a verified original first-publication time. The report initially said two people were killed and was updated after police identified three victims."
+          },
+          {
+            "publisher": "Ukrinform, citing Kyiv police",
+            "url": "https://www.ukrinform.net/rubric-ato/4172407-russian-strike-on-kyiv-store-kills-three-injures-two.html",
+            "notes": "Later update confirms three killed in the shop strike, two men and one woman."
+          },
+          {
+            "publisher": "Interfax-Ukraine",
+            "url": "https://en.interfax.com.ua/news/general/1216340.html",
+            "notes": "Initial report of the drone hitting the four-storey shop building."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-12-RESIDENTIAL-DRONE",
+        "date": "2026-10-12",
+        "settlement": "Kyiv",
+        "district": "Darnytsky district",
+        "deaths": 2,
+        "venue_classification": "25-storey residential building",
+        "venue_status": "facility_type_supported_name_not_identified",
+        "evidence": [
+          {
+            "publisher": "Ukrainska Pravda, citing Kyiv Mayor Vitali Klitschko and Kyiv City Prosecutor's Office",
+            "url": "https://www.pravda.com.ua/eng/news/2026/10/12/8057686/",
+            "notes": "Reports two people killed in the Darnytsky district residential-building strike."
+          },
+          {
+            "publisher": "The Kyiv Independent",
+            "url": "https://kyivindependent.com/a-miracle-that-dad-didnt-die-today-russian-daytime-drone-attack-on-kyiv-injures-at-least-three/",
+            "notes": "Reports two people killed in the Oct. 12 drone attacks, including the Darnytsky residential strike."
+          },
+          {
+            "publisher": "Ukrinform, citing Kyiv City Prosecutor's Office",
+            "url": "https://www.ukrinform.net/amp/rubric-ato/4173748-death-toll-rises-to-two-after-strike-on-25-storey-building-in-kyivs-darnytskyi-district.html",
+            "notes": "Reports the prosecutor's confirmation of two deaths, including the body found in a car near the building; distinguishes the second confirmation from the earlier one-death report."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-2026-10-13-EVENING-BALLISTIC",
+        "date": "2026-10-13",
+        "settlement": "Kyiv",
+        "district": "Desniansky district",
+        "deaths": 3,
+        "venue_classification": "residential building",
+        "venue_status": "facility_type_supported_name_not_identified",
+        "evidence": [
+          {
+            "publisher": "Reuters, citing Kyiv Mayor Vitali Klitschko",
+            "url": "https://www.reuters.com/world/russian-missile-attack-kyiv-kills-one-2026-10-13/",
+            "notes": "Reuters' live report initially carried the one-death update; its current updated text reports two people killed and 21 injured. Its original publication timestamp precedes the second-body discovery and must not be treated as the time of the 1→2 revision. Klitschko's direct 22:30 Telegram update records discovery of the second body."
+          },
+          {
+            "publisher": "Interfax-Ukraine, citing Vitali Klitschko",
+            "url": "https://en.interfax.com.ua/news/general/1217542.html",
+            "notes": "Reports two people killed in the Oct. 13 ballistic attack."
+          },
+          {
+            "publisher": "Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/vitaliy_klitschko/7864",
+            "notes": "Direct Klitschko post at 20:56 on Oct. 13, reporting one person killed in the Desniansky residential building."
+          },
+          {
+            "publisher": "Kyiv City Prosecutor's Office",
+            "url": "https://t.me/kyiv_pro_office/11229",
+            "notes": "Official prosecutor update at 08:50 reports three women killed in the Desniansky residential building, revising the incident toll beyond the two deaths reported overnight."
+          },
+          {
+            "publisher": "Kyiv Police",
+            "url": "https://kyiv.npu.gov.ua/news/kilkist-zahyblykh-vnaslidok-vorozhoho-udaru-po-stolytsi-zbilshylasia-do-piaty-osib-politsiia-kyieva",
+            "notes": "Police confirms three women aged 35, 58 and 84 killed in the Desniansky residential building. The same citywide update separately reports two deaths in Holosiivsky district."
+          },
+          {
+            "publisher": "Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/vitaliy_klitschko/7871",
+            "notes": "Direct mayoral post at 22:30 says a second body was found in the damaged Desniansky district residential building, raising the incident toll from one to two."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-2026-10-14-OVERNIGHT-STRIKES",
+        "date": "2026-10-14",
+        "settlement": "Kyiv",
+        "district": "Holosiivsky district",
+        "deaths": 2,
+        "venue_classification": "non-residential building in Holosiivsky district",
+        "venue_status": "facility_type_supported_name_not_identified",
+        "evidence": [
+          {
+            "publisher": "Ukrainska Pravda, citing the State Emergency Service",
+            "url": "https://www.pravda.com.ua/eng/news/2026/10/14/8057896/",
+            "notes": "Ukrainska Pravda's 07:31 report, citing the State Emergency Service, specifies two bodies found in the Desniansky residential building and one person killed at a non-residential building in Holosiivsky district. The later 11:50 police update raises the Holosiivsky toll to two."
+          },
+          {
+            "publisher": "Ukrainian Red Cross Society",
+            "url": "https://redcross.org.ua/en/news/2026/10/163946/",
+            "notes": "Confirms three deaths: two in Desniansky district and one in Holosiivsky district."
+          },
+          {
+            "publisher": "Meduza, citing the State Emergency Service",
+            "url": "https://meduza.io/en/news/2026/10/14/russian-strike-on-kyiv-kills-three-injures-over-20-parts-of-city-lose-power",
+            "notes": "Meduza's 06:57 report, citing the State Emergency Service, specifies two deaths in the Desniansky residential building and one person killed in a separate non-residential building in Holosiivsky district."
+          },
+          {
+            "publisher": "Ukrinform, citing the Kyiv City Prosecutor's Office",
+            "url": "https://www.ukrinform.net/rubric-ato/4174182-russian-combined-attack-on-kyiv-kills-three-injures-27.html",
+            "notes": "Reports four deaths and 27 injured as of the prosecutor's 08:50 update: three women in Desniansky district and one person in Holosiivsky district. This was later revised by Kyiv Police to five deaths."
+          },
+          {
+            "publisher": "Kyiv Police",
+            "url": "https://kyiv.npu.gov.ua/news/kilkist-zahyblykh-vnaslidok-vorozhoho-udaru-po-stolytsi-zbilshylasia-do-piaty-osib-politsiia-kyieva",
+            "notes": "Official police update confirms five deaths: three women aged 35, 58 and 84 in Desniansky district and two people in Holosiivsky district."
+          },
+          {
+            "publisher": "Interfax-Ukraine, citing Kyiv Police",
+            "url": "https://en.interfax.com.ua/news/general/1219860.html",
+            "notes": "Reports five people killed and 36 injured in the overnight attack, citing Kyiv Police; specifies three deaths in Desniansky and two in Holosiivsky district."
+          },
+          {
+            "publisher": "Ukrinform, citing Kyiv Police",
+            "url": "https://www.ukrinform.net/amp/rubric-ato/4174310-combined-russian-attack-five-killed-36-injured-in-kyiv-since-last-evening.html",
+            "notes": "Reports five deaths and 36 injured, with three women killed in Desniansky district and two people in Holosiivsky district."
+          },
+          {
+            "publisher": "Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/vitaliy_klitschko/7874",
+            "notes": "At 06:46, the mayor reported one person killed in Holosiivsky district during the ongoing ballistic attack. This is separate from the two initial deaths and later third death in the Desniansky residential building."
+          }
+        ],
+        "classification_note": "This incident row accounts for two deaths in Holosiivsky district. The five-death citywide attack total is split across separate incident records."
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-10-21-DRONE-HIGHRISE",
+        "date": "2026-10-21",
+        "settlement": "Kyiv",
+        "district": "Sviatoshynsky district",
+        "deaths": 2,
+        "venue_classification": "24-storey residential building",
+        "venue_status": "facility_type_supported_name_not_identified",
+        "evidence": [
+          {
+            "publisher": "Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/vitaliy_klitschko/7929",
+            "notes": "The exact Klitschko Telegram post was forwarded by the Kyiv City Military Administration on Oct. 21. Ukrinform's contemporaneous Oct. 21 report describes the same 24-storey Sviatoshynsky district strike and attributes the initial building report to Klitschko. The original Telegram timezone is not established; date only. https://www.ukrinform.net/rubric-ato/4176528-highrise-apartment-building-hit-in-kyivs-sviatoshynskyi-district.html"
+          },
+          {
+            "publisher": "Kyiv City Administration, via Dniprovskyi District State Administration",
+            "url": "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-21-zhovtnia",
+            "notes": "Official city attack timeline records at 09:18 that two people were killed in Sviatoshynsky district in the morning attack and two were injured; the post links to Mayor Vitali Klitschko's Telegram update."
+          },
+          {
+            "publisher": "Kyiv City Health Department",
+            "url": "https://health.kyivcity.gov.ua/news/u-sviatoshynskomu-raioni-kyieva-vnaslidok-rankovoi-rosiiskoi-ataky-zahynuly-dvoie-liudei",
+            "notes": "Official health department report published at 10:44 confirms that two people were killed in the Oct. 21 morning attack in Sviatoshynsky district and two injured people were hospitalized."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-OBOLONSKY-2026-11-17-NONRESIDENTIAL-STRIKE",
+        "date": "2026-11-17",
+        "settlement": "Kyiv",
+        "district": "Obolonsky district",
+        "deaths": 2,
+        "venue_classification": "not yet identified from the incident ledger",
+        "venue_status": "source_review_required",
+        "evidence": [
+          {
+            "publisher": "Interfax-Ukraine, citing the Ministry of Internal Affairs",
+            "url": "https://en.interfax.com.ua/news/general/1237668.html",
+            "notes": "Reports two people killed and one injured in the Obolonsky district strike."
+          },
+          {
+            "publisher": "Ukrainska Pravda, citing the State Emergency Service of Kyiv",
+            "url": "https://www.pravda.com.ua/eng/news/2026/11/17/8063228/",
+            "notes": "Reports two killed and one injured; rescuers freed a person trapped under rubble."
+          },
+          {
+            "publisher": "Ukrinform, citing the State Emergency Service",
+            "url": "https://www.ukrinform.net/amp/rubric-ato/4185451-russian-attack-on-kyiv-kills-two-injures-one.html",
+            "notes": "Confirms two deaths and one injured in Obolonsky district."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-2026-11-20-BALLISTIC-ATTACK",
+        "date": "2026-11-20",
+        "settlement": "Kyiv",
+        "district": null,
+        "deaths": 7,
+        "venue_classification": "not yet identified from the incident ledger",
+        "venue_status": "source_review_required",
+        "evidence": [
+          {
+            "publisher": "Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/vitaliy_klitschko/8194",
+            "notes": "Direct Klitschko post at 07:27 on Nov. 20, reporting three deaths in the Kyiv attack."
+          },
+          {
+            "publisher": "Radio Free Europe/Radio Liberty, quoting Prime Minister Serhiy Koretsky",
+            "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318/lbl0lbi476072.html",
+            "notes": "Radio Free Europe/Radio Liberty's Nov. 20 live update quotes Koretsky's 10:32 statement, reporting six deaths in Kyiv and eight nationwide. The original invite-only Telegram link was removed and this public report is linked instead."
+          },
+          {
+            "publisher": "Interfax-Ukraine, citing Kyiv Mayor Vitali Klitschko",
+            "url": "https://en.interfax.com.ua/news/general/1239968.html",
+            "notes": "15:32 update raised the Kyiv death toll from six to seven."
+          },
+          {
+            "publisher": "Interfax-Ukraine, citing Prime Minister Serhiy Koretsky",
+            "url": "https://en.interfax.com.ua/news/general/1239720-amp.html",
+            "notes": "Reports Koretsky's 10:32 update: six people killed in Kyiv, eight killed and 28 injured nationwide."
+          },
+          {
+            "publisher": "Ukrainska Pravda, citing Prime Minister Serhiy Koretsky and Kyiv City Military Administration",
+            "url": "https://www.pravda.com.ua/eng/news/2026/11/20/8063766/index.amp",
+            "notes": "Reports six killed and 17 injured in Kyiv, and eight killed across Ukraine. Its update attributes the six-death Kyiv toll to the city military administration."
+          },
+          {
+            "publisher": "State Emergency Service of Ukraine",
+            "url": "https://t.me/dsns_telegram/81057",
+            "notes": "Official morning summary reports six people killed and 15 injured in Kyiv after the overnight attack."
+          },
+          {
+            "publisher": "Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/vitaliy_klitschko/8200",
+            "notes": "Direct mayoral update raises the Kyiv death toll to seven and reports 17 injured, 16 of them in hospital."
+          },
+          {
+            "publisher": "National Police of Ukraine",
+            "url": "https://t.me/UA_National_Police/82527",
+            "notes": "Official police update confirms seven people killed and 17 injured in Kyiv."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK",
+        "date": "2026-12-01",
+        "settlement": "Kyiv",
+        "district": null,
+        "deaths": 5,
+        "venue_classification": "multiple sites / not yet resolved",
+        "venue_status": "source_review_required",
+        "evidence": [
+          {
+            "publisher": "Ukrinform, citing Kyiv Mayor Vitali Klitschko",
+            "url": "https://www.ukrinform.net/rubric-ato/4190591-kyiv-attack-toll-rises-to-62-injured-five-killed.html",
+            "notes": "Reports five people killed in the Dec. 1 attack, citing Kyiv Mayor Vitali Klitschko. The mayor's later update raised the injury toll to 62; the death toll remained five."
+          },
+          {
+            "publisher": "Interfax-Ukraine, citing Kyiv Mayor Vitali Klitschko",
+            "url": "https://en.interfax.com.ua/news/general/1245299-amp.html",
+            "notes": "Reports that five deaths had been confirmed in the Dec. 1 attack, with 50 people injured at the time of publication."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
+        "date": "2026-12-02",
+        "settlement": "Kyiv",
+        "district": "Dniprovsky district",
+        "deaths": 3,
+        "venue_classification": "infrastructure facility",
+        "venue_status": "facility_type_supported_name_not_identified",
+        "evidence": [
+          {
+            "publisher": "Kyiv City State Administration, relaying Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/KyivCityOfficial/23202",
+            "notes": "Official post reports a UAV strike on an infrastructure facility in Dniprovsky district, with three people killed and five injured."
+          },
+          {
+            "publisher": "Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/vitaliy_klitschko/8308",
+            "notes": "Direct mayoral post recovered. Klitschko reported three people killed and five injured at an infrastructure facility in Dniprovsky district."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-ROADWAY-DEBRIS-STRIKE",
+        "date": "2026-12-02",
+        "settlement": "Kyiv",
+        "district": "Holosiivsky district",
+        "deaths": 2,
+        "venue_classification": "roadway and non-residential building",
+        "venue_status": "facility_type_supported_name_not_identified",
+        "evidence": [
+          {
+            "publisher": "Kyiv City State Administration, relaying Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/KyivCityOfficial/23212",
+            "notes": "Direct Kyiv City Administration post recovered. It relays Klitschko's report of two deaths and two injuries after debris caused fires in cars and a non-residential building in Holosiivsky district."
+          },
+          {
+            "publisher": "Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/vitaliy_klitschko/8316",
+            "notes": "Direct mayoral post recovered. Klitschko reported debris on a roadway in Holosiivsky district, two people found dead and two injured."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE",
+        "date": "2026-12-03",
+        "settlement": "Kyiv",
+        "district": "Obolon district",
+        "deaths": 4,
+        "venue_classification": "shopping centre",
+        "venue_status": "venue_explicitly_identified",
+        "evidence": [
+          {
+            "publisher": "Kyiv City Military Administration",
+            "url": "https://t.me/VA_Kyiv/23162",
+            "notes": "Direct Kyiv City Military Administration post. Telegram post 23162 falls between KMVA posts 23155 (Dec. 3, 08:47 Kyiv time) and 23181 (Dec. 3, 12:29 Kyiv time), establishing the publication date as Dec. 3. The exact post time could not be recovered from the accessible public preview, so date-only precision is retained. The post reports four people killed in the morning attack and fire and destruction at a shopping centre in Obolon."
+          },
+          {
+            "publisher": "Vitali Klitschko, Mayor of Kyiv",
+            "url": "https://t.me/vitaliy_klitschko/8324",
+            "notes": "At 08:56, Klitschko reported that the roof of a shopping centre in Obolon had been hit, the building damaged and set alight, and the bodies of three people found inside. KMVA separately identified the shopping centre as Oasis."
+          },
+          {
+            "publisher": "Vitali Klitschko, Mayor of Kyiv",
+            "url": "https://t.me/vitaliy_klitschko/8325",
+            "notes": "At 09:14, Klitschko reported that four people had been killed at the Obolon shopping centre. He also said there were injured people and medics were providing assistance. This revises the Oasis toll from three to four."
+          }
+        ],
+        "classification_note": null
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK",
+        "date": "2026-12-04",
+        "settlement": "Kyiv",
+        "district": null,
+        "deaths": 2,
+        "venue_classification": "private house",
+        "venue_status": "facility_type_supported_name_not_identified",
+        "evidence": [
+          {
+            "publisher": "Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/vitaliy_klitschko/8364",
+            "notes": "Mayor's post reports that a body was found under the rubble of a damaged private house in Dniprovsky district. Date-only publication precision is used."
+          },
+          {
+            "publisher": "Kyiv City Military Administration",
+            "url": "https://t.me/VA_Kyiv/23228",
+            "notes": "KMVA reports two people killed in the Dec. 4 evening attack. The post's exact publication time is not established here."
+          },
+          {
+            "publisher": "Kyiv Mayor Vitali Klitschko",
+            "url": "https://t.me/vitaliy_klitschko/8369",
+            "notes": "Mayor's later update reports 12 injured in the capital after the evening attacks. Date-only publication precision is used."
+          },
+          {
+            "publisher": "Ukrinform, citing Kyiv Mayor Vitali Klitschko and KMVA",
+            "url": "https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html",
+            "notes": "Ukrinform's article page shows an update at 23:01 Kyiv time. It reports two killed and 12 injured, citing Klitschko and KMVA. The timestamp applies to the article, not to the underlying Telegram posts."
+          }
+        ],
+        "classification_note": "Mayor's source notes locate the fatality under rubble of a private house in Dniprovsky district."
+      }
+    ]
+  },
+  "kyiv_oblast_fatality_ledger_screen": {
+    "incident_records": 11,
+    "documented_deaths": 25,
+    "records": [
+      {
+        "incident_id": "UA-KYI-HOTIV-2026-11-03-PRIVATE-HOUSE",
+        "date": "2026-11-03",
+        "settlement": "Hotiv",
+        "district": "Obukhiv district",
+        "deaths": 1,
+        "scope_classification": "civilian",
+        "venue_classification": "private_house",
+        "venue_status": "residential_venue_supported",
+        "classification_note": "Official regional report and Ukrinform identify a house strike.",
+        "evidence": [
+          {
+            "publisher": "Kyiv Regional Military Administration",
+            "url": "https://koda.gov.ua/vnaslidok-udaru-rosijskogo-drona-v-obuhivskomu-rajoni-zagynula-14-richna-dytyna/",
+            "notes": "Official regional report confirms the 14-year-old child's death."
+          },
+          {
+            "publisher": "Ukrinform",
+            "url": "https://www.ukrinform.net/rubric-ato/4180942-russian-drone-hits-house-in-kyiv-region-14yearold-child-killed.html",
+            "notes": "Reports the 14-year-old killed in the Hotiv house strike."
+          }
+        ]
+      },
+      {
+        "incident_id": "UA-KYI-BROVARY-DISTRICT-2026-11-06-OVERNIGHT",
+        "date": "2026-11-06",
+        "settlement": null,
+        "district": "Brovary district",
+        "deaths": 1,
+        "scope_classification": "civilian",
+        "venue_classification": "not_resolved_from_current_ledger_sources",
+        "venue_status": "needs_source_review",
+        "classification_note": null,
+        "evidence": [
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3082",
+            "notes": "Official update reports the delayed hospital death from the previous evening's attack."
+          },
+          {
+            "publisher": "Ukrinform",
+            "url": "https://www.ukrinform.net/rubric-ato/4182373-massive-russian-attack-energy-facilities-damaged-in-two-districts-of-kyiv-region.html",
+            "notes": "Reports the man died in hospital after being seriously wounded the previous evening."
+          }
+        ]
+      },
+      {
+        "incident_id": "UA-KYI-VYSHHOROD-DISTRICT-2026-11-09-RESIDENTIAL",
+        "date": "2026-11-09",
+        "settlement": null,
+        "district": "Vyshhorod district",
+        "deaths": 1,
+        "scope_classification": "civilian",
+        "venue_classification": "not_resolved_from_current_ledger_sources",
+        "venue_status": "needs_source_review",
+        "classification_note": null,
+        "evidence": [
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3085",
+            "notes": "Ukrinform's Nov. 9 report directly attributes the fatality in Vyshhorod district to the Kyiv Regional Military Administration head's Telegram update. The ledger's direct Tkachenko post 3085 is the official update identified in the source notes. The article timestamp is not transferred; date only. https://www.ukrinform.net/rubric-ato/4182969-woman-killed-in-russian-attack-in-kyiv-regions-vyshhorod-district.html"
+          },
+          {
+            "publisher": "Ukrinform",
+            "url": "https://www.ukrinform.net/rubric-ato/4182969-woman-killed-in-russian-attack-in-kyiv-regions-vyshhorod-district.html",
+            "notes": "Reports the 82-year-old woman killed in the attack."
+          },
+          {
+            "publisher": "Ukrainska Pravda",
+            "url": "https://www.pravda.com.ua/eng/news/2026/11/09/8061956/",
+            "notes": "Corroborates one death and two injured."
+          }
+        ]
+      },
+      {
+        "incident_id": "UA-KYI-YAHOTYN-2026-11-11-INITIAL-DRONE-STRIKE",
+        "date": "2026-11-11",
+        "settlement": "Yahotyn",
+        "district": "Boryspil district",
+        "deaths": 1,
+        "scope_classification": "civilian",
+        "venue_classification": "not_resolved_from_current_ledger_sources",
+        "venue_status": "needs_source_review",
+        "classification_note": null,
+        "evidence": [
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3088",
+            "notes": "Official report of one person killed in the initial Yahotyn attack."
+          },
+          {
+            "publisher": "Ukrainska Pravda",
+            "url": "https://www.pravda.com.ua/eng/news/2026/11/11/8062380/",
+            "notes": "Reports one person killed in the initial attack on Yahotyn."
+          }
+        ]
+      },
+      {
+        "incident_id": "UA-KYI-YAHOTYN-2026-11-11-REPEAT-STRIKE-RESCUERS",
+        "date": "2026-11-11",
+        "settlement": "Yahotyn",
+        "district": "Boryspil district",
+        "deaths": 2,
+        "scope_classification": "civilian",
+        "venue_classification": "fireground_repeat_strike_emergency_responders",
+        "venue_status": "non_residential_emergency_response_site",
+        "classification_note": "Two emergency responders killed during a repeat strike while extinguishing a fire. Keep distinct from civilian residential-site deaths.",
+        "evidence": [
+          {
+            "publisher": "State Emergency Service of Ukraine, Kyiv region",
+            "url": "https://t.me/dsns_kyiv_region/20355",
+            "notes": "LB.ua's Nov. 11 report at 22:14 attributes the deaths of two rescuers during the repeat Yahotyn strike to the State Emergency Service's Telegram report. The ledger's DSNS post 20355 is the official update identified in the source notes. The article timestamp is not transferred; date only. https://en.lb.ua/news/2026/11/11/49392_two_state_emergency_service.html"
+          },
+          {
+            "publisher": "Suspilne Kyiv",
+            "url": "https://suspilne.media/kyiv/1450797-vnaslidok-povtornih-rosijskih-udariv-pid-cas-likvidacii-pozezi-v-agotini-zaginulo-dvoe-ratuvalnikiv/",
+            "notes": "Reports two rescuers killed by the repeat strike during firefighting."
+          },
+          {
+            "publisher": "LB.ua",
+            "url": "https://en.lb.ua/news/2026/11/11/49392_two_state_emergency_service.html",
+            "notes": "Identifies the two rescuers and confirms they were killed in the second wave of strikes."
+          }
+        ]
+      },
+      {
+        "incident_id": "UA-KYI-HORENYCHI-2026-11-19-DRONE-HOUSE",
+        "date": "2026-11-19",
+        "settlement": "Horenychi",
+        "district": "Bucha district",
+        "deaths": 1,
+        "scope_classification": "civilian",
+        "venue_classification": "private_house",
+        "venue_status": "residential_venue_supported",
+        "classification_note": "Community head states drone struck a private house.",
+        "evidence": [
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3115",
+            "notes": "The direct Tkachenko Telegram report 3115 concerns the woman killed under rubble in Horenychi on Nov. 19. The Bilohorod community head's Nov. 19 statement independently dates the same official report. Date only. https://anton-ovsienko.com/en/news/trahediia-u-horenychakh-vnaslidok-vluchannia-vorozhoho-bpla-zahynula-meshkanka-hromady"
+          },
+          {
+            "publisher": "Bilohorodka community head Anton Ovsiyenko",
+            "url": "https://anton-ovsienko.com/news/trahediia-u-horenychakh-vnaslidok-vluchannia-voroho-bpla-zahynula-meshkanka-hromady",
+            "notes": "Direct statement on the community head's official website. Confirms a woman was killed when a Russian drone struck a private house in Horenychi; her husband was injured and their two children were in kindergarten."
+          },
+          {
+            "publisher": "LB.ua, citing Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://lb.ua/society/2026/11/19/782286_rosiyskiy_dron_zruynuvav_budinok.html",
+            "notes": "Reports a woman born in 1982 killed in a drone attack on a private house in Bucha district on Nov. 19, citing Tkachenko. The victim, event date and injured husband match the Horenychi community-head account."
+          },
+          {
+            "publisher": "Suspilne Kyiv, citing Bilohorodka community head Anton Ovsiyenko",
+            "url": "https://suspilne.media/kyiv/1456701-zaginula-u-vlasnomu-budinku-pid-cas-ataki-drona-u-gorenicah-poprosautsa-z-matiru-troh-ditej/",
+            "notes": "Follow-up report on the funeral of 44-year-old Liudmyla Dmytrenko. States she was killed on Nov. 19 when a Russian drone struck her family home in Horenychi and attributes the report to village head Anton Ovsiyenko."
+          }
+        ]
+      },
+      {
+        "incident_id": "UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE",
+        "date": "2026-11-22",
+        "settlement": null,
+        "district": "Bila Tserkva district",
+        "deaths": 1,
+        "scope_classification": "civilian",
+        "venue_classification": "private_house",
+        "venue_status": "residential_venue_supported",
+        "classification_note": "Regional administration statement says a house caught fire and a man was killed beneath rubble.",
+        "evidence": [
+          {
+            "publisher": "Ukrinform, citing Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://www.ukrinform.net/amp/rubric-ato/4187458-man-killed-in-russian-attack-in-bila-tserkva-district.html",
+            "notes": "Reports one man killed in the Nov. 22 attack and distinguishes the separate Nov. 25 fatality."
+          },
+          {
+            "publisher": "Radio Free Europe/Radio Liberty, citing Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://www.radiosvoboda.org/a/33903588.html",
+            "notes": "Reports one man killed in the Nov. 22 attack in Bila Tserkva district and four injured. Distinguishes the Nov. 22 district fatality from the separate Nov. 25 attack in Bila Tserkva."
+          }
+        ]
+      },
+      {
+        "incident_id": "UA-KYI-DYMER-2026-11-22-RESIDENTIAL",
+        "date": "2026-11-22",
+        "settlement": "Dymer",
+        "district": "Vyshhorod district",
+        "deaths": 12,
+        "scope_classification": "civilian",
+        "venue_classification": "five_storey_residential_apartment_building",
+        "venue_status": "residential_venue_supported",
+        "classification_note": "Twelve deaths recorded after a drone strike collapsed apartments across the five floors. Nearby kindergarten and shop damage are separate sites.",
+        "evidence": [
+          {
+            "publisher": "State Emergency Service of Ukraine",
+            "url": "https://t.me/dsns_telegram/81212",
+            "notes": "Official emergency-service report confirming the initial recovered bodies. The chronology identifies the report as current through Nov. 22."
+          },
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3129",
+            "notes": "Direct Tkachenko Telegram source in the Nov. 22 Dymer rescue-update sequence. The existing source audit records the updates through 21:53 on Nov. 22. Because the URL is used for the sequence and the exact timestamp of post 3129 is not isolated independently, only the date is recorded."
+          },
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3138",
+            "notes": "Reports recovery of the seventh body at 22:52 on Nov. 22."
+          },
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3139",
+            "notes": "Reports recovery of the eighth body at 02:15 on Nov. 23."
+          },
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3140",
+            "notes": "Reports recovery of the ninth body at 02:38 on Nov. 23."
+          },
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3141",
+            "notes": "Reports that a 79-year-old woman was rescued alive at 03:28 and hospitalized. This is specifically a survivor update, not a death-count increment."
+          },
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3142",
+            "notes": "Reports recovery of the tenth body at 05:51 on Nov. 23."
+          },
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3143",
+            "notes": "Reports recovery of the eleventh body at 07:23 on Nov. 23."
+          },
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3145",
+            "notes": "Reports that the 79-year-old woman rescued alive on Nov. 23 died in hospital on Nov. 24."
+          },
+          {
+            "publisher": "Ukrainska Pravda",
+            "url": "https://www.pravda.com.ua/eng/news/2026/11/23/8064175/",
+            "notes": "Reports 11 deaths in Dymer by Nov. 23 and explains the rescue operation and changing missing-person figures. Does not count the woman rescued alive as dead."
+          },
+          {
+            "publisher": "Hromadske",
+            "url": "https://hromadske.ua/en/war/274826-russian-drone-strike-on-apartment-building-near-kyiv-kills-11-rescuers-pull-two-survivors-from-rubble",
+            "notes": "Hromadske's original article page is dated 23 November 2026 at 10:13. It was updated on Nov. 24 to report the death in hospital of the 79-year-old woman rescued from the rubble, raising the toll to 12. The ledger records the original publication date, not the later update date; no timezone is inferred."
+          },
+          {
+            "publisher": "Ukrainska Pravda",
+            "url": "https://www.pravda.com.ua/eng/news/2026/11/24/8064333/index.amp",
+            "notes": "Ukrainska Pravda's original article page is dated 24 November 2026 at 08:23. It identifies the rescued 79-year-old woman's hospital death as the twelfth victim. The ledger records the publication date only because the page's displayed time does not specify a timezone."
+          },
+          {
+            "publisher": "Interfax-Ukraine",
+            "url": "https://interfax.com.ua/news/general/1241250-amp.html",
+            "notes": "Interfax-Ukraine's original article page is dated 24 November 2026 at 09:11. It reports the death in hospital of the woman rescued from the rubble. The ledger records the publication date only because the displayed time does not specify a timezone."
+          }
+        ]
+      },
+      {
+        "incident_id": "UA-KYI-VYSHNEVE-2026-11-22-NOVUS-STRIKE",
+        "date": "2026-11-22",
+        "settlement": "Vyshneve",
+        "district": "Bucha district",
+        "deaths": 3,
+        "scope_classification": "civilian",
+        "venue_classification": "NOVUS_supermarket",
+        "venue_status": "commercial_venue_supported",
+        "classification_note": "Three deaths at the supermarket strike. Not a residential-building fatality.",
+        "evidence": [
+          {
+            "publisher": "Ukrainska Pravda, citing President Volodymyr Zelenskyy and Vyshneve Mayor Illia Dikov",
+            "url": "https://www.pravda.com.ua/eng/news/2026/11/22/8064090/",
+            "notes": "Reports the final toll of three and explains that earlier updates reported one and then two deaths."
+          },
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3128",
+            "notes": "Direct Tkachenko Telegram post reporting the fatal attack in Vyshneve. The existing source audit identifies the post as a Nov. 22 update; only the calendar date is retained because the displayed time conventions across channel mirrors differ."
+          }
+        ]
+      },
+      {
+        "incident_id": "UA-KYI-BILA-TSERKVA-2026-11-25-OVERNIGHT",
+        "date": "2026-11-25",
+        "settlement": "Bila Tserkva",
+        "district": null,
+        "deaths": 1,
+        "scope_classification": "civilian",
+        "venue_classification": "not_resolved_from_current_ledger_sources",
+        "venue_status": "needs_source_review",
+        "classification_note": null,
+        "evidence": [
+          {
+            "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
+            "url": "https://t.me/tkachenkotymur/3147",
+            "notes": "Direct Tkachenko post at 06:29 on Nov. 25, reporting one death in Bila Tserkva. The city council and news reports corroborate the single fatality."
+          },
+          {
+            "publisher": "Ukrainska Pravda",
+            "url": "https://www.pravda.com.ua/eng/news/2026/11/25/8064520/",
+            "notes": "Reports one person killed in Bila Tserkva during the overnight attack."
+          },
+          {
+            "publisher": "Censor.NET",
+            "url": "https://censor.net/ua/news/4035469/rashysty-vdaryly-dronamy-po-kyivshchyni-zahynuv-cholovik-horila-avtostoianka-poshkodzheno-zaklad",
+            "notes": "Censor.NET's original Ukrainian article page is dated 25 November 2026 at 06:45. It reports the fatality in Bila Tserkva district and damage to two trucks and a commercial premises. The displayed time's timezone is not specified, so the ledger records the date only. The incident's one-death toll is unchanged."
+          }
+        ]
+      },
+      {
+        "incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
+        "date": "2026-12-02",
+        "settlement": "Kyiv",
+        "district": "Shevchenkivsky district",
+        "deaths": 1,
+        "scope_classification": "civilian",
+        "venue_classification": "not_resolved_from_current_ledger_sources",
+        "venue_status": "needs_source_review",
+        "classification_note": null,
+        "evidence": [
+          {
+            "publisher": "Ministry of Culture of Ukraine",
+            "url": "https://mincult.gov.ua/en/news/ukrayinska-kultura-pid-rosijskym-vognem-udar-poblyzu-naczionalnoyi-opery/",
+            "notes": "Confirms damage to the National Opera and one death near the site."
+          },
+          {
+            "publisher": "Interfax-Ukraine",
+            "url": "https://en.interfax.com.ua/news/general/1246208.html",
+            "notes": "Reports damage to the Opera's walls and windows and confirms one employee was killed."
+          },
+          {
+            "publisher": "Reuters",
+            "url": "https://www.reuters.com/world/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity-2026-12-02/",
+            "notes": "Identifies the victim as 80-year-old double bassist Oleksandr Melnyk and reports damage to the Opera."
+          }
+        ]
+      }
+    ]
+  },
+  "confirmed_residential_examples": [
+    {
+      "settlement": "Dymer",
+      "date": "2026-11-22",
+      "deaths": 12,
+      "venue": "Five-storey residential apartment building",
+      "note": "The building was struck and apartments across all five floors were destroyed. A nearby kindergarten and shop were damaged but are separate venues.",
+      "sources": [
+        "https://hromadske.ua/en/war/274826-russian-drone-strike-on-apartment-building-near-kyiv-kills-11-rescuers-pull-two-survivors-from-rubble",
+        "https://www.ukrinform.net/rubric-ato/4187507-death-toll-from-russian-attack-in-kyiv-regions-dymer-rises-to-ten.html"
+      ]
+    },
+    {
+      "settlement": "Horenychi",
+      "date": "2026-11-19",
+      "deaths": 1,
+      "venue": "Private house",
+      "note": "Official community-head statement identifies the private house as the struck building.",
+      "sources": [
+        "https://anton-ovsienko.com/news/trahediia-u-horenychakh-vnaslidok-vluchannia-voroho-bpla-zahynula-meshkanka-hromady"
+      ]
+    },
+    {
+      "settlement": "Hotiv",
+      "date": "2026-11-03",
+      "deaths": 1,
+      "venue": "House",
+      "note": "Regional administration and Ukrinform identify a house strike.",
+      "sources": [
+        "https://koda.gov.ua/vnaslidok-udaru-rosijskogo-drona-v-obuhivskomu-rajoni-zagynula-14-richna-dytyna/",
+        "https://www.ukrinform.net/rubric-ato/4180942-russian-drone-hits-house-in-kyiv-region-14yearold-child-killed.html"
+      ]
+    },
+    {
+      "settlement": "Bila Tserkva district",
+      "date": "2026-11-22",
+      "deaths": 1,
+      "venue": "House",
+      "note": "Regional administration statement says a house caught fire and a man was killed beneath rubble.",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2026/11/22/8064074/index.amp"
+      ]
+    }
+  ],
+  "caution": "This screen confirms a substantial residential-building component but is not a complete count of all residential deaths in Kyiv City or Kyiv Oblast. The 14 city cohort records and 11 Oblast ledger records have different selection rules. Do not add their totals together as a single regional fatality total, and do not treat the venue classifications as map coordinates."
+}
