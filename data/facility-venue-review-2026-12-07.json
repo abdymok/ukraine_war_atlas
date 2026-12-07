@@ -954,6 +954,148 @@
           "notes": "OVA reported a FAB-3000 strike on the radiation-protection shelter in Balabyne, formerly an underground school and humanitarian hub. The shelter was closed and empty; all 80 families with children had been evacuated. Two people nearby were killed."
         }
       ]
+    },
+    {
+      "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB",
+      "incident_date": "2026-11-02",
+      "settlement": "Komyshuvakha",
+      "documented_deaths": 72,
+      "scope_classification": "mixed_non_combatant",
+      "venue_name": "Dzherelo Gymnasium underground school",
+      "venue_status": "school_link_explicitly_supported",
+      "map_relationship": "Deaths occurred at the school and humanitarian aid hub. Ledger scope is mixed_non_combatant, so the full 72 must not be plotted as civilian deaths without person-level eligibility classification.",
+      "source_evidence": [
+        {
+          "publisher": "Ukrinform, citing Zaporizhia Regional Military Administration",
+          "url": "https://www.ukrinform.ua/rubric-regions/4180451-rosiani-vdarili-po-komisuvasi-e-zagiblij-dvoe-poranenih.html",
+          "notes": "Initial official update reported one person killed and two injured in the Nov. 2 attack."
+        },
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/ukraines-zelenskiy-russian-bombing-kills-18-southeastern-zaporizhzhia-region-2026-11-02/",
+          "notes": "Reuters' original dispatch page carries a publication timestamp of 2 November 2026 at 17:28:45 UTC (17:28 on the page display). The article was updated on Nov. 3; its later text and higher casualty figure are not treated as the original dispatch's Nov. 2 reporting. The original dispatch reported 18 deaths. This source remains corroborating coverage for the incident's later reconciled total."
+        },
+        {
+          "publisher": "Associated Press",
+          "url": "https://apnews.com/article/717372f7bbf4e8a805bc918f06f9730f",
+          "notes": "The Associated Press original article page is dated 2 November 2026. It reports the 26-death update in Komyshuvakha. The page's publication date is recorded at date-only precision; no timezone conversion is needed or inferred."
+        },
+        {
+          "publisher": "Zaporizhia Regional Military Administration",
+          "url": "https://t.me/zoda_gov_ua/68783",
+          "notes": "Official regional administration update used for the increase to 29 deaths, reported on Nov. 3."
+        },
+        {
+          "publisher": "Suspilne Zaporizhia",
+          "url": "https://suspilne.media/Zaporizhzhia/1443285-rosiani-udarili-kabami-po-skoli-u-komisuvasi-de-rozdavali-gumanitarnu-dopomogu-18-zaginuli-sonajmense-5-poraneni/",
+          "notes": "Suspilne Zaporizhzhia's report is dated Nov. 3 and was updated to carry both the 07:40 report of 29 deaths and the 11:40 report of 31. The source remains date-only because the original publication time is not separately established."
+        },
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/news/2026/11/03/8061054/",
+          "notes": "Ukrainska Pravda's Nov. 3 archive lists this report at 15:52 Kyiv time. It reports the President's update raising the toll to 33; this interim count is retained in revision history."
+        },
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/news/2026/11/04/8061205/",
+          "notes": "Ukrainska Pravda's Nov. 4 archive lists this report at 11:52 Kyiv time. It reports 37 deaths and cites acting regional administration head Mykhailo Semikin."
+        },
+        {
+          "publisher": "Zaporizhia Regional Military Administration",
+          "url": "https://t.me/zoda_gov_ua/68789",
+          "notes": "The official regional administration's Nov. 4 update raised the toll to 40. The channel archive identifies the date but not a reliable exact publication time, so the source remains date-only."
+        },
+        {
+          "publisher": "Interfax-Ukraine, citing National Police",
+          "url": "https://en.interfax.com.ua/news/general/1231534-amp.html",
+          "notes": "Interfax published this report at 11:00 Kyiv time on Nov. 5, citing the National Police's update that 42 bodies had been recovered. Ukrinform independently reported the same 42-death update at 11:21."
+        },
+        {
+          "publisher": "Ukrinform, citing National Police",
+          "url": "https://www.ukrinform.net/amp/rubric-ato/4181666-death-toll-from-airstrike-on-komyshuvakha-rises-to-42-search-operations-continue.html",
+          "notes": "Reports 42 bodies recovered on Nov. 5."
+        },
+        {
+          "publisher": "Ukrainska Pravda, citing Zaporizhia Police and the president",
+          "url": "https://www.pravda.com.ua/news/2026/11/05/8061362/",
+          "notes": "Reports 43 bodies recovered and notes the president's confirmation of one further death at 14:15."
+        },
+        {
+          "publisher": "President Volodymyr Zelenskyy",
+          "url": "https://t.me/V_Zelenskiy_official/21668",
+          "notes": "The President's official Telegram post at 12:11 Kyiv time confirmed 43 deaths, one more than the 42 bodies reported by police earlier that morning."
+        },
+        {
+          "publisher": "Interfax-Ukraine",
+          "url": "https://en.interfax.com.ua/news/general/1232268.html",
+          "notes": "Reports regional administration's Nov. 6 toll of 53. It notes the contemporaneous DSNS report of 50 and treats 53 as the later/higher official figure."
+        },
+        {
+          "publisher": "The New Voice of Ukraine",
+          "url": "https://english.nv.ua/russian-war/russian-airstrike-death-toll-in-komyshuvakha-rises-to-53-50656916.html",
+          "notes": "Reports the regional administration's 53-death count on Nov. 6."
+        },
+        {
+          "publisher": "State Emergency Service of Ukraine",
+          "url": "https://t.me/dsns_telegram/79884",
+          "notes": "DSNS's official Telegram post at 06:42 Kyiv time reported 55 deaths after rescuers recovered nine additional bodies during the previous day."
+        },
+        {
+          "publisher": "Zaporizhia Regional Military Administration",
+          "url": "https://t.me/zoda_gov_ua/68891",
+          "notes": "The regional administration's Nov. 8 post confirmed 55 bodies recovered, 29 people identified and 45 still listed as missing. Missing persons are not counted."
+        },
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.net/amp/rubric-ato/4185328-search-and-rescue-operations-completed-in-komyshuvakha-death-toll-rises-to-72.html",
+          "notes": "Ukrinform's regional-news archive lists this report at 20:45 Kyiv time. It reports the conclusion of search-and-rescue operations and the final toll of 72; four people remained missing and were excluded."
+        },
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/16/8063170/",
+          "notes": "Ukrainska Pravda published its independent report at 20:58 Kyiv time, confirming the final toll of 72 after the two-week rescue operation and describing the categories of non-combatant victims. Four people remained missing and were excluded."
+        },
+        {
+          "publisher": "Interfax-Ukraine, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+          "url": "https://en.interfax.com.ua/news/general/1230015.html",
+          "notes": "Official regional update reported 18 deaths at 19:55 on Nov. 2."
+        },
+        {
+          "publisher": "Ukrinform, citing State Emergency Service",
+          "url": "https://www.ukrinform.net/rubric-ato/4180689-death-toll-from-russian-strikes-on-school-in-komyshuvakha-rises-to-24.html",
+          "notes": "Official DSNS update reported 24 deaths at 22:54 on Nov. 2, including two rescuers and four police officers."
+        },
+        {
+          "publisher": "ArmyInform, citing State Emergency Service of Ukraine",
+          "url": "https://armyinform.com.ua/2026/11/06/u-komyshuvasi-z-pid-zavaliv-distaly-tila-shhe-vosmy-zagyblyh-kilkist-zhertv-aviaudaru-zrosla-do-50/",
+          "notes": "Reports the DSNS update that the toll reached 50 after eight more bodies were recovered."
+        },
+        {
+          "publisher": "Interfax-Ukraine, citing DSNS and Zaporizhia Regional Military Administration",
+          "url": "https://interfax.com.ua/news/general/1232264-amp.html",
+          "notes": "Precisely timestamps the DSNS count of 50 at 10:49 and Semikin's later count of 53 at 10:51."
+        },
+        {
+          "publisher": "Zaporizhia Regional Military Administration",
+          "url": "https://t.me/zoda_gov_ua/68774",
+          "notes": "Official regional administration update reports 26 people killed in the Komyshuvakha strike, including two State Emergency Service rescuers and four police officers. The Nov. 3 dashboard update replaced the prior 18-death subtotal with 26."
+        },
+        {
+          "publisher": "President Volodymyr Zelenskyy",
+          "url": "https://t.me/V_Zelenskiy_official/21601",
+          "notes": "The President's official Telegram post, published at 17:03 GMT (19:03 Kyiv), reported 18 deaths and five injured. The post and timestamp are identified in the ISS Global source register and chronology."
+        },
+        {
+          "publisher": "State Emergency Service of Ukraine",
+          "url": "https://t.me/dsns_telegram/79441",
+          "notes": "DSNS's 17:52 GMT (19:52 Kyiv) update raised the reported toll to 24, including two rescuers and four police officers. Five people were reported injured."
+        },
+        {
+          "publisher": "Office of the President of Ukraine",
+          "url": "https://www.president.gov.ua/news/znayemo-vid-rozvidki-sho-rosiya-gotuye-novij-masovanij-udar-107113",
+          "notes": "The official presidential address, published at 21:23 Kyiv time, reported 26 deaths and five people in hospital."
+        }
+      ]
     }
   ],
   "rules": [
