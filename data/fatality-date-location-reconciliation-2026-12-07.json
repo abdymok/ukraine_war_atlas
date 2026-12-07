@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 27,
-    "records_pending_date_source_review": 211,
+    "records_independently_reconciled_date": 42,
+    "records_pending_date_source_review": 196,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -3857,9 +3857,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-21",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Donetsk regional police, the regional administration and Interfax all report one person killed in Druzhkivka on Oct. 21. The event date and settlement are confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -3961,10 +3963,10 @@
         }
       ],
       "date_audit": {
-        "status": "incident_date_field_supported_by_source_narrative_metadata_tag_missing",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-21",
         "incident_id_date_matches_field": true,
-        "review_note": "The attached official or contemporaneous reports identify the attack date matching incident_date. This is a metadata-tag omission, not currently an identified date discrepancy. Add the incident_date support tag only after checking the original source page/post.",
+        "review_note": "Kharkiv regional police, the regional administration and Suspilne confirm two deaths in the overnight drone attack on Korotych on Oct. 21. The event date and settlement are confirmed.",
         "reconciled": true
       },
       "location_audit": {
@@ -4188,9 +4190,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-21",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Zaporizhia police and regional administration reports confirm the fatal FPV strike on a civilian car on Oct. 21. The event date is confirmed. The exact site is the road between Komyshuvakha and Shchaslyve, not either settlement centre."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -4254,9 +4258,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-21",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Zaporizhia police identifies a 68-year-old man killed by a guided aerial bomb in Kushuhum on Oct. 21. The event date and settlement are confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -4336,9 +4342,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Interfax's Oct. 22 report and ZMINA's follow-up confirm one 43-year-old man killed by shelling in a village of Marhanets community on Oct. 22. The date and community are confirmed; the exact village is not named."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -4440,9 +4448,13 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Date discrepancy resolved. Donetsk regional police's event-specific report says the fatal attack occurred overnight, and Kramatorsk City Council's retrospective log gives the precise time as 02:20 on Oct. 22, when a Gerbera UAV struck a private house and killed a man born in 1978. The Oct. 21 regional daily casualty summary grouped the death in its preceding-day tally, but the event-specific timestamp supports Oct. 22. Keep Oct. 22.",
+        "conflicting_reporting": "Oct. 21 regional daily tally vs event-specific police/city-council report at 02:20 on Oct. 22",
+        "resolution": "Oct. 22"
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -4595,9 +4607,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrinform and local officials date the central-market attack to Oct. 22. The final local toll is five after three later hospital deaths. OHCHR independently verifies four civilians. This is a fatality-count verification discrepancy, not a date or location discrepancy. Keep the five-death local record and preserve the four-death UN-verified figure separately."
       },
       "location_audit": {
         "status": "manual_city_place_confirmed",
@@ -4694,7 +4708,13 @@
       "review_flags": [
         "geography_candidate_ambiguous"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "fatality_count_review": {
+        "local_final_toll": 5,
+        "ohchr_verified_toll": 4,
+        "discrepancy": 1,
+        "assessment": "Local mayoral, Ukrinform and Suspilne reports document five deaths, including three later hospital deaths. OHCHR verifies four. The one-death difference is a verification gap, not proof of duplication. Preserve both figures and their evidence classifications."
+      }
     },
     {
       "incident_id": "UA-KHA-LYMANIVKA-2026-10-22-ATTACK",
@@ -4921,9 +4941,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Zaporizhia police and regional administration confirm the four-missile strike on the city on the evening of Oct. 22. The final local toll is three. Event date and city are confirmed."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -5018,9 +5040,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-23",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Chernihiv City Military Administration and regional reporting confirm one person killed in the enterprise strike on Oct. 23. The exact enterprise is not established, but the settlement and date are confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -5100,9 +5124,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-23",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Dnipropetrovsk Regional Military Administration's Oct. 23 report confirms one person killed in Dnipro during the Oct. 23 attacks. The event date and city are confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -5184,9 +5210,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-23",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrinform and Kramatorsk City Council's retrospective incident log identify the FAB-250 strike at 15:44 on Oct. 23 and one death. The city council distinguishes it from the separate Oct. 22 02:20 Gerbera fatality. Date and settlement are confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -5277,9 +5305,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-23",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Radio Svoboda and Free Radio report that the 62-year-old woman died in hospital on Oct. 24 from injuries sustained in the Oct. 23 FAB-250 strike. The incident date remains Oct. 23, not the later hospital-death date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -5452,9 +5482,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Donetsk regional reporting confirms one person killed in Yarova on Oct. 24. The settlement is named; Lyman community is the territorial community, not the administrative raion."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -5644,9 +5676,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Interfax and Ukrinform confirm the separate warehouse missile strike in Lozova on Oct. 24, killing one 45-year-old man. It is distinct from the Oct. 22 central-market strike."
       },
       "location_audit": {
         "status": "manual_city_place_confirmed",
@@ -5784,9 +5818,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrinform and Ukrainska Pravda confirm the cattle-farm drone strike in Konotop district on Oct. 24, killing a 31-year-old woman and injuring four. The date and district are confirmed; no source names the settlement."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
