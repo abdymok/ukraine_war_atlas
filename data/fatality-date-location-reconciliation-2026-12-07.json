@@ -192,23 +192,28 @@
       "communitySeparated": 20,
       "urbanDistrictSeparated": 41,
       "venueSeparated": 8,
-      "settlementUnconfirmed": 4
+      "settlementUnconfirmed": 3
     },
     "records_with_unresolved_date_boundary": 5,
     "records_with_provisional_community_to_settlement_assignment": 3,
-    "records_with_settlement_field_containing_community_label": 1,
+    "records_with_settlement_field_containing_community_label": 2,
     "records_with_settlement_field_containing_aggregate_scope": 1,
     "external_gap_incidents": 12,
     "external_gap_deaths": 24,
     "external_gap_incident_leads_with_date_boundary": 2,
     "confirmed_incident_date_field_errors_identified": 1,
-    "records_with_probable_settlement_candidate_due_identity_conflict": 1
+    "records_with_probable_settlement_candidate_due_identity_conflict": 0,
+    "records_with_settlement_field_containing_nearby_location_descriptor": 5,
+    "records_with_settlement_field_type_mismatch": 8,
+    "records_with_secondary_settlement_claim_not_accepted": 1,
+    "normalized_settlement_unassigned_records": 27,
+    "normalized_settlement_unassigned_after_confirmed_candidate_resolutions": 25
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
     "date_review": "233 of 238 ledger records have now had focused source-level date reconciliation. One confirmed date-field error was found: the two Sloviansk deaths recorded on Nov. 16 are explicitly dated Nov. 17 by the National Police. Five records remain unresolved at date boundaries: Lypova Dolyna (Nov. 6–7), Ladyzhyn (Nov. 9–10), Zaporizhia city/district aggregate (Nov. 20–21), Kryvyi Rih (Nov. 26–27) and Bila Tserkva district (Nov. 24–25). The remaining 5 records are those five boundary cases only.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
-    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements.",
+    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements. The normalized view also corrects eight misleading settlement-field values: five 'Near [place]' proximity descriptions, two territorial-community names (Krasnopillia and Seredyno-Budska), and one Zaporizhia city-plus-district aggregate. These are retained as location details/community/aggregate scope, not treated as individual settlements. The Brovary fatality remains district-only because the Bohdanivka link has an unresolved victim-age discrepancy.",
     "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion.",
     "normalized_location_model": "The audit now separates the fields needed for a usable location record: settlement, administrative raion, territorial community, city district and venue/local-area description. This is a proposed normalized view only. It preserves the original canonical values and makes explicit where a settlement is source-confirmed, provisional or absent.",
     "external_gaps": "The separate audit now consolidates 12 source-confirmed potential omission leads totalling 24 reported deaths: the Oct. 8 Dnipropetrovsk cluster (two in Vasylkivka community and one in Chervonohryhorivka community), the Oct. 11 Kharkiv-region cluster (five across Pisochyn, Kharkiv and near Makarykha), the Oct. 12 Lozova death, the Oct. 13–14 Dnipropetrovsk regional cluster (three deaths, one unallocated), Kremenchuk (two), Rzhyshchiv (three), Chabany (three), Chernihiv (one) and Teplodar (three). These are not canonical additions. Several need final date, exact-site, identity or scope reconciliation before inclusion."
@@ -8228,20 +8233,22 @@
         "review_note": "National Police reporting and the later Nov. 4 death notices distinguish the Nov. 1 drone strike on the police service vehicle from the Nov. 2 school strike. Both officers died later in hospital; the incident date remains Nov. 1."
       },
       "location_audit": {
-        "status": "not_in_crosswalk",
+        "status": "nearby_reference_not_confirmed_settlement",
         "candidate": null,
         "candidates": [],
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
-          "settlement": "Near Komyshuvakha",
+          "settlement": null,
           "region": "Zaporizhia region",
           "administrative_raion": "Zaporizhia district",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
-        }
+          "settlement_status": "nearby_reference_not_settlement",
+          "location_detail": "Near Komyshuvakha; exact site not reported"
+        },
+        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Komyshuvakha; exact site not reported) and leave normalized settlement null."
       },
       "overlap_note": null,
       "review_flags": [
@@ -10166,31 +10173,32 @@
         "review_note": "Tkachenko's Nov. 7 update says the 66-year-old man died in hospital after being wounded in the previous evening's Nov. 6 attack. The incident date is Nov. 6, not the hospital-death date."
       },
       "location_audit": {
-        "status": "probable_settlement_candidate_age_conflict",
+        "status": "district_only_secondary_settlement_claim_not_accepted",
         "candidate": null,
         "candidates": [],
-        "review_note": "Bohdanivka is now a probable settlement candidate. Kyiv Post links the fatality to the Bohdanivka house strike, but the DSNS account gives the rescued man as 75 while the regional death update gives 66. Keep the canonical settlement null until the identity discrepancy is resolved.",
+        "review_note": "Keep the settlement null. Bohdanivka is an unverified secondary candidate because the ages and victim details do not align across DSNS, KyivPost and the official police/OVA report.",
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
-          "settlement": "Bohdanivka",
+          "settlement": null,
           "region": "Kyiv region",
           "administrative_raion": "Brovary Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "probable_not_confirmed_due_age_conflict"
+          "settlement_status": "district_only_no_verified_settlement"
         },
         "source_supported_candidate": {
           "settlement": "Bohdanivka",
           "district": "Brovary Raion",
-          "basis": "Kyiv Post reports the drone strike on a private house in Bohdanivka and says the injured man later died after Tkachenko's update. DSNS reporting identifies the rescued man as born in 1951 (75), while Kyiv OVA/Ukrainska Pravda report a 66-year-old man died. The sources likely refer to the same incident, but the age discrepancy prevents full identity confirmation.",
-          "status": "probable location; requires victim-age/identity reconciliation"
+          "basis": "A Kyiv Post report links the death to a Bohdanivka house strike and cites DSNS, but the DSNS account gives the rescued man as 75 while Kyiv OVA/Police report a 66-year-old man died in Brovary district. The police source separately describes a 26-year-old man and a woman injured. No primary source directly links the 66-year-old fatality to Bohdanivka.",
+          "status": "unverified secondary candidate; do not map or use as confirmed settlement"
         }
       },
       "overlap_note": null,
       "review_flags": [
-        "settlement_not_assigned"
+        "settlement_not_assigned",
+        "possible_bohdanivka_link_requires_identity_resolution"
       ],
       "reconciliation_status": "not_independently_reconciled",
       "external_validation": [
@@ -10589,20 +10597,22 @@
         "review_note": "The incident date matches the contemporaneous official or primary reporting in the ledger source chain. Publication date and later casualty updates are not substituted for the event date."
       },
       "location_audit": {
-        "status": "no_candidate_in_current_geography_layer",
+        "status": "nearby_reference_not_confirmed_settlement",
         "candidate": null,
         "candidates": [],
         "district_field_semantics": "territorial_community",
         "normalized_location_candidate": {
-          "settlement": "Near Bezruky",
+          "settlement": null,
           "region": "Kharkiv region",
           "administrative_raion": null,
           "territorial_community": "Derhachi community",
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
-        }
+          "settlement_status": "nearby_reference_not_settlement",
+          "location_detail": "Near Bezruky; exact site not reported"
+        },
+        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Bezruky; exact site not reported) and leave normalized settlement null."
       },
       "overlap_note": null,
       "review_flags": [
@@ -14425,20 +14435,22 @@
         "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
-        "status": "no_candidate_in_current_geography_layer",
+        "status": "nearby_reference_not_confirmed_settlement",
         "candidate": null,
         "candidates": [],
         "district_field_semantics": "territorial_community",
         "normalized_location_candidate": {
-          "settlement": "Near Sadove",
+          "settlement": null,
           "region": "Kherson region",
           "administrative_raion": null,
           "territorial_community": "Kherson community",
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
-        }
+          "settlement_status": "nearby_reference_not_settlement",
+          "location_detail": "Near Sadove; exact site not reported"
+        },
+        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Sadove; exact site not reported) and leave normalized settlement null."
       },
       "overlap_note": null,
       "review_flags": [
@@ -17510,24 +17522,26 @@
         "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
-        "status": "no_candidate_in_current_geography_layer",
+        "status": "settlement_field_contains_community_not_settlement",
         "candidate": null,
         "candidates": [],
         "district_field_semantics": "missing",
         "normalized_location_candidate": {
-          "settlement": "Seredyno-Budska community",
+          "settlement": null,
           "region": "Sumy region",
           "administrative_raion": null,
-          "territorial_community": null,
+          "territorial_community": "Seredyno-Budska community",
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
-        }
+          "settlement_status": "community_only_exact_settlement_not_reported"
+        },
+        "review_note": "The source identifies Seredyno-Budska community, not a specific settlement. The canonical settlement field contains the territorial-community label. In the normalized audit view, keep the community and leave settlement null."
       },
       "overlap_note": null,
       "review_flags": [
-        "geography_layer_follow_up"
+        "geography_layer_follow_up",
+        "settlement_field_contains_community_label"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -18579,20 +18593,22 @@
         "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
-        "status": "no_candidate_in_current_geography_layer",
+        "status": "nearby_reference_not_confirmed_settlement",
         "candidate": null,
         "candidates": [],
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
-          "settlement": "Near Dovzhyk",
+          "settlement": null,
           "region": "Kharkiv region",
           "administrative_raion": "Bohodukhiv district",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
-        }
+          "settlement_status": "nearby_reference_not_settlement",
+          "location_detail": "Near Dovzhyk; exact site not reported"
+        },
+        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Dovzhyk; exact site not reported) and leave normalized settlement null."
       },
       "overlap_note": null,
       "review_flags": [
@@ -18750,20 +18766,22 @@
         "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
-        "status": "no_candidate_in_current_geography_layer",
+        "status": "nearby_reference_not_confirmed_settlement",
         "candidate": null,
         "candidates": [],
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
-          "settlement": "Near Maslii",
+          "settlement": null,
           "region": "Kharkiv region",
           "administrative_raion": "Kharkiv district",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
-        }
+          "settlement_status": "nearby_reference_not_settlement",
+          "location_detail": "Near Maslii; exact site not reported"
+        },
+        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Maslii; exact site not reported) and leave normalized settlement null."
       },
       "overlap_note": null,
       "review_flags": [
