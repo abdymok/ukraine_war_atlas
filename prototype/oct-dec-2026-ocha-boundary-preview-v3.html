@@ -17,7 +17,7 @@ input{width:100%;accent-color:var(--red)}.ticks{display:flex;justify-content:spa
 .red{color:#b72e2e}.yellow{color:#9b7418}.legend{font:12px/1.6 Arial;color:#333333}
 .note{font:11px/1.5 Arial;color:var(--muted)}#detail{white-space:pre-wrap;font:12px/1.45 Arial;color:#333333}
 footer{padding:12px 24px 18px;border-top:1px solid var(--line);font:11px/1.5 Arial;color:var(--muted);background:#ffffff}
-circle{cursor:pointer}.mark{opacity:.88}.mark:hover{opacity:1;stroke:#111;stroke-width:1}
+circle{cursor:pointer}.mark{opacity:.88}.mark:hover{opacity:1;stroke:#111;stroke-width:1}#fatalityToggle{width:auto;accent-color:#8f102b}.fatality-stain{fill:#8f102b;fill-opacity:.48;stroke:#760b25;stroke-opacity:.58;stroke-width:1.1;vector-effect:non-scaling-stroke;cursor:pointer}.fatality-stain-core{fill:#a20e32;fill-opacity:.22;stroke:none;pointer-events:none}
 @media(max-width:850px){main{grid-template-columns:1fr;padding:8px}#mapbox{height:88vw;min-height:620px;max-height:820px}svg{min-height:0}aside{grid-template-columns:1fr 1fr}.timeline,.legendbox{grid-column:1/-1}}
 @media(max-width:520px){header{padding:15px}main{padding:7px}#mapbox{height:82vw;min-height:500px;max-height:680px}svg{min-height:0}.panel{padding:9px}#date{font-size:20px}}
 </style>
@@ -26,7 +26,7 @@ circle{cursor:pointer}.mark{opacity:.88}.mark:hover{opacity:1;stroke:#111;stroke
 <aside>
 <section class="panel timeline"><h2>Move through the record</h2><div id="date">Loading…</div><div class="note">Timeline uses the date in each observation entry ID.</div><input id="slider" type="range" min="0" max="89" value="66"><div class="ticks"><span>1 Oct</span><span>1 Nov</span><span>1 Dec</span><span>29 Dec</span></div>
 <div class="counts"><div class="count"><b id="records">—</b><span>Records to date</span></div><div class="count"><b id="mapped">—</b><span>With map reference</span></div><div class="count"><b class="red" id="red">—</b><span>Physical damage</span></div><div class="count"><b class="yellow" id="yellow">—</b><span>Other recorded roles</span></div><div class="count"><b id="marks">—</b><span>Reference marks</span></div><div class="count"><b id="unmapped">—</b><span>Not plotted</span></div></div></section>
-<section class="panel legendbox"><h2>Reading the marks</h2><div class="legend">🔴 Red dots · physically damaged, as recorded<br>🟡 Yellow dots · reported target, service or operational effect, or context</div><p class="note">This is a schematic outline for orientation, not an administrative boundary map. Each pinprick is one observation. Pinpricks sharing a reference point are spread around it only for legibility. Their displayed positions are not separate impact coordinates. A mark is not proof of a hit.</p></section>
+<section class="panel legendbox"><h2>Reading the marks</h2><div class="legend">🔴 Red dots · physically damaged, as recorded<br>🟡 Yellow dots · reported target, service or operational effect, or context<br>🩸 Crimson stains · cumulative civilian fatalities</div><label class="legend" style="display:block;margin-top:8px"><input id="fatalityToggle" type="checkbox" checked> Show fatality-stain demonstration</label><p class="note">The crimson stains are a visual test only. They use no casualty counts and are not evidence of fatalities at these coordinates. Their growth is illustrative, not a historical time series.</p><p class="note">This is a schematic outline for orientation, not an administrative boundary map. Each pinprick is one observation. Pinpricks sharing a reference point are spread around it only for legibility. Their displayed positions are not separate impact coordinates. A mark is not proof of a hit.</p></section>
 <section class="panel"><h2>Selected reference</h2><div id="detail" class="note">Select a mark to inspect its observation records.</div></section>
 </aside></main>
 <footer>Data snapshot: latest observation entry date 6 December 2026. Source: Ukraine War Register observations and reviewed geography crosswalk. This preview loads the archived OCHA COD-AB v05 ADM0 and ADM1 boundaries directly from the public OCHA service. No API key is required. An internet connection is needed for the boundaries.</footer>
@@ -74,9 +74,75 @@ for(const [name,lon,lat] of places){const [x,y]=xy([lon,lat]);el('text',{x,y:y-7
 const records=[...D.oct,...D.nov,...D.dec].map(o=>{const m=(o.entry_id||'').match(/20\d\d-\d\d-\d\d/);const date=m?m[0]:null;let refs=[];if(o.entry_id&&date){const g=(date<'2026-12-01'?D.geo.find(x=>x.observation_id===o.observation_id):D.decGeo.find(x=>x.observation_id===o.observation_id));if(g){if(g.coordinate)refs=[{lat:g.coordinate.lat,lon:g.coordinate.lon,coordinate_precision:g.coordinate_precision}];else refs=g.references||[];}}return {...o,date,refs}});
 const start=Date.UTC(2026,9,1),day=86400000;
 function fmt(s){return new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}
-function render(){const idx=+document.getElementById('slider').value,selected=new Date(start+idx*day).toISOString().slice(0,10);document.getElementById('date').textContent=fmt(selected);svg.querySelectorAll('.marks').forEach(n=>n.remove());const vis=records.filter(o=>o.date&&o.date<=selected),mapped=vis.filter(o=>o.refs.length);let count=0;const groups=new Map();for(const o of mapped)for(const r of o.refs){count++;const key=r.lat.toFixed(4)+','+r.lon.toFixed(4);if(!groups.has(key))groups.set(key,[]);groups.get(key).push({...o,precision:r.coordinate_precision||'unknown'});}
-const layer=el('g',{class:'marks'});for(const [key,items] of groups){const [lat,lon]=key.split(',').map(Number),[x,y]=xy([lon,lat]);items.forEach((o,i)=>{const angle=i*2.399963229728653,spread=3.6*Math.sqrt(i),cx=x+Math.cos(angle)*spread,cy=y+Math.sin(angle)*spread,kind=o.observation_role==='physically_damaged'?'red':'yellow';const dot=el('circle',{cx,cy,r:2.2,fill:kind==='red'?'#ff2020':'#ffd21f','fill-opacity':1,stroke:'#ffffff','stroke-width':.45,class:'mark'},layer);const tip=el('title',{},dot);tip.textContent=o.date+' · '+o.observation_role+' · '+o.observation_id;dot.addEventListener('click',()=>{document.getElementById('detail').textContent=o.date+' · '+o.observation_role+'\\n'+o.observation_id+'\\n'+o.geography_text+'\\n'+(o.evidence_text||'')});});}
-document.getElementById('records').textContent=vis.length.toLocaleString('en-GB');document.getElementById('mapped').textContent=mapped.length.toLocaleString('en-GB');document.getElementById('red').textContent=mapped.filter(o=>o.observation_role==='physically_damaged').length.toLocaleString('en-GB');document.getElementById('yellow').textContent=mapped.filter(o=>o.observation_role!=='physically_damaged').length.toLocaleString('en-GB');document.getElementById('marks').textContent=count.toLocaleString('en-GB');document.getElementById('unmapped').textContent=(vis.length-mapped.length).toLocaleString('en-GB');
+// Demonstration geometry only. These are not casualty records or death counts.
+const FATALITY_STAIN_DEMO=[
+  {name:'Kyiv',lon:30.52,lat:50.45,maxRadius:37,seed:2},
+  {name:'Dnipro',lon:35.05,lat:48.46,maxRadius:27,seed:7}
+];
+function blobPath(cx,cy,r,seed){
+  const pts=Array.from({length:18},(_,i)=>{
+    const a=(Math.PI*2*i)/18;
+    const wobble=1+0.13*Math.sin(i*2.17+seed)+0.07*Math.cos(i*3.31+seed*1.7);
+    return [cx+Math.cos(a)*r*wobble,cy+Math.sin(a)*r*wobble*0.84];
+  });
+  const mid=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2];
+  let d='M'+mid(pts[pts.length-1],pts[0]).map(v=>v.toFixed(2)).join(',');
+  for(let i=0;i<pts.length;i++){
+    const p=pts[i],m=mid(p,pts[(i+1)%pts.length]);
+    d+=' Q'+p.map(v=>v.toFixed(2)).join(',')+' '+m.map(v=>v.toFixed(2)).join(',');
+  }
+  return d+' Z';
 }
-document.getElementById('slider').addEventListener('input',render);render();
+function render(){
+  const idx=+document.getElementById('slider').value;
+  const selected=new Date(start+idx*day).toISOString().slice(0,10);
+  document.getElementById('date').textContent=fmt(selected);
+  svg.querySelectorAll('.marks,.fatality-stains').forEach(n=>n.remove());
+  const vis=records.filter(o=>o.date&&o.date<=selected),mapped=vis.filter(o=>o.refs.length);
+  let count=0;
+  const groups=new Map();
+  for(const o of mapped)for(const r of o.refs){
+    count++;
+    const key=r.lat.toFixed(4)+','+r.lon.toFixed(4);
+    if(!groups.has(key))groups.set(key,[]);
+    groups.get(key).push({...o,precision:r.coordinate_precision||'unknown'});
+  }
+  // The demo stains sit below city labels and observation pinpricks.
+  if(document.getElementById('fatalityToggle').checked){
+    const stains=el('g',{class:'fatality-stains','aria-label':'Illustrative cumulative civilian fatality stains'});
+    svg.insertBefore(stains,boundaryLayer.nextSibling);
+    const progress=Math.max(0,Math.min(1,(idx+1)/90));
+    for(const place of FATALITY_STAIN_DEMO){
+      const [x,y]=xy([place.lon,place.lat]);
+      const radius=3+place.maxRadius*Math.sqrt(progress);
+      const stain=el('path',{d:blobPath(x,y,radius,place.seed),class:'fatality-stain'},stains);
+      const tip=el('title',{},stain);
+      tip.textContent=place.name+' · illustrative fatality-stain shape only · no casualty data';
+      stain.addEventListener('click',()=>{
+        document.getElementById('detail').textContent=place.name+'\\nIllustrative crimson stain. No fatality count or incident coordinates are encoded. The production layer must be built from the reconciled civilian fatality ledger.';
+      });
+      el('path',{d:blobPath(x,y,radius*.58,place.seed+3),class:'fatality-stain-core'},stains);
+    }
+  }
+  const layer=el('g',{class:'marks'});
+  for(const [key,items] of groups){
+    const [lat,lon]=key.split(',').map(Number),[x,y]=xy([lon,lat]);
+    items.forEach((o,i)=>{
+      const angle=i*2.399963229728653,spread=3.6*Math.sqrt(i);
+      const cx=x+Math.cos(angle)*spread,cy=y+Math.sin(angle)*spread;
+      const kind=o.observation_role==='physically_damaged'?'red':'yellow';
+      const dot=el('circle',{cx,cy,r:2.2,fill:kind==='red'?'#ff2020':'#ffd21f','fill-opacity':1,stroke:'#ffffff','stroke-width':.45,class:'mark'},layer);
+      const tip=el('title',{},dot);
+      tip.textContent=o.date+' · '+o.observation_role+' · '+o.observation_id;
+      dot.addEventListener('click',()=>{document.getElementById('detail').textContent=o.date+' · '+o.observation_role+'\\n'+o.observation_id+'\\n'+o.geography_text+'\\n'+(o.evidence_text||'')});
+    });
+  }
+  document.getElementById('records').textContent=vis.length.toLocaleString('en-GB');
+  document.getElementById('mapped').textContent=mapped.length.toLocaleString('en-GB');
+  document.getElementById('red').textContent=mapped.filter(o=>o.observation_role==='physically_damaged').length.toLocaleString('en-GB');
+  document.getElementById('yellow').textContent=mapped.filter(o=>o.observation_role!=='physically_damaged').length.toLocaleString('en-GB');
+  document.getElementById('marks').textContent=count.toLocaleString('en-GB');
+  document.getElementById('unmapped').textContent=(vis.length-mapped.length).toLocaleString('en-GB');
+}
+document.getElementById('slider').addEventListener('input',render);document.getElementById('fatalityToggle').addEventListener('change',render);render();
 </script></html>
