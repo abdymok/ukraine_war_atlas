@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 233,
-    "records_pending_date_source_review": 5,
+    "records_independently_reconciled_date": 235,
+    "records_pending_date_source_review": 3,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -194,7 +194,7 @@
       "venueSeparated": 8,
       "settlementUnconfirmed": 3
     },
-    "records_with_unresolved_date_boundary": 5,
+    "records_with_unresolved_date_boundary": 3,
     "records_with_provisional_community_to_settlement_assignment": 3,
     "records_with_settlement_field_containing_community_label": 2,
     "records_with_settlement_field_containing_aggregate_scope": 1,
@@ -207,11 +207,12 @@
     "records_with_settlement_field_type_mismatch": 8,
     "records_with_secondary_settlement_claim_not_accepted": 1,
     "normalized_settlement_unassigned_records": 27,
-    "normalized_settlement_unassigned_after_confirmed_candidate_resolutions": 25
+    "normalized_settlement_unassigned_after_confirmed_candidate_resolutions": 25,
+    "date_field_correction_recommendations": 2
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
-    "date_review": "233 of 238 ledger records have now had focused source-level date reconciliation. One confirmed date-field error was found: the two Sloviansk deaths recorded on Nov. 16 are explicitly dated Nov. 17 by the National Police. Five records remain unresolved at date boundaries: Lypova Dolyna (Nov. 6–7), Ladyzhyn (Nov. 9–10), Zaporizhia city/district aggregate (Nov. 20–21), Kryvyi Rih (Nov. 26–27) and Bila Tserkva district (Nov. 24–25). The remaining 5 records are those five boundary cases only.",
+    "date_review": "235 of 238 ledger records now have a source-reconciled date. One confirmed date-field error remains the Sloviansk correction (Nov. 16 to Nov. 17). Two further date-field corrections are recommended: Lypova Dolyna (Nov. 7 to Nov. 6) and Ladyzhyn (Nov. 9 to Nov. 10). Three date windows remain unresolved: the Zaporizhia city/district aggregate (Nov. 20–21), Kryvyi Rih (Nov. 26–27) and Bila Tserkva district (Nov. 24–25).",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
     "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements. The normalized view also corrects eight misleading settlement-field values: five 'Near [place]' proximity descriptions, two territorial-community names (Krasnopillia and Seredyno-Budska), and one Zaporizhia city-plus-district aggregate. These are retained as location details/community/aggregate scope, not treated as individual settlements. The Brovary fatality remains district-only because the Bohdanivka link has an unresolved victim-age discrepancy.",
     "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion.",
@@ -10744,15 +10745,16 @@
         }
       ],
       "date_audit": {
-        "status": "incident_date_window_unresolved",
+        "status": "incident_date_field_correction_recommended",
         "incident_id_date": "2026-11-07",
         "incident_id_date_matches_field": true,
-        "reconciled": false,
+        "reconciled": true,
         "candidate_incident_dates": [
           "2026-11-06",
           "2026-11-07"
         ],
-        "review_note": "The Sumy Regional Police report was published Nov. 7 at 06:37 and describes attacks over the previous day. Suspilne defines the reporting window as the morning of Nov. 6 to the morning of Nov. 7. The regional summary and LB.ua describe the fatality under Nov. 6 attacks. The current Nov. 7 ledger date may be the report date rather than the incident date. Keep the date unresolved pending the original OVA post or a precise strike timestamp; Nov. 6 is the stronger candidate."
+        "review_note": "The current Nov. 7 date appears to be the reporting/publication date. Suspilne defines the reporting window as morning Nov. 6 to morning Nov. 7, while the Sumy Regional Military Administration summary and Interfax describe the fatal attack as part of the Nov. 6 attacks. Recommend Nov. 6 as the incident date. The exact impact time is not published, so retain the source window in the audit and do not alter the canonical ledger automatically.",
+        "recommended_incident_date": "2026-11-06"
       },
       "location_audit": {
         "status": "community_named_settlement_not_confirmed",
@@ -10803,21 +10805,27 @@
       "reconciliation_status": "not_independently_reconciled",
       "external_validation": [
         {
-          "publisher": "Sumy Regional Police",
-          "url": "https://su.npu.gov.ua/news/odna-liudyna-zahynula-shche-13-postrazhdaly-vnaslidok-vorozhykh-atak-na-sumshchynu-politsiia-dokumentuie-naslidky-obstriliv",
+          "publisher": "Suspilne Sumy, citing Sumy Regional Military Administration and regional police",
+          "url": "https://suspilne.media/sumy/1447099-cerez-udar-rosijskogo-drona-u-lipovodolinskij-gromadi-zaginuv-colovik/",
           "supports": [
-            "death_count",
             "community",
+            "death_count",
             "reporting_window"
           ]
         },
         {
-          "publisher": "Suspilne Sumy",
-          "url": "https://suspilne.media/sumy/1447099-cerez-udar-rosijskogo-drona-u-lipovodolinskij-gromadi-zaginuv-colovik/",
+          "publisher": "Interfax-Ukraine, citing National Police",
+          "url": "https://en.interfax.com.ua/news/general/1232835.html",
           "supports": [
             "death_count",
-            "community",
-            "reporting_window"
+            "Nov6_attack_period"
+          ]
+        },
+        {
+          "publisher": "Regional reporting",
+          "url": "https://www.odnoboko.com/en/sumska_oblast_za_dobu_obstrilyano_22_naseleni_punkti_odin_zhitel_zaginuv",
+          "supports": [
+            "Nov6_event_date"
           ]
         }
       ]
@@ -11357,15 +11365,16 @@
         }
       ],
       "date_audit": {
-        "status": "overnight_date_boundary_unresolved",
+        "status": "incident_date_field_correction_recommended",
         "incident_id_date": "2026-11-09",
         "incident_id_date_matches_field": true,
-        "reconciled": false,
+        "reconciled": true,
         "candidate_incident_dates": [
           "2026-11-09",
           "2026-11-10"
         ],
-        "review_note": "Sources describe an attack on the night of Nov. 9–10. Ukrainska Pravda quotes the regional head saying two people were killed 'tonight' in a Nov. 10 report, and Ladyzhyn's local chronology records an air-alert period beginning at midnight on Nov. 10. Nov. 10 is the stronger candidate, but the precise impact time has not been established. Do not silently retain Nov. 9 or change it to Nov. 10 without the original timestamp."
+        "review_note": "The current Nov. 9 date is not supported as the exact calendar date. Ukrainska Pravda describes the attack as occurring on the night of Nov. 9–10, while the Ladyzhyn City Council secretary and Kyiv Post identify the attack and start of mourning as Nov. 10. Recommend Nov. 10 as the incident date. The precise impact minute is not published; preserve the overnight window in the audit.",
+        "recommended_incident_date": "2026-11-10"
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -11417,18 +11426,19 @@
         },
         {
           "publisher": "Ukrinform, citing Ladyzhyn City Council secretary",
-          "url": "https://www.ukrinform.net/amp/rubric-ato/4183224-drone-attack-kills-two-in-ladyzhyn.html",
+          "url": "https://www.ukrinform.net/rubric-ato/4183224-drone-attack-kills-two-in-ladyzhyn.html",
           "supports": [
             "settlement",
             "death_count",
-            "overnight_date_window"
+            "Nov10_date"
           ]
         },
         {
-          "publisher": "Local Ladyzhyn chronology",
-          "url": "https://pershemedia.com.ua/khronolohiya-nichnykh-tryvoh-i-trahediyi/",
+          "publisher": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/89668",
           "supports": [
-            "overnight_date_window"
+            "Nov10_date",
+            "settlement"
           ]
         }
       ]
