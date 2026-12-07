@@ -537,11 +537,7 @@
     }
   ],
   "next_reconciliation_targets": [
-    "Reconcile the three civilian deaths at a private enterprise in Teplodar community on 2 December. The mourning declaration and regional/prosecutor reporting confirm three deaths, but no matching incident appears in the canonical ledger extract.",
-    "Reconcile the three confirmed civilian deaths in Pisochyn on 11 October against the canonical ledger. No matching incident record was found.",
-    "Reconcile the one confirmed civilian death in Chernihiv on 21 October against the canonical ledger. No matching incident record was found.",
-    "Check the October 21 Chernihiv repeat-strike source chain and determine whether this event was omitted from the ledger or already represented under a differently dated/clustered incident.",
-    "Investigate the 3 deaths in Pisochyn on 11 October. No matching incident was found in the current 238-record ledger extract, making this a high-priority potential omission.",
+    "Decide the final inclusion and ledger representation for the three source-confirmed potential omissions in Pisochyn (11 October), Chernihiv (21 October) and Teplodar (2 December). Keep the canonical ledger unchanged until the remaining scope and evidence checks are complete.",
     "Investigate the 1 death in Chernihiv on 21 October. The city mourning notice explicitly lists it, but no matching incident was found in the current 238-record ledger extract.",
     "Keep the 23 November Kyiv Oblast Salyvinky settlement identification provisional until the primary source is checked.",
     "Resolve the Izium October 29 separate ledger row for one death against the five-death public-health-centre strike, to ensure it is not a duplicate or a distinct event.",
@@ -552,5 +548,82 @@
     "Continue searching local community websites and official Telegram channels for declarations not indexed by national media.",
     "Search local mourning notices in other regions and communities for incidents not represented in the current ledger.",
     "Use the Chornomorsk, Mena and Nizhyn examples to add venue classifications to matched ledger incidents without creating duplicate fatality records."
-  ]
+  ],
+  "source_level_reconciliation": {
+    "checked_at": "2026-12-07",
+    "canonical_source": {
+      "repository": "abdymok/40",
+      "branch": "main",
+      "file": "fatality-ledger/incidents.json",
+      "blob_sha": "c27512069d19bdd12ff968c27e4be698f6c41540",
+      "record_count": 238,
+      "comparison": "Exact incident-date and settlement checks, followed by review of all records on each target date and the relevant region"
+    },
+    "result": "All three leads remain potential omissions. No canonical records match the target settlement and incident date. No same-date record in the relevant region was found for Chernihiv or Teplodar. This is a reconciliation finding, not an instruction to add deaths without the project's remaining scope and evidence checks.",
+    "cases": [
+      {
+        "settlement": "Pisochyn",
+        "region": "Kharkiv region",
+        "incident_date": "2026-10-11",
+        "deaths": 3,
+        "ledger_check": "No Pisochyn record and no Kharkiv-region record dated 11 October in the 238-record ledger. The only 11 October ledger record is one civilian death in Sloviansk, Donetsk region.",
+        "source_findings": [
+          "Kharkiv Regional Council declared mourning on 12 October and confirmed three deaths in the Pisochyn strike.",
+          "National Police reporting confirms three deaths and identifies the victims as a 16-year-old boy, a 19-year-old woman and a 51-year-old woman.",
+          "Contemporaneous reporting and Suspilne identify the attacked site as a grocery-store building in a residential area. The sources do not establish that all three victims were inside the shop."
+        ],
+        "sources": [
+          "https://oblrada-kharkiv.gov.ua/2026/10/12/den-zhaloby-na-harkivshhyni-vnaslidok-udaru-po-pisochynu-zagynuly-troye-lyudej/",
+          "https://npu.gov.ua/news/zahynuv-pidlitok-i-dvoie-doroslykh-25-liudei-postrazhdalo-sered-iakykh-dvoie-ditei-politsiia-dokumentuie-naslidky-voiennoho-zlochynu-na-kharkivshchyni",
+          "https://www.pravda.com.ua/eng/news/2026/10/11/8057502/",
+          "https://suspilne.media/kharkiv/1425173-prodavcina-vijsla-podihati-povitram-a-hlopec-proizdzav-na-samokati-so-vidomo-pro-zagiblih-cerez-udar-po-pisocinu/"
+        ],
+        "status": "source-confirmed potential ledger omission; venue classification must not imply all victims were inside the shop"
+      },
+      {
+        "settlement": "Chernihiv",
+        "region": "Chernihiv region",
+        "incident_date": "2026-10-21",
+        "deaths": 1,
+        "victim": "Anatolii Stepanenko, 61",
+        "ledger_check": "No Chernihiv-region record dated 21 October and no Chernihiv incident record matching this death in the 238-record ledger. Other records on 21 October concern different settlements and incidents.",
+        "source_findings": [
+          "Chernihiv City Council's operational report confirms a repeat strike on a private enterprise and one death.",
+          "Suspilne identifies the victim as Anatolii Stepanenko and reports that he was standing by an ATM at the entrance to a shop when shrapnel struck him.",
+          "The ATM and shop entrance describe the victim's precise position. They do not establish a separate incident from the attack on the enterprise."
+        ],
+        "sources": [
+          "https://chernigiv-rada.gov.ua/news/id-172279/",
+          "https://suspilne.media/amp/chernihiv/1433003-stoav-bila-bankomata-i-oskolok-vluciv-u-golovu-podrobici-zagibeli-colovika-u-cernigovi-vnaslidok-rosijskoi-ataki/",
+          "https://suspilne.media/amp/chernihiv/1433373-vin-siniv-na-ocah-ak-u-cernigovi-namagalisa-reanimuvati-colovika-akij-zaginuv-cerez-ataku-rf-video/"
+        ],
+        "status": "source-confirmed potential ledger omission; one death at the enterprise attack, not a separate ATM incident"
+      },
+      {
+        "settlement": "Teplodar",
+        "region": "Odesa region",
+        "incident_date": "2026-12-02",
+        "deaths": 3,
+        "victims": [
+          "Oleksii Voronenko, 36",
+          "Oleksandr Panchoshak, 61",
+          "Leonid Honcharuk, 66"
+        ],
+        "ledger_check": "No Teplodar record and no Odesa-region record dated 2 December in the 238-record ledger.",
+        "source_findings": [
+          "The Teplodar community's 3 December mourning notice names all three men and states that the fatal attack struck an enterprise in the community on 2 December.",
+          "One victim is identified as a resident of Biliaivka community. Residence does not change the incident settlement from Teplodar.",
+          "Contemporaneous reporting citing the Odesa Regional Prosecutor's Office confirms three civilian men aged 36, 61 and 66. The direct prosecutor statement was not independently retrieved during this check, so retain the municipal notice as the primary location-and-identity source and the reporting as corroboration."
+        ],
+        "sources": [
+          "https://trada.gov.ua/?p=91205",
+          "https://www.pravda.com.ua/news/2026/12/02/8065705/",
+          "https://www.ukrinform.ua/rubric-regions/4191066-kilkist-zagiblih-cerez-udar-rf-po-pidpriemstvu-na-odesini-zrosla-do-troh.html",
+          "https://interfax.com.ua/news/general/1246240.html",
+          "https://lb.ua/society/2026/12/02/785383_odeschini_rosiyskiy_udar.html"
+        ],
+        "status": "source-confirmed potential ledger omission; incident settlement Teplodar, not Biliaivka"
+      }
+    ]
+  }
 }
