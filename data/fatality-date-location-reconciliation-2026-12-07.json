@@ -198,8 +198,9 @@
     "records_with_provisional_community_to_settlement_assignment": 3,
     "records_with_settlement_field_containing_community_label": 1,
     "records_with_settlement_field_containing_aggregate_scope": 1,
-    "external_gap_incidents": 4,
-    "external_gap_deaths": 6
+    "external_gap_incidents": 10,
+    "external_gap_deaths": 21,
+    "external_gap_incident_leads_with_date_boundary": 2
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
@@ -208,7 +209,7 @@
     "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements.",
     "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion.",
     "normalized_location_model": "The audit now separates the fields needed for a usable location record: settlement, administrative raion, territorial community, city district and venue/local-area description. This is a proposed normalized view only. It preserves the original canonical values and makes explicit where a settlement is source-confirmed, provisional or absent.",
-    "external_gaps": "A cross-check against Kharkiv Regional Military Administration's Oct. 12 casualty roundup and the UN October report found four source-confirmed potential omissions totalling six deaths: three in Pisochyn, one in Kharkiv city, one near Makarykha, and one in Lozova on Oct. 12. None has a matching incident row in the current 238-record ledger. These are not canonical additions; they require the same scope, source and duplication checks as every other candidate."
+    "external_gaps": "The separate audit now consolidates ten source-confirmed potential omission leads totalling 21 reported deaths: the Oct. 11 Kharkiv-region cluster (five deaths across Pisochyn, Kharkiv and near Makarykha), the Oct. 12 Lozova death, the Oct. 13–14 Dnipropetrovsk regional cluster (three deaths, one unallocated), Kremenchuk (two), Rzhyshchiv (three), Chabany (three), Chernihiv (one) and Teplodar (three). These are not canonical additions. Several need final date, exact-site, identity or scope reconciliation before inclusion."
   },
   "records": [
     {
@@ -22935,6 +22936,141 @@
         "https://suspilne.media/kharkiv/1425689-vnaslidok-udariv-po-lozovij-zaginula-zinka-se-e-poraneni-dsns/",
         "https://www.ukrinform.ua/rubric-regions/4173635-vijska-rf-udarili-dronami-po-lozovij-na-harkivsini-zaginula-zinka-se-semero-ludej-postrazdali.html",
         "https://hk.npu.gov.ua/news/troie-liudei-zahynuly-shche-54-postrazhdaly-politseiski-zadokumentuvaly-naslidky-vorozhykh-udariv-viisk-rf-na-kharkivshchyni"
+      ]
+    },
+    {
+      "incident_date_window": [
+        "2026-10-13",
+        "2026-10-14"
+      ],
+      "settlement": null,
+      "region": "Dnipropetrovsk region",
+      "deaths": 3,
+      "location_breakdown": [
+        {
+          "incident_date": "2026-10-13",
+          "settlement": "Pavlohrad",
+          "deaths": 1,
+          "source_detail": "Ukrinform reports one person killed in Pavlohrad during attacks beginning the evening of Oct. 13."
+        },
+        {
+          "incident_date": "2026-10-13",
+          "settlement": null,
+          "community": "Myrove community",
+          "district": "Nikopol Raion",
+          "deaths": 1,
+          "source_detail": "Ukrinform reports one person killed in Nikopol district after attacks on the Myrove community. The exact village is not named."
+        },
+        {
+          "incident_date": "2026-10-14",
+          "settlement": null,
+          "deaths": 1,
+          "source_detail": "A later regional update reports one further death during Oct. 14 attacks but does not identify the settlement. The 3-death regional total is corroborated by Ukrinform's 14 Oct report."
+        }
+      ],
+      "canonical_check": "No Dnipropetrovsk-region incident records dated Oct. 13 or Oct. 14 appear in the 238-record canonical ledger. The 14 Oct report's three-death total is absent from the ledger.",
+      "status": "source_confirmed_regional_aggregate_potential_omission; two deaths have partial location attribution, one remains unallocated",
+      "sources": [
+        "https://www.ukrinform.ua/rubric-regions/4174170-rosiani-z-vecora-ponad-10-raziv-atakuvali-dnipropetrovsinu-troe-zagiblih-sestero-poranenih.html",
+        "https://dp.npu.gov.ua/news/dvi-liudyny-zahynuly-shche-visim-buly-poraneni-vnaslidok-obstriliv-dnipropetrovshchyny-slidchi-zafiksuvaly-naslidky-vluchan",
+        "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf"
+      ],
+      "important_caveat": "Do not create three settlement-level records from this aggregate until the third death and the exact incident dates/sites are reconciled. The UN letter groups the three deaths under 14 Oct, while local sources describe the reporting window as beginning the evening of 13 Oct."
+    },
+    {
+      "incident_date": "2026-10-07",
+      "settlement": "Kremenchuk",
+      "district": "Kremenchuk Raion",
+      "region": "Poltava region",
+      "deaths": 2,
+      "victim_details": [
+        "older woman",
+        "man born 1986"
+      ],
+      "site": "Residential area",
+      "canonical_check": "No Kremenchuk or Poltava-region incident record dated Oct. 7 in the canonical ledger.",
+      "status": "source_confirmed_potential_omission",
+      "sources": [
+        "https://npa.kremen.gov.ua/site/prescription?page=3&per-page=10",
+        "https://www.ukrinform.ua/amp/rubric-regions/4172075-u-kremencuci-8-zovtna-ogolosili-dnem-zalobi.html",
+        "https://pl.npu.gov.ua/news/na-poltavshchyni-dvi-liudyny-zahynuly-ta-semero-travmovani-politsiia-ta-sbu-dokumentuie-naslidky-vorozhoho-obstrilu-kremenchutskoi-hromady"
+      ]
+    },
+    {
+      "incident_date_window": [
+        "2026-10-19",
+        "2026-10-20"
+      ],
+      "settlement": "Rzhyshchiv",
+      "district": "Obukhiv Raion",
+      "region": "Kyiv region",
+      "deaths": 3,
+      "victim_details": [
+        "Andrii Varava",
+        "Tetiana Snisar",
+        "Natalia Semerun"
+      ],
+      "site": "Enterprise production and warehouse buildings",
+      "canonical_check": "No Kyiv-region incident record dated Oct. 19 or Oct. 20 and no Rzhyshchiv record in the canonical ledger.",
+      "status": "source_confirmed_potential_omission; incident date boundary unresolved",
+      "sources": [
+        "https://kagarlyk-mrada.gov.ua/ua/share-news/pg/201026556224283_n/",
+        "https://kagarlyk.city/articles/483233/ataka-vorozhih-droniv-pidstupnij-nichnij-udar-obirvav-zhittya-troh-rzhischivchan",
+        "https://npu.gov.ua/news/chetvero-zahyblykh-27-travmovanykh-sered-nykh-dity-politseiski-kyivshchyny-dokumentuiut-naslidky-vorozhykh-obstriliv"
+      ]
+    },
+    {
+      "incident_date": "2026-10-20",
+      "settlement": "Chabany",
+      "district": "Fastiv Raion",
+      "region": "Kyiv region",
+      "deaths": 3,
+      "site": "Roadside near the Kyiv–Odesa highway, civilian vehicles struck",
+      "canonical_check": "No Kyiv-region incident record dated Oct. 20 and no Chabany record in the canonical ledger.",
+      "status": "source_confirmed_potential_omission",
+      "sources": [
+        "https://kv.npu.gov.ua/news/troie-liudei-zahynuly-chetvero-postrazhdaly-politsiia-kyivshchyny-dokumentuie-naslidky-vorozhoho-udaru-po-trasi-u-chabanakh",
+        "https://www.pravda.com.ua/news/2026/10/20/8058860/",
+        "https://suspilne.media/amp/kyiv/1431889-e-zagibli-ta-travmovani-u-cabanah-na-kiivsini-vnaslidok-obstrilu-rf-zagorilisa-avtivki/"
+      ]
+    },
+    {
+      "incident_date": "2026-10-21",
+      "settlement": "Chernihiv",
+      "district": "Chernihiv Raion",
+      "region": "Chernihiv region",
+      "deaths": 1,
+      "victim_details": [
+        "Anatolii Stepanenko, 61"
+      ],
+      "site": "Private enterprise, victim struck by shrapnel near an ATM at shop entrance",
+      "canonical_check": "No Chernihiv-region incident record dated Oct. 21 and no Chernihiv record matching the death in the canonical ledger.",
+      "status": "source_confirmed_potential_omission",
+      "sources": [
+        "https://chernigiv-rada.gov.ua/news/id-172279/",
+        "https://suspilne.media/amp/chernihiv/1433003-stoav-bila-bankomata-i-oskolok-vluciv-u-golovu-podrobici-zagibeli-colovika-u-cernigovi-vnaslidok-rosijskoi-ataki/",
+        "https://suspilne.media/amp/chernihiv/1433373-vin-siniv-na-ocah-ak-u-cernigovi-namagalisa-reanimuvati-colovika-akij-zaginuv-cerez-ataku-rf-video/"
+      ]
+    },
+    {
+      "incident_date": "2026-12-02",
+      "settlement": "Teplodar",
+      "district": "Odesa Raion",
+      "region": "Odesa region",
+      "deaths": 3,
+      "victim_details": [
+        "Oleksii Voronenko, 36",
+        "Oleksandr Panchoshak, 61",
+        "Leonid Honcharuk, 66"
+      ],
+      "site": "Private enterprise",
+      "canonical_check": "No Teplodar or Odesa-region incident record dated Dec. 2 in the canonical ledger.",
+      "status": "source_confirmed_potential_omission",
+      "sources": [
+        "https://trada.gov.ua/?p=91205",
+        "https://www.pravda.com.ua/news/2026/12/02/8065705/",
+        "https://www.ukrinform.ua/rubric-regions/4191066-kilkist-zagiblih-cerez-udar-rf-po-pidpriemstvu-na-odesini-zrosla-do-troh.html",
+        "https://interfax.com.ua/news/general/1246240.html"
       ]
     }
   ]
