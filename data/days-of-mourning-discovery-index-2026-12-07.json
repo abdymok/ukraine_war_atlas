@@ -681,7 +681,7 @@
       "record_count": 238,
       "comparison": "Exact incident-date and settlement checks, followed by review of all records on each target date and the relevant region"
     },
-    "result": "All three leads remain potential omissions. No canonical records match the target settlement and incident date. No same-date record in the relevant region was found for Chernihiv or Teplodar. This is a reconciliation finding, not an instruction to add deaths without the project's remaining scope and evidence checks.",
+    "result": "The four potential omissions in this audit are Pisochyn (11 October), Chernihiv (21 October), Teplodar (2 December) and Kremenchuk (7 October). No canonical records match the target settlement and incident date. No same-date record in the relevant region was found for Chernihiv, Teplodar or Kremenchuk. The Odesa 9 November mourning notice is a matched control, not an omission. These are reconciliation findings, not instructions to add deaths without the project's remaining scope and evidence checks.",
     "cases": [
       {
         "settlement": "Pisochyn",
@@ -745,6 +745,45 @@
           "https://lb.ua/society/2026/12/02/785383_odeschini_rosiyskiy_udar.html"
         ],
         "status": "source-confirmed potential ledger omission; incident settlement Teplodar, not Biliaivka"
+      },
+      {
+        "settlement": "Kremenchuk",
+        "region": "Poltava region",
+        "incident_date": "2026-10-07",
+        "deaths": 2,
+        "ledger_check": "No Kremenchuk record and no Poltava-region record dated 7 October in the 238-record ledger. The only Kremenchuk records in the checked ledger are dated 29 October and 4 December.",
+        "source_findings": [
+          "Kremenchuk's mayor announced a day of mourning for the 7 October attack and said two city residents had been killed.",
+          "Poltava regional police confirm two deaths in the Kremenchuk community and identify the victims as an older woman and a man born in 1986.",
+          "The age of the woman differs between police updates, which give 72 and 74. This is an identity-detail discrepancy, not a difference in the reported death count.",
+          "The sources attribute the deaths to the attack on Kremenchuk's residential area. A separate hit on an enterprise in Kremenchuk district should not be assigned these deaths."
+        ],
+        "sources": [
+          "https://npa.kremen.gov.ua/site/prescription?page=3&per-page=10",
+          "https://www.ukrinform.ua/amp/rubric-regions/4172075-u-kremencuci-8-zovtna-ogolosili-dnem-zalobi.html",
+          "https://pl.npu.gov.ua/news/na-poltavshchyni-dvi-liudyny-zahynuly-ta-semero-travmovani-politsiia-ta-sbu-dokumentuiut-naslidky-vorozhoho-obstrilu-kremenchutskoi-hromady",
+          "https://pl.npu.gov.ua/news/kilkist-postrazhdalykh-unaslidok-raketnoho-obstrilu-kremenchutskoi-hromady-zrosla-do-34-osib",
+          "https://suspilne.media/poltava/1421851-h-101-ta-iskanderi-atakuvali-kremencuk-dvoe-zagiblih-41-ludina-travmovana/",
+          "https://poltava.to/news/88492/"
+        ],
+        "status": "source-confirmed potential ledger omission; exact victim identity and building-level venue still require reconciliation"
+      },
+      {
+        "settlement": "Odesa",
+        "region": "Odesa region",
+        "incident_date": "2026-11-09",
+        "deaths": 3,
+        "ledger_check": "Matched existing record UA-ODE-ODESA-2026-11-09-FOOD-WAREHOUSE in the canonical ledger.",
+        "source_findings": [
+          "Suspilne reports the city council declared 10 November a day of mourning for the 9 November attack.",
+          "The warehouse stored food supplies for kindergartens and schools. The local mourning notice corroborates the existing ledger venue and does not indicate a separate incident."
+        ],
+        "sources": [
+          "https://suspilne.media/odesa/1448653-v-odesi-ogolosili-den-zalobi-za-zagiblimi-vnaslidok-ataki-rf-2/",
+          "https://www.pravda.com.ua/eng/news/2026/11/09/8061916/",
+          "https://en.interfax.com.ua/news/general/1233425.html"
+        ],
+        "status": "matched existing incident; no ledger addition"
       }
     ]
   }
