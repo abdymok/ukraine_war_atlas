@@ -642,6 +642,75 @@
         "https://suspilne.media/odesa/1448653-v-odesi-ogolosili-den-zalobi-za-zagiblimi-vnaslidok-ataki-rf-2/"
       ],
       "reconciliation_status": "matched existing incident; local day-of-mourning notice corroborates the warehouse strike and venue"
+    },
+    {
+      "mourning_date": "2026-10-20",
+      "declaring_authorities_or_places": [
+        "Rzhyshchiv community"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-19",
+        "2026-10-20"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Rzhyshchiv",
+          "incident_date_candidates": [
+            "2026-10-19",
+            "2026-10-20"
+          ],
+          "venue": "Production and warehouse buildings at an enterprise in Rzhyshchiv. The victims are identified as enterprise workers.",
+          "reported_deaths_at_incident": 3,
+          "victim_names": [
+            "Andrii Varava",
+            "Tetiana Snisar",
+            "Natalia Semerun"
+          ],
+          "fatality_context": "The local report says the attack occurred overnight into 20 October. A 20 October Kyiv regional police bulletin reports three deaths and six injured in Obukhiv district, matching the local account. Retain the 19/20 October date boundary as unresolved until the original DSNS and mayoral timestamps are reconciled.",
+          "ledger_status": "No Kyiv-region incident record dated 19 or 20 October in the canonical 238-record ledger. No Rzhyshchiv record is present.",
+          "sources": [
+            "https://kagarlyk-mrada.gov.ua/ua/share-news/pg/201026556224283_n/",
+            "https://kagarlyk.city/articles/483233/ataka-vorozhih-droniv-pidstupnij-nichnij-udar-obirvav-zhittya-troh-rzhischivchan",
+            "https://npu.gov.ua/news/chetvero-zahyblykh-27-travmovanykh-sered-nykh-dity-politseiski-kyivshchyny-dokumentuiut-naslidky-vorozhykh-obstriliv",
+            "https://armyinform.com.ua/2026/10/20/zhertvamy-vorozhogo-udaru-po-kyyivshhyni-staly-try-lyudyny/"
+          ],
+          "important_caveat": "The Obukhiv-district police bulletin and the Rzhyshchiv local account appear to describe the same enterprise attack. Do not count them as separate events. The separate Chabany attack on the Kyiv–Odesa road occurred in Fastiv district."
+        }
+      ],
+      "source_urls": [
+        "https://kagarlyk-mrada.gov.ua/ua/share-news/pg/201026556224283_n/",
+        "https://kagarlyk.city/articles/483233/ataka-vorozhih-droniv-pidstupnij-nichnij-udar-obirvav-zhittya-troh-rzhischivchan"
+      ],
+      "reconciliation_status": "high-priority potential ledger omission; victim names and enterprise venue identified, incident date remains provisional across midnight"
+    },
+    {
+      "mourning_date": "2026-10-26",
+      "declaring_authorities_or_places": [
+        "Synelnykove"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-24"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Synelnykove",
+          "incident_date": "2026-10-24",
+          "venue": "Residential area",
+          "reported_deaths_at_incident": 4,
+          "ledger_status": "matched_existing_ledger_record_UA-DNE-SYNELNYKOVE-2026-10-24-DRONE-STRIKE",
+          "sources": [
+            "https://sinrada.gov.ua/entry/rozporyadzhennya-miskogo-golovi-vid-26-10-2026-r-265-0-3-26",
+            "https://sinrada.gov.ua/news/dmitro-zrazhevskij-pro-situaciyu-v-misti-1173",
+            "https://www.pravda.com.ua/eng/news/2026/10/25/8059602/"
+          ],
+          "important_caveat": "The local mayor's notice confirms the final incident toll after a hospital death on 25 October. This is a matched control and not a new ledger addition."
+        }
+      ],
+      "source_urls": [
+        "https://sinrada.gov.ua/entry/rozporyadzhennya-miskogo-golovi-vid-26-10-2026-r-265-0-3-26",
+        "https://sinrada.gov.ua/news/dmitro-zrazhevskij-pro-situaciyu-v-misti-1173"
+      ],
+      "reconciliation_status": "matched existing incident; official municipal mourning notice confirms the later final toll"
     }
   ],
   "out_of_scope_or_contextual_hits": [
@@ -681,7 +750,7 @@
       "record_count": 238,
       "comparison": "Exact incident-date and settlement checks, followed by review of all records on each target date and the relevant region"
     },
-    "result": "The four potential omissions in this audit are Pisochyn (11 October), Chernihiv (21 October), Teplodar (2 December) and Kremenchuk (7 October). No canonical records match the target settlement and incident date. No same-date record in the relevant region was found for Chernihiv, Teplodar or Kremenchuk. The Odesa 9 November mourning notice is a matched control, not an omission. These are reconciliation findings, not instructions to add deaths without the project's remaining scope and evidence checks.",
+    "result": "The six potential omissions in this audit are Pisochyn (11 October), Chernihiv (21 October), Teplodar (2 December), Kremenchuk (7 October), Rzhyshchiv (overnight 19–20 October) and Chabany (20 October). No canonical records match the target settlement and incident date. No same-date record in the relevant region was found for Chernihiv, Teplodar, Kremenchuk, Rzhyshchiv or Chabany. The Odesa 9 November and Synelnykove 24 October mourning notices are matched controls, not omissions. These are reconciliation findings, not instructions to add deaths without the project's remaining scope and evidence checks.",
     "cases": [
       {
         "settlement": "Pisochyn",
@@ -784,7 +853,85 @@
           "https://en.interfax.com.ua/news/general/1233425.html"
         ],
         "status": "matched existing incident; no ledger addition"
+      },
+      {
+        "settlement": "Rzhyshchiv",
+        "region": "Kyiv region",
+        "incident_date_candidates": [
+          "2026-10-19",
+          "2026-10-20"
+        ],
+        "deaths": 3,
+        "ledger_check": "No Kyiv-region incident record dated 19 or 20 October in the 238-record ledger. No Rzhyshchiv record is present.",
+        "source_findings": [
+          "Kaharlick City reports that an overnight attack on Rzhyshchiv destroyed production and warehouse buildings at an enterprise and killed three workers.",
+          "The local report names Andrii Varava, Tetiana Snisar and Natalia Semerun.",
+          "Kyiv regional police independently report three deaths and six injured in Obukhiv district on 20 October. This matches the Rzhyshchiv enterprise attack and should not be counted as another incident.",
+          "The source chronology straddles midnight. The local report says the attack took place overnight into 20 October, while a secondary local channel describes it as 19 October. Preserve both date candidates pending primary timestamp reconciliation."
+        ],
+        "sources": [
+          "https://kagarlyk-mrada.gov.ua/ua/share-news/pg/201026556224283_n/",
+          "https://kagarlyk.city/articles/483233/ataka-vorozhih-droniv-pidstupnij-nichnij-udar-obirvav-zhittya-troh-rzhischivchan",
+          "https://npu.gov.ua/news/chetvero-zahyblykh-27-travmovanykh-sered-nykh-dity-politseiski-kyivshchyny-dokumentuiut-naslidky-vorozhykh-obstriliv",
+          "https://armyinform.com.ua/2026/10/20/zhertvamy-vorozhogo-udaru-po-kyyivshhyni-staly-try-lyudyny/"
+        ],
+        "status": "source-confirmed potential ledger omission; date boundary remains unresolved"
+      },
+      {
+        "settlement": "Chabany",
+        "region": "Kyiv region",
+        "incident_date": "2026-10-20",
+        "deaths": 3,
+        "ledger_check": "No Kyiv-region incident record dated 20 October and no Chabany record in the 238-record ledger.",
+        "source_findings": [
+          "Kyiv regional police report a separate attack on the road in Fastiv district, with civilian vehicles burning.",
+          "The Kyiv Regional Prosecutor's Office, as cited by Ukrainska Pravda and Suspilne, identifies the location as Chabany near the Kyiv–Odesa highway.",
+          "This is distinct from the Rzhyshchiv enterprise attack in Obukhiv district on the same overnight period."
+        ],
+        "sources": [
+          "https://kv.npu.gov.ua/news/troie-liudei-zahynuly-chetvero-postrazhdaly-politsiia-kyivshchyny-dokumentuie-naslidky-vorozhoho-udaru-po-trasi-u-chabanakh",
+          "https://www.pravda.com.ua/news/2026/10/20/8058860/",
+          "https://suspilne.media/amp/kyiv/1431889-e-zagibli-ta-travmovani-u-cabanah-na-kiivsini-vnaslidok-obstrilu-rf-zagorilisa-avtivki/"
+        ],
+        "status": "source-confirmed potential ledger omission"
+      },
+      {
+        "settlement": "Synelnykove",
+        "region": "Dnipropetrovsk region",
+        "incident_date": "2026-10-24",
+        "deaths": 4,
+        "ledger_check": "Matched existing record UA-DNE-SYNELNYKOVE-2026-10-24-DRONE-STRIKE.",
+        "source_findings": [
+          "The city council's 26 October notice confirms a day of mourning for the 24 October attack.",
+          "The notice confirms the later final toll after a victim died in hospital on 25 October."
+        ],
+        "sources": [
+          "https://sinrada.gov.ua/entry/rozporyadzhennya-miskogo-golovi-vid-26-10-2026-r-265-0-3-26",
+          "https://sinrada.gov.ua/news/dmitro-zrazhevskij-pro-situaciyu-v-misti-1173"
+        ],
+        "status": "matched existing incident; no ledger addition"
       }
     ]
-  }
+  },
+  "additional_reconciliation_leads": [
+    {
+      "discovery_date": "2026-12-07",
+      "discovery_method": "Cross-check of Kyiv regional police and prosecutor reporting found a separate fatal attack not surfaced by the mourning-notice search.",
+      "settlement": "Chabany",
+      "district": "Fastiv district",
+      "region": "Kyiv region",
+      "incident_date": "2026-10-20",
+      "venue": "Roadside near the Kyiv–Odesa highway, where civilian vehicles caught fire",
+      "reported_deaths_at_incident": 3,
+      "reported_injured": 4,
+      "ledger_status": "No Kyiv-region incident record dated 20 October and no Chabany record in the canonical 238-record ledger. Potential omission.",
+      "sources": [
+        "https://kv.npu.gov.ua/news/troie-liudei-zahynuly-chetvero-postrazhdaly-politsiia-kyivshchyny-dokumentuie-naslidky-vorozhoho-udaru-po-trasi-u-chabanakh",
+        "https://www.pravda.com.ua/news/2026/10/20/8058860/",
+        "https://suspilne.media/amp/kyiv/1431889-e-zagibli-ta-travmovani-u-cabanah-na-kiivsini-vnaslidok-obstrilu-rf-zagorilisa-avtivki/",
+        "https://lb.ua/society/2026/10/20/774670_rf_dronom_vdarila_dorozi.html"
+      ],
+      "important_caveat": "This is separate from the Rzhyshchiv enterprise attack in Obukhiv district. The two locations and police district attributions distinguish the incidents."
+    }
+  ]
 }
