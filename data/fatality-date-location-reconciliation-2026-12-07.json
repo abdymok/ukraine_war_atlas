@@ -66,7 +66,7 @@
     "provisional_settlement_candidates_from_null_rows": 0,
     "district_missing_records": 124,
     "deaths_in_records_without_district": 273,
-    "records_missing_district_with_unique_geography_candidate": 102,
+    "records_missing_district_with_unique_geography_candidate": 104,
     "deaths_in_those_records": 213,
     "records_independently_reconciled_date": 237,
     "records_pending_date_source_review": 1,
@@ -208,13 +208,14 @@
     "records_with_secondary_settlement_claim_not_accepted": 1,
     "normalized_settlement_unassigned_records": 27,
     "normalized_settlement_unassigned_after_confirmed_candidate_resolutions": 25,
-    "date_field_correction_recommendations": 2
+    "date_field_correction_recommendations": 2,
+    "records_missing_district_without_unique_geography_candidate": 20
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
     "date_review": "237 of 238 ledger records now have a source-reconciled date. One confirmed date-field error remains: the two Sloviansk deaths should be dated Nov. 17 rather than Nov. 16. Two further date-field corrections are recommended: Lypova Dolyna (Nov. 7 to Nov. 6) and Ladyzhyn (Nov. 9 to Nov. 10). One date window remains unresolved: the Zaporizhia city/district aggregate reported over the Nov. 20–21 24-hour window.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
-    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements. The normalized view also corrects eight misleading settlement-field values: five 'Near [place]' proximity descriptions, two territorial-community names (Krasnopillia and Seredyno-Budska), and one Zaporizhia city-plus-district aggregate. These are retained as location details/community/aggregate scope, not treated as individual settlements. The Brovary fatality remains district-only because the Bohdanivka link has an unresolved victim-age discrepancy.",
+    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements. The normalized view also corrects eight misleading settlement-field values: five 'Near [place]' proximity descriptions, two territorial-community names (Krasnopillia and Seredyno-Budska), and one Zaporizhia city-plus-district aggregate. These are retained as location details/community/aggregate scope, not treated as individual settlements. The Brovary fatality remains district-only because the Bohdanivka link has an unresolved victim-age discrepancy. The administrative crosswalk now also assigns raion-level geography to the Seredyno-Budska (Shostka), Krasnopillia (Sumy), Marhanets (Nikopol), Derhachi (Kharkiv), Kherson (Kherson) and Komyshuvakha (Zaporizhia) communities. These are raion-level placements only and do not resolve the exact settlement within each community or nearby-reference area.",
     "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion.",
     "normalized_location_model": "The audit now separates the fields needed for a usable location record: settlement, administrative raion, territorial community, city district and venue/local-area description. This is a proposed normalized view only. It preserves the original canonical values and makes explicit where a settlement is source-confirmed, provisional or absent.",
     "external_gaps": "The separate audit now consolidates 12 source-confirmed potential omission leads totalling 24 reported deaths: the Oct. 8 Dnipropetrovsk cluster (two in Vasylkivka community and one in Chervonohryhorivka community), the Oct. 11 Kharkiv-region cluster (five across Pisochyn, Kharkiv and near Makarykha), the Oct. 12 Lozova death, the Oct. 13–14 Dnipropetrovsk regional cluster (three deaths, one unallocated), Kremenchuk (two), Rzhyshchiv (three), Chabany (three), Chernihiv (one) and Teplodar (three). These are not canonical additions. Several need final date, exact-site, identity or scope reconciliation before inclusion."
@@ -4428,17 +4429,24 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "ZMINA identifies a village in Marhanets community, but does not name the village. Keep community/district level.",
+        "review_note": "ZMINA identifies a village in Marhanets community, but does not name the village. Keep community/district level. The Ministry of Reintegration's official territorial list places Marhanetska community under Nikopol Raion.",
         "district_field_semantics": "territorial_community",
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Dnipropetrovsk region",
-          "administrative_raion": null,
+          "administrative_raion": "Nikopol Raion",
           "territorial_community": "Marhanets community",
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "as_recorded",
+          "administrative_raion_basis": "official_community_to_raion_crosswalk"
+        },
+        "administrative_geography_candidate": {
+          "district": "Nikopol Raion",
+          "status": "official_community_to_raion_crosswalk",
+          "source_url": "https://dp-reintegration.gov.ua/wp-content/uploads/2026/02/List-of-territories-where-hostilities-are-were-conducted-or-temporarily-occupied-by-the-Russian-Federation_order_114.pdf#page=163",
+          "note": "The Ministry of Reintegration's official territorial list places Marhanetska community under Nikopol Raion."
         }
       },
       "overlap_note": null,
@@ -4446,7 +4454,16 @@
         "settlement_not_assigned",
         "district_field_contains_territorial_community_not_raion"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Official Ukrainian administrative/community geography source",
+          "url": "https://dp-reintegration.gov.ua/wp-content/uploads/2026/02/List-of-territories-where-hostilities-are-were-conducted-or-temporarily-occupied-by-the-Russian-Federation_order_114.pdf#page=163",
+          "supports": [
+            "administrative_raion"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE",
@@ -8241,21 +8258,37 @@
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Zaporizhia region",
-          "administrative_raion": "Zaporizhia district",
+          "administrative_raion": "Zaporizhia Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
           "settlement_status": "nearby_reference_not_settlement",
-          "location_detail": "Near Komyshuvakha; exact site not reported"
+          "location_detail": "Near Komyshuvakha; exact site not reported",
+          "administrative_raion_basis": "official_community_to_raion_crosswalk"
         },
-        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Komyshuvakha; exact site not reported) and leave normalized settlement null."
+        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Komyshuvakha; exact site not reported) and leave normalized settlement null. The official territorial list places Komyshuvaska community under Zaporizhia Raion. The incident is described as near Komyshuvakha, not inside a confirmed settlement.",
+        "administrative_geography_candidate": {
+          "district": "Zaporizhia Raion",
+          "status": "official_community_to_raion_crosswalk",
+          "source_url": "https://dp-reintegration.gov.ua/wp-content/uploads/2026/02/List-of-territories-where-hostilities-are-were-conducted-or-temporarily-occupied-by-the-Russian-Federation_order_114.pdf#page=16",
+          "note": "The official territorial list places Komyshuvaska community under Zaporizhia Raion. The incident is described as near Komyshuvakha, not inside a confirmed settlement."
+        }
       },
       "overlap_note": null,
       "review_flags": [
         "geography_layer_follow_up"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Official Ukrainian administrative/community geography source",
+          "url": "https://dp-reintegration.gov.ua/wp-content/uploads/2026/02/List-of-territories-where-hostilities-are-were-conducted-or-temporarily-occupied-by-the-Russian-Federation_order_114.pdf#page=16",
+          "supports": [
+            "administrative_raion"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DON-BILENKE-2026-11-02-FPV",
@@ -10605,22 +10638,38 @@
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Kharkiv region",
-          "administrative_raion": null,
+          "administrative_raion": "Kharkiv Raion",
           "territorial_community": "Derhachi community",
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
           "settlement_status": "nearby_reference_not_settlement",
-          "location_detail": "Near Bezruky; exact site not reported"
+          "location_detail": "Near Bezruky; exact site not reported",
+          "administrative_raion_basis": "official_community_to_raion_crosswalk"
         },
-        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Bezruky; exact site not reported) and leave normalized settlement null."
+        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Bezruky; exact site not reported) and leave normalized settlement null. The Derhachi territorial community is in Kharkiv Raion. The exact settlement remains unconfirmed because the incident is described as near Bezruky.",
+        "administrative_geography_candidate": {
+          "district": "Kharkiv Raion",
+          "status": "official_community_to_raion_crosswalk",
+          "source_url": "https://cities4cities.eu/community/derhachi-territorial-community/",
+          "note": "The Derhachi territorial community is in Kharkiv Raion. The exact settlement remains unconfirmed because the incident is described as near Bezruky."
+        }
       },
       "overlap_note": null,
       "review_flags": [
         "geography_layer_follow_up",
         "district_field_contains_territorial_community_not_raion"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Official Ukrainian administrative/community geography source",
+          "url": "https://cities4cities.eu/community/derhachi-territorial-community/",
+          "supports": [
+            "administrative_raion"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-ODE-ODESA-2026-11-07-INFRASTRUCTURE-STRIKE",
@@ -11593,17 +11642,24 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Police identify a village in Marhanets community and a private home, but do not name the village. Keep community level.",
+        "review_note": "Police identify a village in Marhanets community and a private home, but do not name the village. Keep community level. The Ministry of Reintegration's official territorial list places Marhanetska community under Nikopol Raion.",
         "district_field_semantics": "territorial_community",
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Dnipropetrovsk region",
-          "administrative_raion": null,
+          "administrative_raion": "Nikopol Raion",
           "territorial_community": "Marhanets community",
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "as_recorded",
+          "administrative_raion_basis": "official_community_to_raion_crosswalk"
+        },
+        "administrative_geography_candidate": {
+          "district": "Nikopol Raion",
+          "status": "official_community_to_raion_crosswalk",
+          "source_url": "https://dp-reintegration.gov.ua/wp-content/uploads/2026/02/List-of-territories-where-hostilities-are-were-conducted-or-temporarily-occupied-by-the-Russian-Federation_order_114.pdf#page=163",
+          "note": "The Ministry of Reintegration's official territorial list places Marhanetska community under Nikopol Raion."
         }
       },
       "overlap_note": null,
@@ -11611,7 +11667,16 @@
         "settlement_not_assigned",
         "district_field_contains_territorial_community_not_raion"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Official Ukrainian administrative/community geography source",
+          "url": "https://dp-reintegration.gov.ua/wp-content/uploads/2026/02/List-of-territories-where-hostilities-are-were-conducted-or-temporarily-occupied-by-the-Russian-Federation_order_114.pdf#page=163",
+          "supports": [
+            "administrative_raion"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-11-10-ATTACKS",
@@ -14452,22 +14517,38 @@
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Kherson region",
-          "administrative_raion": null,
+          "administrative_raion": "Kherson Raion",
           "territorial_community": "Kherson community",
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
           "settlement_status": "nearby_reference_not_settlement",
-          "location_detail": "Near Sadove; exact site not reported"
+          "location_detail": "Near Sadove; exact site not reported",
+          "administrative_raion_basis": "official_community_to_raion_crosswalk"
         },
-        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Sadove; exact site not reported) and leave normalized settlement null."
+        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Sadove; exact site not reported) and leave normalized settlement null. The official territorial list places Khersonska urban territorial community in Kherson Raion. The exact site remains only 'near Sadove'.",
+        "administrative_geography_candidate": {
+          "district": "Kherson Raion",
+          "status": "official_community_to_raion_crosswalk",
+          "source_url": "https://dp-reintegration.gov.ua/wp-content/uploads/2025/02/List-of-territories-where-hostilities-are-were-conducted-or-temporarily-occupied-by-the-Russian-Federation_order-415.pdf#page=331",
+          "note": "The official territorial list places Khersonska urban territorial community in Kherson Raion. The exact site remains only 'near Sadove'."
+        }
       },
       "overlap_note": null,
       "review_flags": [
         "geography_layer_follow_up",
         "district_field_contains_territorial_community_not_raion"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Official Ukrainian administrative/community geography source",
+          "url": "https://dp-reintegration.gov.ua/wp-content/uploads/2025/02/List-of-territories-where-hostilities-are-were-conducted-or-temporarily-occupied-by-the-Russian-Federation_order-415.pdf#page=331",
+          "supports": [
+            "administrative_raion"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KIR-SVITLOVODSK-2026-11-16-FOOD-PROCESSING-STRIKE",
@@ -17539,21 +17620,37 @@
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Sumy region",
-          "administrative_raion": null,
+          "administrative_raion": "Shostka Raion",
           "territorial_community": "Seredyno-Budska community",
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "community_only_exact_settlement_not_reported"
+          "settlement_status": "community_only_exact_settlement_not_reported",
+          "administrative_raion_basis": "official_community_to_raion_crosswalk"
         },
-        "review_note": "The source identifies Seredyno-Budska community, not a specific settlement. The canonical settlement field contains the territorial-community label. In the normalized audit view, keep the community and leave settlement null."
+        "review_note": "The source identifies Seredyno-Budska community, not a specific settlement. The canonical settlement field contains the territorial-community label. In the normalized audit view, keep the community and leave settlement null. The official Decentralization community map places Seredyno-Budska community in Shostka Raion.",
+        "administrative_geography_candidate": {
+          "district": "Shostka Raion",
+          "status": "official_community_to_raion_crosswalk",
+          "source_url": "https://decentralization.ua/uploads/new_community/map_pdf/4570/%D0%A1%D0%95%D0%A0%D0%95%D0%94%D0%98%D0%9D%D0%9E-%D0%91%D0%A3%D0%94%D0%A1%D0%AC%D0%9A%D0%90_%D0%A2%D0%95%D0%A0%D0%98%D0%A2%D0%9E%D0%A0%D0%86%D0%90%D0%9B%D0%AC%D0%9D%D0%90_%D0%93%D0%A0%D0%9E%D0%9C%D0%90%D0%94%D0%90.pdf",
+          "note": "The official Decentralization community map places Seredyno-Budska community in Shostka Raion."
+        }
       },
       "overlap_note": null,
       "review_flags": [
         "geography_layer_follow_up",
         "settlement_field_contains_community_label"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Official Ukrainian administrative/community geography source",
+          "url": "https://decentralization.ua/uploads/new_community/map_pdf/4570/%D0%A1%D0%95%D0%A0%D0%95%D0%94%D0%98%D0%9D%D0%9E-%D0%91%D0%A3%D0%94%D0%A1%D0%AC%D0%9A%D0%90_%D0%A2%D0%95%D0%A0%D0%98%D0%A2%D0%9E%D0%A0%D0%86%D0%90%D0%9B%D0%AC%D0%9D%D0%90_%D0%93%D0%A0%D0%9E%D0%9C%D0%90%D0%94%D0%90.pdf",
+          "supports": [
+            "administrative_raion"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-23-PRIVATE-CLINIC",
@@ -20054,21 +20151,37 @@
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Sumy region",
-          "administrative_raion": null,
+          "administrative_raion": "Sumy Raion",
           "territorial_community": "Krasnopillia community",
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "community_only_exact_settlement_not_reported"
+          "settlement_status": "community_only_exact_settlement_not_reported",
+          "administrative_raion_basis": "official_community_to_raion_crosswalk"
         },
-        "review_note": "The source identifies Krasnopillia community, not a settlement named Krasnopillia. The current settlement field contains a territorial-community label. In the normalized location, leave settlement null and store Krasnopillia as the community until the village is identified."
+        "review_note": "The source identifies Krasnopillia community, not a settlement named Krasnopillia. The current settlement field contains a territorial-community label. In the normalized location, leave settlement null and store Krasnopillia as the community until the village is identified. The official Decentralization community page identifies Krasnopilska community as part of Sumy Raion.",
+        "administrative_geography_candidate": {
+          "district": "Sumy Raion",
+          "status": "official_community_to_raion_crosswalk",
+          "source_url": "https://decentralization.gov.ua/en/newgromada/4553?page=2",
+          "note": "The official Decentralization community page identifies Krasnopilska community as part of Sumy Raion."
+        }
       },
       "overlap_note": null,
       "review_flags": [
         "geography_layer_follow_up",
         "settlement_field_contains_community_label"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Official Ukrainian administrative/community geography source",
+          "url": "https://decentralization.gov.ua/en/newgromada/4553?page=2",
+          "supports": [
+            "administrative_raion"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-ZHY-MALYN-2026-11-27-BANKNOTE-FACTORY-STRIKE",
