@@ -62,8 +62,8 @@
     "no_candidate_geography": 7,
     "not_in_crosswalk": 1,
     "manual_geography_resolutions": 8,
-    "source_supported_settlement_resolutions_from_null_rows": 1,
-    "provisional_settlement_candidates_from_null_rows": 1,
+    "source_supported_settlement_resolutions_from_null_rows": 2,
+    "provisional_settlement_candidates_from_null_rows": 0,
     "district_missing_records": 124,
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
@@ -73,7 +73,7 @@
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
     "date_review": "235 records carry at least one source metadata tag for incident_date. Three do not, although the attached source narratives identify the attack date. All 238 date fields still require a source-level pass. Eight identifiers embed a date that differs from the incident_date field. Four are the Donetsk event-date corrections already documented in the project's Dec. 5 methodology note; the remaining four also appear to have stale identifiers rather than incorrect incident_date fields. Identifier dates are not source evidence.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
-    "location_review": "The 21 settlement-null records cover 23 deaths. One is source-resolved to Nikopol (Dec. 1). The Nov. 22 Bila Tserkva district death has Salyvinky as a provisional candidate pending primary-source confirmation. Among the other records, 153 settlement names have unique geography candidates after record-level filtering, including eight manual resolutions that corrected crosswalk omissions or false ambiguities. One Fedorivka remains genuinely ambiguous. Seven named or approximate places still need a better geography match, and one label is absent from the crosswalk. Forty-seven Kyiv and Zaporizhia city records need the city geography layer. Separately, 102 records lacking a district field now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths. Those are proposed administrative geography values in this audit, not canonical edits."
+    "location_review": "The 21 settlement-null records cover 23 deaths. One is source-resolved to Nikopol (Dec. 1). The Nov. 22 Bila Tserkva district death is now source-resolved to Salyvinky, Hrebinka community, Bila Tserkva Raion. Among the other records, 153 settlement names have unique geography candidates after record-level filtering, including eight manual resolutions that corrected crosswalk omissions or false ambiguities. One Fedorivka remains genuinely ambiguous. Seven named or approximate places still need a better geography match, and one label is absent from the crosswalk. Forty-seven Kyiv and Zaporizhia city records need the city geography layer. Separately, 102 records lacking a district field now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths. Those are proposed administrative geography values in this audit, not canonical edits."
   },
   "records": [
     {
@@ -13860,20 +13860,31 @@
         "incident_id_date_matches_field": true
       },
       "location_audit": {
-        "status": "settlement_not_assigned",
+        "status": "manual_settlement_and_raion_resolved",
         "candidate": null,
         "candidates": [],
-        "review_note": "A Nov. 23 Kyiv Oblast mourning notice suggests Salyvinky as the settlement for the fatal house strike. Keep Salyvinky provisional until the primary police/prosecutor report or original OVA post confirms that this notice refers to this exact one-death record.",
+        "review_note": "Resolved. Kyiv Regional Prosecutor's Office states that the Nov. 22 drone strike destroyed a house in Salyvinky, Hrebinka community, killing a 42-year-old man and severely injuring his wife. This is the same one-death record currently stored only at Bila Tserkva district level. It is not the separate drone-debris injuries in Bila Tserkva city.",
         "source_supported_candidate": {
           "settlement": "Salyvinky",
-          "basis": "Regional day-of-mourning notice identifies a house fatality in Salyvinky; it appears to match the canonical district-level one-death record.",
-          "status": "provisional; primary police/prosecutor confirmation still required"
+          "district": "Bila Tserkva Raion",
+          "community": "Hrebinka settlement territorial community",
+          "katottg_id": "UA32020050090041306",
+          "basis": "Kyiv Regional Prosecutor's Office directly identifies the fatal drone strike in Salyvinky, Hrebinka community, and names the victim as a 42-year-old man. The official KATOTTH listing confirms Salyvinky in Bila Tserkva Raion.",
+          "status": "high confidence; primary prosecutor source and KATOTTH match"
+        },
+        "administrative_geography_candidate": {
+          "settlement": "Salyvinky",
+          "district": "Bila Tserkva Raion",
+          "region": "Kyiv region",
+          "katottg_id": "UA32020050090041306",
+          "status": "source_confirmed_primary_and_official_administrative_register",
+          "note": "Canonical settlement field remains unchanged pending deliberate update."
         }
       },
       "overlap_note": null,
       "review_flags": [
         "settlement_not_assigned",
-        "provisional_settlement_candidate_requires_primary_confirmation"
+        "settlement_candidate_supported_by_primary_source_pending_canonical_update"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
