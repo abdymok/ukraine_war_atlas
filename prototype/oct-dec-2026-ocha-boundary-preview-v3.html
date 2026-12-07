@@ -2,24 +2,24 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ukraine, 90 days — OCHA-boundary map preview</title>
 <style>
-:root{color-scheme:dark;--bg:#191b1a;--panel:#232624;--ink:#eeeae1;--muted:#a9aaa4;--line:#454a46;--red:#c83d3d;--yellow:#e5b84b}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Georgia,serif}
-header{padding:20px 24px 14px;border-bottom:1px solid var(--line)}h1{font-size:clamp(26px,4vw,40px);font-weight:400;margin:0 0 5px}.dek{margin:0;color:#c4c4bc}
-main{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:14px;padding:14px}
-#mapbox{background:#dfe1dd;border:1px solid #59605b;height:min(72vw,650px);min-height:520px;max-height:650px;position:relative;align-self:start}
-svg{width:100%;height:100%;min-height:0;display:block;background:#e5e7e2}
+:root{color-scheme:light;--bg:#ffffff;--panel:#ffffff;--ink:#171717;--muted:#666666;--line:#d8d8d8;--red:#c83d3d;--yellow:#d9a92e}
+*{box-sizing:border-box}html,body{background:#ffffff}body{margin:0;background:#ffffff;color:var(--ink);font:15px/1.45 Georgia,serif}
+header{padding:20px 24px 14px;border-bottom:1px solid var(--line);background:#ffffff}h1{font-size:clamp(26px,4vw,40px);font-weight:400;margin:0 0 5px}.dek{margin:0;color:#555555}
+main{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px;padding:14px;background:#ffffff}
+#mapbox{background:#ffffff;border:1px solid #d8d8d8;height:min(82vw,820px);min-height:620px;max-height:820px;position:relative;align-self:start}
+svg{width:100%;height:100%;min-height:0;display:block;background:#ffffff}
 #detail{max-height:220px;overflow:auto}
-aside{display:grid;align-content:start;gap:10px}.panel{background:var(--panel);border:1px solid var(--line);padding:12px}
+aside{display:grid;align-content:start;gap:10px}.panel{background:#ffffff;border:1px solid var(--line);padding:12px}
 h2{font-size:17px;font-weight:400;margin:0 0 8px}#date{font-size:24px;margin-bottom:6px}
 input{width:100%;accent-color:var(--red)}.ticks{display:flex;justify-content:space-between;color:var(--muted);font:11px Arial}
-.counts{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}.count{background:#191c1a;border:1px solid #363b37;padding:8px}
+.counts{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}.count{background:#ffffff;border:1px solid #e2e2e2;padding:8px}
 .count b{display:block;font:21px Arial}.count span{display:block;color:var(--muted);font:10px Arial;text-transform:uppercase}
-.red{color:#e26b65}.yellow{color:#f0ca69}.legend{font:12px/1.6 Arial;color:#d7d8d1}
-.note{font:11px/1.5 Arial;color:var(--muted)}#detail{white-space:pre-wrap;font:12px/1.45 Arial;color:#ddd}
-footer{padding:12px 24px 18px;border-top:1px solid var(--line);font:11px/1.5 Arial;color:var(--muted)}
+.red{color:#b72e2e}.yellow{color:#9b7418}.legend{font:12px/1.6 Arial;color:#333333}
+.note{font:11px/1.5 Arial;color:var(--muted)}#detail{white-space:pre-wrap;font:12px/1.45 Arial;color:#333333}
+footer{padding:12px 24px 18px;border-top:1px solid var(--line);font:11px/1.5 Arial;color:var(--muted);background:#ffffff}
 circle{cursor:pointer;stroke-width:1.1}.mark{opacity:.76}.mark:hover{opacity:1;stroke:#111;stroke-width:2.5}
-@media(max-width:850px){main{grid-template-columns:1fr;padding:8px}#mapbox{height:65vw;min-height:390px;max-height:520px}svg{min-height:0}aside{grid-template-columns:1fr 1fr}.timeline,.legendbox{grid-column:1/-1}}
-@media(max-width:520px){header{padding:15px}main{padding:7px}#mapbox{height:68vw;min-height:360px;max-height:440px}svg{min-height:0}.panel{padding:9px}#date{font-size:20px}}
+@media(max-width:850px){main{grid-template-columns:1fr;padding:8px}#mapbox{height:78vw;min-height:500px;max-height:700px}svg{min-height:0}aside{grid-template-columns:1fr 1fr}.timeline,.legendbox{grid-column:1/-1}}
+@media(max-width:520px){header{padding:15px}main{padding:7px}#mapbox{height:76vw;min-height:430px;max-height:560px}svg{min-height:0}.panel{padding:9px}#date{font-size:20px}}
 </style>
 <header><div style="font:11px Arial;letter-spacing:.14em;text-transform:uppercase;color:#c6a7a0">Ukraine · 1 October — 29 December 2026</div><h1>Ninety days, accumulating</h1><p class="dek">A self-contained preview. Move the date forward. The marks remain.</p></header>
 <main><div id="mapbox"><svg id="map" viewBox="0 0 900 650" role="img" aria-label="Map of Ukraine with official OCHA administrative boundaries and georeferenced observation marks"></svg></div>
@@ -37,7 +37,7 @@ const xy=([lon,lat])=>[35+(lon-lon0)/(lon1-lon0)*820,30+(lat1-lat)/(lat1-lat0)*5
 const svg=document.getElementById('map'),ns='http://www.w3.org/2000/svg';
 function el(tag,attrs,parent=svg){const n=document.createElementNS(ns,tag);Object.entries(attrs||{}).forEach(([k,v])=>n.setAttribute(k,v));parent.appendChild(n);return n}
 const boundaryLayer=el('g',{'aria-label':'OCHA administrative boundaries'});
-const boundaryStatus=el('text',{x:450,y:625,fill:'#626a63','font-size':12,'font-family':'Arial','text-anchor':'middle'},svg);
+const boundaryStatus=el('text',{x:450,y:625,fill:'#555555','font-size':12,'font-family':'Arial','text-anchor':'middle'},svg);
 boundaryStatus.textContent='Loading archived OCHA administrative boundaries…';
 function ringPath(ring){return ring.map((p,i)=>{const q=xy(p);return (i?'L':'M')+q[0].toFixed(2)+','+q[1].toFixed(2)}).join(' ')+' Z'}
 function geometryPath(g){
@@ -55,7 +55,7 @@ async function loadBoundaries(){
     if(!a0.features?.length||a1.features?.length!==27)throw new Error('Unexpected boundary feature count');
     for(const f of a1.features){
       const d=geometryPath(f.geometry);
-      if(d)el('path',{d,fill:'#f2f2ec',stroke:'#a3aaa3','stroke-width':1,'fill-rule':'evenodd','vector-effect':'non-scaling-stroke'},boundaryLayer);
+      if(d)el('path',{d,fill:'#ffffff',stroke:'#a3aaa3','stroke-width':1,'fill-rule':'evenodd','vector-effect':'non-scaling-stroke'},boundaryLayer);
     }
     for(const f of a0.features){
       const d=geometryPath(f.geometry);
@@ -70,12 +70,12 @@ async function loadBoundaries(){
 }
 loadBoundaries();
 const places=[['Lviv',24.03,49.84],['Kyiv',30.52,50.45],['Kharkiv',36.23,49.99],['Odesa',30.73,46.48],['Dnipro',35.05,48.46],['Zaporizhia',35.14,47.84],['Kherson',32.62,46.64],['Donetsk',37.80,48.00],['Chernihiv',31.29,51.50],['Sumy',34.80,50.91],['Poltava',34.55,49.59],['Mykolaiv',31.99,46.98]];
-for(const [name,lon,lat] of places){const [x,y]=xy([lon,lat]);el('text',{x,y:y-7,fill:'#777e78','font-size':11,'font-family':'Arial','text-anchor':'middle'},svg).textContent=name}
+for(const [name,lon,lat] of places){const [x,y]=xy([lon,lat]);el('text',{x,y:y-7,fill:'#555555','font-size':11,'font-family':'Arial','text-anchor':'middle'},svg).textContent=name}
 const records=[...D.oct,...D.nov,...D.dec].map(o=>{const m=(o.entry_id||'').match(/20\d\d-\d\d-\d\d/);const date=m?m[0]:null;let refs=[];if(o.entry_id&&date){const g=(date<'2026-12-01'?D.geo.find(x=>x.observation_id===o.observation_id):D.decGeo.find(x=>x.observation_id===o.observation_id));if(g){if(g.coordinate)refs=[{lat:g.coordinate.lat,lon:g.coordinate.lon,coordinate_precision:g.coordinate_precision}];else refs=g.references||[];}}return {...o,date,refs}});
 const start=Date.UTC(2026,9,1),day=86400000;
 function fmt(s){return new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}
 function render(){const idx=+document.getElementById('slider').value,selected=new Date(start+idx*day).toISOString().slice(0,10);document.getElementById('date').textContent=fmt(selected);svg.querySelectorAll('.marks').forEach(n=>n.remove());const vis=records.filter(o=>o.date&&o.date<=selected),mapped=vis.filter(o=>o.refs.length);let count=0;const groups=new Map();for(const o of mapped)for(const r of o.refs){count++;const key=r.lat.toFixed(4)+','+r.lon.toFixed(4);if(!groups.has(key))groups.set(key,[]);groups.get(key).push({...o,precision:r.coordinate_precision||'unknown'});}
-const layer=el('g',{class:'marks'});for(const [key,items] of groups){const [lat,lon]=key.split(',').map(Number),[x,y]=xy([lon,lat]);const sub={red:items.filter(o=>o.observation_role==='physically_damaged'),yellow:items.filter(o=>o.observation_role!=='physically_damaged')};for(const [kind,arr] of Object.entries(sub)){if(!arr.length)continue;const regional=arr[0].precision==='region_reference';const c=el('circle',{cx:x,cy:y,r:(regional?7:4)+Math.min(5,Math.log2(arr.length+1)),fill:kind==='red'?'#c83d3d':'#e5b84b', 'fill-opacity':regional?.22:.68,stroke:kind==='red'?'#9c2929':'#a77e22',class:'mark'},layer);c.addEventListener('click',()=>{document.getElementById('detail').textContent=items.map(o=>o.date+' · '+o.observation_role+'\n'+o.observation_id+'\n'+o.geography_text+'\n'+(o.evidence_text||'')).join('\n\n')});}}
+const layer=el('g',{class:'marks'});for(const [key,items] of groups){const [lat,lon]=key.split(',').map(Number),[x,y]=xy([lon,lat]);const sub={red:items.filter(o=>o.observation_role==='physically_damaged'),yellow:items.filter(o=>o.observation_role!=='physically_damaged')};for(const [kind,arr] of Object.entries(sub)){if(!arr.length)continue;const regional=arr[0].precision==='region_reference';const offset=kind==='red'&&sub.yellow.length?-5:kind==='yellow'&&sub.red.length?5:0;const cx=x+offset,cy=y+(offset?-3:0);if(offset)el('line',{x1:x,y1:y,x2:cx,y2:cy,stroke:'#777777','stroke-width':.8,'stroke-opacity':.7},layer);const c=el('circle',{cx,cy,r:(regional?7:5)+Math.min(6,Math.log2(arr.length+1)),fill:kind==='red'?'#c83d3d':'#d9a92e','fill-opacity':regional?.30:.86,stroke:'#ffffff','stroke-width':1.8,class:'mark'},layer);c.addEventListener('click',()=>{document.getElementById('detail').textContent=items.map(o=>o.date+' · '+o.observation_role+'\n'+o.observation_id+'\n'+o.geography_text+'\n'+(o.evidence_text||'')).join('\n\n')});}}
 
 document.getElementById('records').textContent=vis.length.toLocaleString('en-GB');document.getElementById('mapped').textContent=mapped.length.toLocaleString('en-GB');document.getElementById('red').textContent=mapped.filter(o=>o.observation_role==='physically_damaged').length.toLocaleString('en-GB');document.getElementById('yellow').textContent=mapped.filter(o=>o.observation_role!=='physically_damaged').length.toLocaleString('en-GB');document.getElementById('marks').textContent=count.toLocaleString('en-GB');document.getElementById('unmapped').textContent=(vis.length-mapped.length).toLocaleString('en-GB');
 }
