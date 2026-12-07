@@ -14,7 +14,7 @@
     "branch": "prototype/layer-toggle-2026-12-07",
     "path": "data/settlement-crosswalk-audit-2026-12-07.json"
   },
-  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified. A place-name collision was caught during secondary-source review: the Donetsk-region Yasna Polyana death is in Kramatorsk Raion, not the same-name settlement in Volnovakha Raion. The KATOTTH reference was corrected to UA14120090090054475.",
+  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified. A place-name collision was caught during secondary-source review: the Donetsk-region Yasna Polyana death is in Kramatorsk Raion, not the same-name settlement in Volnovakha Raion. The KATOTTH reference was corrected to UA14120090090054475. Near Maslii is no longer treated as an administrative conflict. Source reporting identifies the road attack as near Maslii in Derhachi community, Kharkiv district. Its settlement point is used only as a near-location reference; the impact point remains unknown.",
   "summary": {
     "total_deaths": 40,
     "source_audit_statuses": {
@@ -25,7 +25,8 @@
     "provisional_settlement_candidates": 2,
     "exact_settlement_identity_recovered": 3,
     "parent_reference_only": 5,
-    "unresolved": 4
+    "unresolved": 3,
+    "near_settlement_reference": 1
   },
   "map_rules": {
     "one_dot_per_documented_death": true,
@@ -516,8 +517,19 @@
         "https://npu.gov.ua/news/piatero-liudei-zahynuly-shche-shestero-postrazhdaly-politseiski-dokumentuiut-naslidky-zbroinoi-ahresii-rf-na-kharkivshchyni",
         "https://suspilne.media/amp/kharkiv/1457557-na-avtodorozi-dergaci-zolociv-cerez-udar-rf-zaginuv-colovik/"
       ],
-      "status": "unresolved_administrative_conflict",
-      "basis": "Ledger says Kharkiv district, while source describes Derhachi–Zolochiv road near the turn to Fesky. Confirm the correct community/district before assigning a polygon"
+      "status": "near_settlement_reference_pending_ocha_geometry",
+      "basis": "Kharkiv police reporting identifies the attack as near the village of Maslii, close to the turn for Fesky on the Derhachi–Zolochiv road. KATOTTH confirms Maslii is in Derhachi community, Kharkiv district. Use the village as a near-settlement reference only, not as the impact point.",
+      "pcode": "UA63120070230095241",
+      "coordinates_lon_lat": [
+        36.046958,
+        50.1690525
+      ],
+      "parent": "Derhachi community, Kharkiv district",
+      "coordinate_source_urls": [
+        "https://decentralization.gov.ua/newgromada/4651?page=3",
+        "https://postcode.in.ua/ua/codes/city/iu4",
+        "https://kh.2ua.org/uk/maslii/mapa/google/"
+      ]
     },
     {
       "incident_id": "UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL",
