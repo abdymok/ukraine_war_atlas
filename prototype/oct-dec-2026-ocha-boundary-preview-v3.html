@@ -5,8 +5,8 @@
 :root{color-scheme:light;--bg:#ffffff;--panel:#ffffff;--ink:#171717;--muted:#666666;--line:#d8d8d8;--red:#c83d3d;--yellow:#d9a92e}
 *{box-sizing:border-box}html,body{background:#ffffff}body{margin:0;background:#ffffff;color:var(--ink);font:15px/1.45 Georgia,serif}
 header{padding:20px 24px 14px;border-bottom:1px solid var(--line);background:#ffffff}h1{font-size:clamp(26px,4vw,40px);font-weight:400;margin:0 0 5px}.dek{margin:0;color:#555555}
-main{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px;padding:14px;background:#ffffff}
-#mapbox{background:#ffffff;border:1px solid #d8d8d8;height:min(82vw,820px);min-height:620px;max-height:820px;position:relative;align-self:start}
+main{display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:12px;padding:10px;background:#ffffff}
+#mapbox{background:#ffffff;border:1px solid #d8d8d8;height:min(92vh,980px);min-height:760px;max-height:980px;position:relative;align-self:start}
 svg{width:100%;height:100%;min-height:0;display:block;background:#ffffff}
 #detail{max-height:220px;overflow:auto}
 aside{display:grid;align-content:start;gap:10px}.panel{background:#ffffff;border:1px solid var(--line);padding:12px}
@@ -18,8 +18,8 @@ input{width:100%;accent-color:var(--red)}.ticks{display:flex;justify-content:spa
 .note{font:11px/1.5 Arial;color:var(--muted)}#detail{white-space:pre-wrap;font:12px/1.45 Arial;color:#333333}
 footer{padding:12px 24px 18px;border-top:1px solid var(--line);font:11px/1.5 Arial;color:var(--muted);background:#ffffff}
 circle{cursor:pointer;stroke-width:1.1}.mark{opacity:.76}.mark:hover{opacity:1;stroke:#111;stroke-width:2.5}
-@media(max-width:850px){main{grid-template-columns:1fr;padding:8px}#mapbox{height:78vw;min-height:500px;max-height:700px}svg{min-height:0}aside{grid-template-columns:1fr 1fr}.timeline,.legendbox{grid-column:1/-1}}
-@media(max-width:520px){header{padding:15px}main{padding:7px}#mapbox{height:76vw;min-height:430px;max-height:560px}svg{min-height:0}.panel{padding:9px}#date{font-size:20px}}
+@media(max-width:850px){main{grid-template-columns:1fr;padding:8px}#mapbox{height:88vw;min-height:620px;max-height:820px}svg{min-height:0}aside{grid-template-columns:1fr 1fr}.timeline,.legendbox{grid-column:1/-1}}
+@media(max-width:520px){header{padding:15px}main{padding:7px}#mapbox{height:82vw;min-height:500px;max-height:680px}svg{min-height:0}.panel{padding:9px}#date{font-size:20px}}
 </style>
 <header><div style="font:11px Arial;letter-spacing:.14em;text-transform:uppercase;color:#c6a7a0">Ukraine · 1 October — 29 December 2026</div><h1>Ninety days, accumulating</h1><p class="dek">A self-contained preview. Move the date forward. The marks remain.</p></header>
 <main><div id="mapbox"><svg id="map" viewBox="0 0 900 650" role="img" aria-label="Map of Ukraine with official OCHA administrative boundaries and georeferenced observation marks"></svg></div>
