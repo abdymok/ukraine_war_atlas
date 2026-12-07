@@ -14,7 +14,7 @@
     "branch": "prototype/layer-toggle-2026-12-07",
     "path": "data/settlement-crosswalk-audit-2026-12-07.json"
   },
-  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified. A place-name collision was caught during secondary-source review: the Donetsk-region Yasna Polyana death is in Kramatorsk Raion, not the same-name settlement in Volnovakha Raion. The KATOTTH reference was corrected to UA14120090090054475. Near Maslii is no longer treated as an administrative conflict. Source reporting identifies the road attack as near Maslii in Derhachi community, Kharkiv district. Its settlement point is used only as a near-location reference; the impact point remains unknown.",
+  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified. A place-name collision was caught during secondary-source review: the Donetsk-region Yasna Polyana death is in Kramatorsk Raion, not the same-name settlement in Volnovakha Raion. The KATOTTH reference was corrected to UA14120090090054475. Near Maslii is no longer treated as an administrative conflict. Source reporting identifies the road attack as near Maslii in Derhachi community, Kharkiv district. Its settlement point is used only as a near-location reference; the impact point remains unknown. Four additional near-location records now use named settlement reference points: near Bezruky, on the Myronivka–Dovzhyk road, near Sadove, and near Maslii. One Stepaniivka death is provisionally associated with the Novodonetske-community settlement based on date-aligned regional reporting, but a same-name settlement in Ilyinivska community remains an alternative. These references are hollow and do not claim exact impact locations.",
   "summary": {
     "total_deaths": 40,
     "source_audit_statuses": {
@@ -22,11 +22,11 @@
       "unmatched_deaths": 12
     },
     "strong_settlement_candidates": 26,
-    "provisional_settlement_candidates": 2,
+    "provisional_settlement_candidates": 3,
     "exact_settlement_identity_recovered": 3,
-    "parent_reference_only": 5,
-    "unresolved": 3,
-    "near_settlement_reference": 1
+    "parent_reference_only": 1,
+    "unresolved": 2,
+    "near_settlement_reference": 5
   },
   "map_rules": {
     "one_dot_per_documented_death": true,
@@ -270,9 +270,18 @@
         "https://t.me/prokuratura_kharkiv/31264",
         "https://suspilne.media/kharkiv/1447439-na-harkivsini-7-listopada-fpv-dron-vluciv-v-avtomobil-zaginula-pasazirka/"
       ],
-      "status": "near_settlement_parent_reference_only",
-      "parent": "Derhachi community, Kharkiv region",
-      "basis": "Official prosecutor report says road from Derhachi to Kozacha Lopan near Bezruky; no impact coordinate"
+      "status": "near_settlement_reference_pending_ocha_geometry",
+      "parent": "Derhachi community, Kharkiv district",
+      "basis": "The source places the attack on the Derhachi–Kozacha Lopan road near Bezruky. KATOTTH confirms Bezruky is in Derhachi community. Use the village reference only, not an impact coordinate.",
+      "pcode": "UA63120070060028317",
+      "coordinates_lon_lat": [
+        36.119097,
+        50.1717
+      ],
+      "coordinate_source_urls": [
+        "https://decentralization.gov.ua/newgromada/4651",
+        "https://kh.2ua.org/uk/bezruky/mapa/google/"
+      ]
     },
     {
       "incident_id": "UA-DON-BILENKE-2026-11-12-ATTACK",
@@ -345,9 +354,19 @@
         "https://www.pravda.com.ua/news/2026/11/16/8063058/",
         "https://interfax.com.ua/news/general/1237028.html"
       ],
-      "status": "near_settlement_parent_reference_only",
-      "parent": "Kherson community, Kherson region",
-      "basis": "Official statement says near the village of Sadove; not at a confirmed point in the settlement"
+      "status": "near_settlement_reference_pending_ocha_geometry",
+      "parent": "Kherson community, Kherson district",
+      "basis": "The source says the victim was killed near Sadove. The KATOTTH code identifies the Sadove in Kherson community. Use the village reference only, not an impact coordinate.",
+      "pcode": "UA65100150080051777",
+      "coordinates_lon_lat": [
+        32.81581,
+        46.70724
+      ],
+      "coordinate_source_urls": [
+        "https://decentralization.gov.ua/newgromada/4736?page=2",
+        "https://mapcarta.com/13735580",
+        "https://www.geonames.org/694951"
+      ]
     },
     {
       "incident_id": "UA-ZAP-BILENKE-2026-11-16-FPV",
@@ -392,8 +411,22 @@
         "https://t.me/don_gunp/24430",
         "https://dn.npu.gov.ua/news/shchonaimenshe-dvi-liudyny-zahynuly-shche-piatero-zaznaly-poranen-unaslidok-obstriliv-donechchyny"
       ],
-      "status": "unresolved_multiple_settlements",
-      "basis": "Police source confirms Stepaniivka in Donetsk region but supplies no district; multiple same-name settlements remain"
+      "status": "provisional_candidate_needs_context_check",
+      "basis": "The police report confirms a civilian death in Stepaniivka on 21 November but does not state the community. The regional administration's 22 November update records damage in Stepaniivka for the same reporting day, and its 19 November update explicitly identifies a Stepaniivka in Novodonetske community. This supports the Novodonetske candidate provisionally, but a same-name Stepaniivka also exists in Ilyinivska community.",
+      "pcode": "UA14120150150019189",
+      "coordinates_lon_lat": [
+        37.02551,
+        48.60774
+      ],
+      "parent": "Novodonetske community, Kramatorsk district",
+      "alternative_settlement": "Stepaniivka in Ilyinivska community, also in Kramatorsk district",
+      "coordinate_source_urls": [
+        "https://decentralization.gov.ua/newgromada/3743?page=2",
+        "https://mapcarta.com/13730852",
+        "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-22-lystopada",
+        "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-19-lystopada",
+        "https://npu.gov.ua/news/shchonaimenshe-dvi-liudyny-zahynuly-shche-piatero-zaznaly-poranen-unaslidok-obstriliv-donechchyny"
+      ]
     },
     {
       "incident_id": "UA-KYI-VYSHNEVE-2026-11-22-NOVUS-STRIKE",
@@ -480,9 +513,19 @@
         "https://t.me/prokuratura_kharkiv/31488",
         "https://kharkivoda.gov.ua/news/138096"
       ],
-      "status": "parent_reference_only",
-      "parent": "Zolochiv community, Kharkiv region",
-      "basis": "Source identifies the Myronivka–Dovzhyk road within Zolochiv community, not an exact point"
+      "status": "near_settlement_reference_pending_ocha_geometry",
+      "parent": "Zolochiv community, Bohodukhiv district",
+      "basis": "The source places the incident on the road between Myronivka and Dovzhyk in Zolochiv community. KATOTTH identifies the Dovzhyk in Zolochiv community. Use its settlement reference as a near-location anchor only.",
+      "pcode": "UA63020050170043431",
+      "coordinates_lon_lat": [
+        35.9446305,
+        50.203293
+      ],
+      "coordinate_source_urls": [
+        "https://decentralization.gov.ua/locality/43986",
+        "https://decentralization.gov.ua/newgromada/4655?page=2",
+        "https://kh.2ua.org/uk/dovzhyk_zolochivskyi/mapa/google/"
+      ]
     },
     {
       "incident_id": "UA-KHA-FEDORIVKA-2026-11-25-PASSENGER-BUS",
