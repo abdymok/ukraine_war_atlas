@@ -58,18 +58,22 @@
     "deaths_without_settlement": 23,
     "city_layer_required": 47,
     "unique_geography_candidates": 153,
-    "ambiguous_geography": 5,
-    "no_candidate_geography": 9,
-    "not_in_crosswalk": 3,
-    "manual_geography_resolutions": 6,
+    "ambiguous_geography": 1,
+    "no_candidate_geography": 7,
+    "not_in_crosswalk": 1,
+    "manual_geography_resolutions": 8,
     "source_supported_settlement_resolutions_from_null_rows": 1,
-    "provisional_settlement_candidates_from_null_rows": 1
+    "provisional_settlement_candidates_from_null_rows": 1,
+    "district_missing_records": 124,
+    "deaths_in_records_without_district": 273,
+    "records_missing_district_with_unique_geography_candidate": 96,
+    "deaths_in_those_records": 203
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
     "date_review": "235 records carry at least one source metadata tag for incident_date. Three do not, although the attached source narratives identify the attack date. All 238 date fields still require a source-level pass. Eight identifiers embed a date that differs from the incident_date field. Four are the Donetsk event-date corrections already documented in the project's Dec. 5 methodology note; the remaining four also appear to have stale identifiers rather than incorrect incident_date fields. Identifier dates are not source evidence.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
-    "location_review": "The 21 settlement-null records cover 23 deaths. One is now source-resolved to Nikopol (Dec. 1). The Nov. 22 Bila Tserkva district death has Salyvinky as a provisional candidate from a regional mourning notice, pending primary-source confirmation. Most other nulls genuinely stop at district, community or regional level. Separately, several crosswalk misses or false ambiguities have been manually resolved: Ivano-Frankivsk city, Lozova city, Antonivka in Kherson community, Hotiv, Komyshuvakha, and Yasna Polyana in Kramatorsk community. These manual resolutions need to be added to the geography layer before coordinate assignment."
+    "location_review": "The 21 settlement-null records cover 23 deaths. One is source-resolved to Nikopol (Dec. 1). The Nov. 22 Bila Tserkva district death has Salyvinky as a provisional candidate pending primary-source confirmation. Among the other records, 153 settlement names have unique geography candidates after record-level filtering, including eight manual resolutions that corrected crosswalk omissions or false ambiguities. One Fedorivka remains genuinely ambiguous. Seven named or approximate places still need a better geography match, and one label is absent from the crosswalk. Forty-seven Kyiv and Zaporizhia city records need the city geography layer. Separately, 96 records lacking a district field have a unique candidate raion in the crosswalk, covering 203 deaths. Those are proposed administrative geography values in this audit, not canonical edits."
   },
   "records": [
     {
@@ -140,7 +144,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -221,7 +233,15 @@
           ],
           "osm_id": "255466573"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kherson",
+          "district": "Kherson Raion",
+          "region": "Kherson Oblast",
+          "katottg_id": "UA65100150010064384",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -369,7 +389,15 @@
           ],
           "osm_id": "1105432954"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Pryluky",
+          "district": "Pryluky Raion",
+          "region": "Chernihiv Oblast",
+          "katottg_id": "UA74080130010045104",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -572,7 +600,15 @@
           ],
           "osm_id": "256613893"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Bilenke",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090020044386",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -648,7 +684,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -747,7 +791,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1122,7 +1174,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1248,7 +1308,15 @@
           ],
           "osm_id": "337674757"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Pokrovske",
+          "district": "Nikopol Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12080110010027403",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1403,7 +1471,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1478,7 +1554,15 @@
           ],
           "osm_id": "1685829423"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kharkiv",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120270010096107",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1704,7 +1788,15 @@
           ],
           "osm_id": "4126283179"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kropyvnytskyi",
+          "district": "Kropyvnytskyi Raion",
+          "region": "Kirovohrad Oblast",
+          "katottg_id": "UA35040210010019355",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1914,7 +2006,15 @@
           ],
           "osm_id": "146570870"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Lutsk",
+          "district": "Lutsk Raion",
+          "region": "Volyn Oblast",
+          "katottg_id": "UA07080170010083384",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1991,7 +2091,15 @@
           ],
           "osm_id": "1685829423"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kharkiv",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120270010096107",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -2070,7 +2178,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2166,7 +2282,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2276,7 +2400,15 @@
           ],
           "osm_id": "255466573"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kherson",
+          "district": "Kherson Raion",
+          "region": "Kherson Oblast",
+          "katottg_id": "UA65100150010064384",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2411,7 +2543,15 @@
           ],
           "osm_id": "337548059"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Nova Vodolaha",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120170010054489",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2554,7 +2694,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2762,7 +2910,15 @@
           ],
           "osm_id": "248777764"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Uman",
+          "district": "Uman Raion",
+          "region": "Cherkasy Oblast",
+          "katottg_id": "UA71060210010010251",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2853,7 +3009,15 @@
           ],
           "osm_id": "256613834"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Druzhkivka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120030010055241",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2939,7 +3103,15 @@
           ],
           "osm_id": "337539078"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Korotych",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120210030027845",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -3178,7 +3350,15 @@
           ],
           "osm_id": "337671219"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kushuhum",
+          "district": "Zaporizhia Raion",
+          "region": "Zaporizhia Oblast",
+          "katottg_id": "UA23060110010013081",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3333,7 +3513,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3658,7 +3846,15 @@
           ],
           "osm_id": "337579677"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Lymanivka",
+          "district": "Lozova Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63100050040061549",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3842,7 +4038,15 @@
           ],
           "osm_id": "26150436"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Chernihiv",
+          "district": "Chernihiv Raion",
+          "region": "Chernihiv Oblast",
+          "katottg_id": "UA74100390010054825",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3905,7 +4109,15 @@
           ],
           "osm_id": "337597818"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dnipro",
+          "district": "Dnipro Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12020010010037010",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3970,7 +4182,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4044,7 +4264,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4118,7 +4346,15 @@
           ],
           "osm_id": "337602652"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Synelnykove",
+          "district": "Synelnykove Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12140310010049426",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4181,7 +4417,15 @@
           ],
           "osm_id": "256616096"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Yarova",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120110060045900",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4270,7 +4514,15 @@
           ],
           "osm_id": "1685829423"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kharkiv",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120270010096107",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4583,7 +4835,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -4687,7 +4947,15 @@
           ],
           "osm_id": "255466573"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kherson",
+          "district": "Kherson Raion",
+          "region": "Kherson Oblast",
+          "katottg_id": "UA65100150010064384",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4750,7 +5018,15 @@
           ],
           "osm_id": "265059962"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Pavlohrad",
+          "district": "Pavlohrad Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12120070010055676",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4816,7 +5092,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -4884,7 +5168,15 @@
           ],
           "osm_id": "256617990"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sukhanivka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210020038041",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -4960,7 +5252,15 @@
           ],
           "osm_id": "256613903"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Yasnohirka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090100059300",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5090,7 +5390,15 @@
           ],
           "osm_id": "256614180"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Iverske",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120150030072034",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5156,7 +5464,15 @@
           ],
           "osm_id": "256613821"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Novodonetske",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120150010028915",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -5256,7 +5572,15 @@
           ],
           "osm_id": "1685829423"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kharkiv",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120270010096107",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5360,7 +5684,15 @@
           ],
           "osm_id": "26150436"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Chernihiv",
+          "district": "Chernihiv Raion",
+          "region": "Chernihiv Oblast",
+          "katottg_id": "UA74100390010054825",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5482,7 +5814,15 @@
           ],
           "osm_id": "337597818"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dnipro",
+          "district": "Dnipro Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12020010010037010",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5545,7 +5885,15 @@
           ],
           "osm_id": "337568004"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Izium",
+          "district": "Izium Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63040090010029555",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": "Possible duplicate of one victim in the five-death public-health-centre strike. The 59-year-old woman in a separate regional update may match a named employee who died in the institution strike. Identity not established. Do not add or remove without victim-level proof.",
       "review_flags": [
@@ -5645,7 +5993,15 @@
           ],
           "osm_id": "337568004"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Izium",
+          "district": "Izium Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63040090010029555",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5821,7 +6177,15 @@
           ],
           "osm_id": "265058149"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kremenchuk",
+          "district": "Kremenchuk Raion",
+          "region": "Poltava Oblast",
+          "katottg_id": "UA53020110010031694",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5950,7 +6314,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6013,7 +6385,15 @@
           ],
           "osm_id": "337504305"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Shostka",
+          "district": "Shostka Raion",
+          "region": "Sumy Oblast",
+          "katottg_id": "UA59100170010017917",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6089,7 +6469,15 @@
           ],
           "osm_id": "337674434"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Orikhiv",
+          "district": "Polohy Raion",
+          "region": "Zaporizhia Oblast",
+          "katottg_id": "UA23100170010023304",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6250,7 +6638,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6395,7 +6791,15 @@
           ],
           "osm_id": "256613893"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Bilenke",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090020044386",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6473,7 +6877,15 @@
           ],
           "osm_id": "256613834"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Druzhkivka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120030010055241",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6551,7 +6963,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6629,7 +7049,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6704,7 +7132,15 @@
           ],
           "osm_id": "337568004"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Izium",
+          "district": "Izium Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63040090010029555",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7105,7 +7541,15 @@
           ],
           "osm_id": "337597818"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dnipro",
+          "district": "Dnipro Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12020010010037010",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7183,7 +7627,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7246,7 +7698,15 @@
           ],
           "osm_id": "256613903"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Yasnohirka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090100059300",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7372,7 +7832,15 @@
           ],
           "osm_id": "256618317"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Serhiivka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120010050096041",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7435,7 +7903,15 @@
           ],
           "osm_id": "256613903"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Yasnohirka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090100059300",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7641,7 +8117,15 @@
           ],
           "osm_id": "337509379"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Putyvl",
+          "district": "Konotop Raion",
+          "region": "Sumy Oblast",
+          "katottg_id": "UA59020150010023159",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7704,7 +8188,15 @@
           ],
           "osm_id": "337673444"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Bilenke",
+          "district": "Zaporizhia Raion",
+          "region": "Zaporizhia Oblast",
+          "katottg_id": "UA23060010010065997",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7767,7 +8259,15 @@
           ],
           "osm_id": "337665263"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Vilniansk",
+          "district": "Zaporizhia Raion",
+          "region": "Zaporizhia Oblast",
+          "katottg_id": "UA23060030010056906",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7833,7 +8333,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8007,7 +8515,15 @@
           ],
           "osm_id": "256613893"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Bilenke",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090020044386",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8070,7 +8586,15 @@
           ],
           "osm_id": "256613834"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Druzhkivka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120030010055241",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8133,7 +8657,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8250,7 +8782,15 @@
           ],
           "osm_id": "26150437"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Odesa",
+          "district": "Odesa Raion",
+          "region": "Odesa Oblast",
+          "katottg_id": "UA51100270010076757",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8313,7 +8853,15 @@
           ],
           "osm_id": "337519813"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Lypova Dolyna",
+          "district": "Romny Raion",
+          "region": "Sumy Oblast",
+          "katottg_id": "UA59060070010030190",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8376,7 +8924,15 @@
           ],
           "osm_id": "337597818"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dnipro",
+          "district": "Dnipro Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12020010010037010",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8505,7 +9061,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8568,7 +9132,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8697,7 +9269,15 @@
           ],
           "osm_id": "26150437"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Odesa",
+          "district": "Odesa Raion",
+          "region": "Odesa Oblast",
+          "katottg_id": "UA51100270010076757",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8761,7 +9341,15 @@
           ],
           "osm_id": "337589660"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Ladyzhyn",
+          "district": "Haisyn Raion",
+          "region": "Vinnytsia Oblast",
+          "katottg_id": "UA05040130010040578",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8824,7 +9412,15 @@
           ],
           "osm_id": "337597818"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dnipro",
+          "district": "Dnipro Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12020010010037010",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8959,7 +9555,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9022,7 +9626,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9098,7 +9710,15 @@
           ],
           "osm_id": "1685829423"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kharkiv",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120270010096107",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9161,7 +9781,15 @@
           ],
           "osm_id": "337525267"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Yahotyn",
+          "district": "Boryspil Raion",
+          "region": "Kyiv Oblast",
+          "katottg_id": "UA32040210010094429",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9235,7 +9863,15 @@
           ],
           "osm_id": "337525267"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Yahotyn",
+          "district": "Boryspil Raion",
+          "region": "Kyiv Oblast",
+          "katottg_id": "UA32040210010094429",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9347,7 +9983,15 @@
           ],
           "osm_id": "337690843"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Chornomorsk",
+          "district": "Odesa Raion",
+          "region": "Odesa Oblast",
+          "katottg_id": "UA51100370010020298",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9427,7 +10071,15 @@
           ],
           "osm_id": "256613893"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Bilenke",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090020044386",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9492,7 +10144,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9751,7 +10411,15 @@
           ],
           "osm_id": "337677786"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Zolota Balka",
+          "district": "Beryslav Raion",
+          "region": "Kherson Oblast",
+          "katottg_id": "UA65020170040073651",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9826,7 +10494,15 @@
           ],
           "osm_id": "26150437"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Odesa",
+          "district": "Odesa Raion",
+          "region": "Odesa Oblast",
+          "katottg_id": "UA51100270010076757",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10056,7 +10732,15 @@
           ],
           "osm_id": "337507351"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Mena",
+          "district": "Koriukivka Raion",
+          "region": "Chernihiv Oblast",
+          "katottg_id": "UA74020030010065172",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10119,7 +10803,15 @@
           ],
           "osm_id": "265059962"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Pavlohrad",
+          "district": "Pavlohrad Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12120070010055676",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10182,7 +10874,15 @@
           ],
           "osm_id": "1750895528"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Borova",
+          "district": "Izium Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63040050010023832",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10256,7 +10956,15 @@
           ],
           "osm_id": "256613834"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Druzhkivka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120030010055241",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10330,7 +11038,15 @@
           ],
           "osm_id": "256614141"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Lvivka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120170180077003",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10418,7 +11134,15 @@
           ],
           "osm_id": "26150436"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Chernihiv",
+          "district": "Chernihiv Raion",
+          "region": "Chernihiv Oblast",
+          "katottg_id": "UA74100390010054825",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10484,7 +11208,15 @@
           ],
           "osm_id": "337597818"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dnipro",
+          "district": "Dnipro Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12020010010037010",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10559,7 +11291,15 @@
           ],
           "osm_id": "337597818"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dnipro",
+          "district": "Dnipro Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12020010010037010",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": "Citywide residual: one additional death beyond the morning road-strike fatality. Victim and incident site not identified. Keep separate only as a documented residual, not as a mapped incident.",
       "review_flags": [
@@ -10624,7 +11364,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10703,7 +11451,15 @@
           ],
           "osm_id": "256613905"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Shabelkivka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090080054106",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -10768,7 +11524,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10847,7 +11611,15 @@
           ],
           "osm_id": "256613903"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Yasnohirka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090100059300",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -10953,7 +11725,15 @@
           ],
           "osm_id": "337558289"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Balakliia",
+          "district": "Izium Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63040010010039074",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11046,7 +11826,15 @@
           ],
           "osm_id": "255466573"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kherson",
+          "district": "Kherson Raion",
+          "region": "Kherson Oblast",
+          "katottg_id": "UA65100150010064384",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11178,7 +11966,15 @@
           ],
           "osm_id": "337571638"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Vlasivka",
+          "district": "Oleksandriia Raion",
+          "region": "Kirovohrad Oblast",
+          "katottg_id": "UA35080170020058306",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11242,7 +12038,15 @@
           ],
           "osm_id": "60410873"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Mykolaiv",
+          "district": "Mykolaiv Raion",
+          "region": "Mykolaiv Oblast",
+          "katottg_id": "UA48060150010035747",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11305,7 +12109,15 @@
           ],
           "osm_id": "337673444"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Bilenke",
+          "district": "Zaporizhia Raion",
+          "region": "Zaporizhia Oblast",
+          "katottg_id": "UA23060010010065997",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11379,7 +12191,15 @@
           ],
           "osm_id": "337671219"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kushuhum",
+          "district": "Zaporizhia Raion",
+          "region": "Zaporizhia Oblast",
+          "katottg_id": "UA23060110010013081",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11574,7 +12394,15 @@
           ],
           "osm_id": "2462427534"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Chervona Khvylia",
+          "district": "Kupiansk Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63080010500023770",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11652,7 +12480,15 @@
           ],
           "osm_id": "337536887"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Ploske",
+          "district": "Kupiansk Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63080010260079310",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11789,7 +12625,15 @@
           ],
           "osm_id": "249748477"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Vinnytsia",
+          "district": "Vinnytsia Raion",
+          "region": "Vinnytsia Oblast",
+          "katottg_id": "UA05020030010063857",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11961,7 +12805,15 @@
           ],
           "osm_id": "26150437"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Odesa",
+          "district": "Odesa Raion",
+          "region": "Odesa Oblast",
+          "katottg_id": "UA51100270010076757",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12024,7 +12876,15 @@
           ],
           "osm_id": "337671219"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kushuhum",
+          "district": "Zaporizhia Raion",
+          "region": "Zaporizhia Oblast",
+          "katottg_id": "UA23060110010013081",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12204,7 +13064,15 @@
           ],
           "osm_id": "337522233"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Horenychi",
+          "district": "Bucha district",
+          "region": "Kyiv Oblast",
+          "katottg_id": "UA32080010040086332",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12360,7 +13228,15 @@
           ],
           "osm_id": "1532708613"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kryvyi Rih",
+          "district": "Kryvyi Rih Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12060170010065850",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12601,7 +13477,15 @@
           ],
           "osm_id": "26150791"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Lviv",
+          "district": "Lviv Raion",
+          "region": "Lviv Oblast",
+          "katottg_id": "UA46060250010015970",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12773,7 +13657,15 @@
           ],
           "osm_id": "337597818"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dnipro",
+          "district": "Dnipro Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12020010010037010",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12871,7 +13763,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13124,7 +14024,15 @@
           ],
           "osm_id": "1585808480"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dymer",
+          "district": "Vyshhorod Raion",
+          "region": "Kyiv Oblast",
+          "katottg_id": "UA32100030010047254",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13188,7 +14096,15 @@
           ],
           "osm_id": "36507630"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Vyshneve",
+          "district": "Bucha district",
+          "region": "Kyiv Oblast",
+          "katottg_id": "UA32080090010037585",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13252,7 +14168,15 @@
           ],
           "osm_id": "337508901"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Mazivka",
+          "district": "Konotop Raion",
+          "region": "Sumy Oblast",
+          "katottg_id": "UA59020110170053914",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13379,7 +14303,15 @@
           ],
           "osm_id": "265058407"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Nikopol",
+          "district": "Nikopol Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12080050010010114",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13453,7 +14385,15 @@
           ],
           "osm_id": "265058407"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Nikopol",
+          "district": "Nikopol Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12080050010010114",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13527,7 +14467,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13830,7 +14778,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13961,7 +14917,15 @@
           ],
           "osm_id": "337670266"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Podilsk",
+          "district": "Podilsk Raion",
+          "region": "Odesa Oblast",
+          "katottg_id": "UA51120190010049331",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14036,7 +15000,15 @@
           ],
           "osm_id": "265057614"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sumy",
+          "district": "Sumy Raion",
+          "region": "Sumy Oblast",
+          "katottg_id": "UA59080270010036634",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14163,7 +15135,15 @@
           ],
           "osm_id": "337513583"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Korosten",
+          "district": "Korosten Raion",
+          "region": "Zhytomyr Oblast",
+          "katottg_id": "UA18060090010074365",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14231,7 +15211,15 @@
           ],
           "osm_id": "337504066"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Horodnia",
+          "district": "Chernihiv Raion",
+          "region": "Chernihiv Oblast",
+          "katottg_id": "UA74100050010035827",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14294,7 +15282,15 @@
           ],
           "osm_id": "256617993"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Bylbasivka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210030090722",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14357,7 +15353,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14648,7 +15652,15 @@
           ],
           "osm_id": "255259998"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Bila Tserkva",
+          "district": "Bila Tserkva Raion",
+          "region": "Kyiv Oblast",
+          "katottg_id": "UA32020010010081183",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14735,7 +15747,15 @@
           ],
           "osm_id": "337516475"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Malyn",
+          "district": "Korosten Raion",
+          "region": "Zhytomyr Oblast",
+          "katottg_id": "UA18060130010010134",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14811,7 +15831,15 @@
           ],
           "osm_id": "1532708613"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kryvyi Rih",
+          "district": "Kryvyi Rih Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12060170010065850",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14878,7 +15906,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14965,7 +16001,15 @@
           ],
           "osm_id": "1685829423"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kharkiv",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120270010096107",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15028,7 +16072,15 @@
           ],
           "osm_id": "1685829423"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kharkiv",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120270010096107",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15092,7 +16144,15 @@
           ],
           "osm_id": null
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Komyshany",
+          "district": "Kherson Raion",
+          "region": "Kherson Oblast",
+          "katottg_id": "UA65100150040069463",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15334,7 +16394,15 @@
           ],
           "osm_id": "26150436"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Chernihiv",
+          "district": "Chernihiv Raion",
+          "region": "Chernihiv Oblast",
+          "katottg_id": "UA74100390010054825",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15398,7 +16466,15 @@
           ],
           "osm_id": "337512379"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Nizhyn",
+          "district": "Nizhyn Raion",
+          "region": "Chernihiv Oblast",
+          "katottg_id": "UA74040250010023991",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15474,7 +16550,15 @@
           ],
           "osm_id": "337568004"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Izium",
+          "district": "Izium Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63040090010029555",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15610,7 +16694,15 @@
           ],
           "osm_id": "337516475"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Malyn",
+          "district": "Korosten Raion",
+          "region": "Zhytomyr Oblast",
+          "katottg_id": "UA18060130010010134",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15792,7 +16884,15 @@
           ],
           "osm_id": "337597818"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dnipro",
+          "district": "Dnipro Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12020010010037010",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15857,7 +16957,15 @@
           ],
           "osm_id": "274929523"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090010038661",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15933,7 +17041,15 @@
           ],
           "osm_id": "26150437"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Odesa",
+          "district": "Odesa Raion",
+          "region": "Odesa Oblast",
+          "katottg_id": "UA51100270010076757",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16130,7 +17246,15 @@
           ],
           "osm_id": "256613909"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Krasnotorka",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120090040069534",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16194,7 +17318,15 @@
           ],
           "osm_id": "264282090"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Chuhuiv",
+          "district": "Chuhuiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63140170010036104",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16273,7 +17405,15 @@
           ],
           "osm_id": "337597818"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Dnipro",
+          "district": "Dnipro Raion",
+          "region": "Dnipropetrovsk Oblast",
+          "katottg_id": "UA12020010010037010",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -16419,7 +17559,15 @@
           ],
           "osm_id": "255466573"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kherson",
+          "district": "Kherson Raion",
+          "region": "Kherson Oblast",
+          "katottg_id": "UA65100150010064384",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16595,7 +17743,15 @@
           ],
           "osm_id": "1685829423"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kharkiv",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120270010096107",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17348,7 +18504,15 @@
           ],
           "osm_id": "337670456"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Novooleksandrivka",
+          "district": "Zaporizhia Raion",
+          "region": "Zaporizhia Oblast",
+          "katottg_id": "UA23060210010059808",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17477,7 +18641,15 @@
           ],
           "osm_id": "1685829433"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Merefa",
+          "district": "Kharkiv Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63120150010020962",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17545,7 +18717,15 @@
           ],
           "osm_id": "256613986"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Sloviansk",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk Oblast",
+          "katottg_id": "UA14120210010032554",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17611,7 +18791,15 @@
           ],
           "osm_id": "265058149"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kremenchuk",
+          "district": "Kremenchuk Raion",
+          "region": "Poltava Oblast",
+          "katottg_id": "UA53020110010031694",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17679,7 +18867,15 @@
           ],
           "osm_id": "337506764"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Shalyhyne",
+          "district": "Shostka Raion",
+          "region": "Sumy Oblast",
+          "katottg_id": "UA59100150010020034",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17778,7 +18974,15 @@
           ],
           "osm_id": "337670581"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Balabyne",
+          "district": "Zaporizhia Raion",
+          "region": "Zaporizhia Oblast",
+          "katottg_id": "UA23060110020081965",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17911,7 +19115,15 @@
           ],
           "osm_id": "337568004"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Izium",
+          "district": "Izium Raion",
+          "region": "Kharkiv Oblast",
+          "katottg_id": "UA63040090010029555",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -17979,7 +19191,15 @@
           ],
           "osm_id": "337519781"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Kvasyliv",
+          "district": "Rivne Raion",
+          "region": "Rivne Oblast",
+          "katottg_id": "UA56060470020082951",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Matches or is consistent with the ledger district field."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18046,7 +19266,15 @@
           ],
           "osm_id": "146541158"
         },
-        "candidates": []
+        "candidates": [],
+        "administrative_geography_candidate": {
+          "settlement": "Rivne",
+          "district": "Rivne Raion",
+          "region": "Rivne Oblast",
+          "katottg_id": "UA56060470010041018",
+          "status": "unique_candidate_after_record_level_region_district_filter",
+          "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [],
