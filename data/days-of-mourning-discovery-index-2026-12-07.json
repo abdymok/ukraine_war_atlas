@@ -81,11 +81,14 @@
           "venue": "Multi-storey building, floors one through five partially destroyed",
           "reported_deaths_at_incident": 5,
           "sources": [
-            "https://www.ukrinform.net/rubric-ato/4179811-october-31-declared-day-of-mourning-in-izium-as-death-toll-from-russian-airstrike-rises-to-five.html"
-          ]
+            "https://www.ukrinform.net/rubric-ato/4179811-october-31-declared-day-of-mourning-in-izium-as-death-toll-from-russian-airstrike-rises-to-five.html",
+            "https://kharkivoda.gov.ua/news/137764",
+            "https://suspilne.media/kharkiv/1446053-coloviki-vikopuvali-svoih-zinok-z-pid-zavaliv-spogadi-pro-pracivnic-centru-profilaktyky-hvorob-aki-zaginuli-v-izumi/"
+          ],
+          "important_caveat": " A 31 October Kharkiv Regional Military Administration update separately reports a 59-year-old woman killed and a 57-year-old woman injured in Izium on 29 October. These ages closely match two of the five named public-health-centre employees: one would turn 59 on 3 November and another would turn 57 on 2 November. This strongly suggests the one-death ledger row may duplicate the five-death strike, but identity is not established. Do not treat it as an additional death until the primary casualty identity is reconciled."
         }
       ],
-      "reconciliation_status": "candidate_incident; match to ledger and verify venue classification"
+      "reconciliation_status": "Five-death public-health-centre strike matched. A separate one-death ledger row for Izium on the same date may duplicate one of the five named workers and remains unresolved."
     },
     {
       "mourning_date": "2026-11-03",
@@ -799,7 +802,7 @@
     "Reconcile the Chabany roadside attack on 20 October separately from the Rzhyshchiv enterprise attack. Do not merge the Fastiv and Obukhiv district events.",
     "Check the underlying primary prosecutor statement for the Teplodar 2 December enterprise attack before any canonical addition.",
     "Keep the 23 November Kyiv Oblast Salyvinky settlement identification provisional until the primary source is checked.",
-    "Resolve the Izium October 29 separate ledger row for one death against the five-death public-health-centre strike, to ensure it is not a duplicate or a distinct event.",
+    "Resolve the possible Izium duplicate: the one-death row is supported by a 31 October Kharkiv OVA update describing a 59-year-old woman killed and a 57-year-old woman injured. Their ages appear to match two named health-centre employees whose birthdays were due days later. Confirm identity before deciding whether the row is a separate event or a duplicate of the five-death strike.",
     "Check whether Salyvinky resolves the currently settlement-null Bila Tserkva district death on 22 November.",
     "Reconcile Dymer's final toll and Vyshneve's final toll against their incident-level ledger rows.",
     "Disaggregate the 4 December Kyiv mourning declaration into 2 December and 3 December incident rows, avoiding citywide total double counting.",
@@ -1025,6 +1028,24 @@
           "https://koda.gov.ua/23-lystopada-v-kyyivskij-oblasti-ogolosheno-den-zhaloby-za-zhertvamy-rosijskoyi-ataky/"
         ],
         "status": "matched regional aggregate; no additional incident record"
+      },
+      {
+        "settlement": "Izium",
+        "region": "Kharkiv region",
+        "incident_date": "2026-10-29",
+        "deaths": 1,
+        "ledger_check": "The canonical ledger contains a separate one-death Izium record as well as the five-death public-health-centre strike record.",
+        "source_findings": [
+          "Kharkiv Regional Military Administration's 31 October update says a 59-year-old woman was killed and a 57-year-old woman injured in Izium on 29 October.",
+          "Suspilne's later profile identifies five women killed in the public-health-centre strike. One victim would have turned 59 on 3 November and another would have turned 57 on 2 November.",
+          "The age pairing strongly suggests the one-death update may refer to a victim already included in the five-death strike record, but the identity is not explicitly stated in the available sources."
+        ],
+        "sources": [
+          "https://kharkivoda.gov.ua/news/137764",
+          "https://www.pravda.com.ua/eng/news/2026/10/31/8060604/index.amp",
+          "https://suspilne.media/kharkiv/1446053-coloviki-vikopuvali-svoih-zinok-z-pid-zavaliv-spogadi-pro-pracivnic-centru-profilaktyky-hvorob-aki-zaginuli-v-izumi/"
+        ],
+        "status": "possible duplicate; do not count as a separate additional death without identity-level confirmation"
       }
     ]
   },
