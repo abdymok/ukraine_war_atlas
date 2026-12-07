@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 42,
-    "records_pending_date_source_review": 196,
+    "records_independently_reconciled_date": 61,
+    "records_pending_date_source_review": 177,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -5400,9 +5400,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The regional administration's Oct. 24 post reports three killed in the Synelnykove residential strike. A 62-year-old man died in hospital on Oct. 25, raising the local toll to four. The incident date remains Oct. 24; the later hospital death does not move it."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -5594,9 +5596,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Suspilne and Ukrinform report the drone strike late on Oct. 24 in Novobavarsky district. Some reports were published just after midnight on Oct. 25. The attack occurred before midnight, so Oct. 24 is the correct incident date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -5888,9 +5892,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-25",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "DTEK's own statement says the drone hit a lorry at one of its coal-mining enterprises overnight on Oct. 25 and killed driver Vitalii Shcherbyna. Date confirmed; settlement and district remain undisclosed."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -6094,9 +6100,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-25",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Kherson regional and city officials identify the minibus strike at about 15:10 on Oct. 25. The 67-year-old passenger later died in hospital. The event date remains Oct. 25."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -6176,9 +6184,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-26",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "DTEK's official statement dated Oct. 26 identifies miner Valentyn Kotelevskyi as killed in Pavlohrad by a drone attack on Oct. 26. Date and settlement confirmed. This is separate from DTEK driver Vitalii Shcherbyna's death on Oct. 25 at an unnamed coal-mining enterprise."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -6445,9 +6455,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-26",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrinform and Hromadske, citing local and regional officials, confirm the four-strike attack on Yasnohirka on Oct. 26, with one death and 10 injured. Date and settlement confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -6529,9 +6541,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-26",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Kyiv Mayor Vitalii Klitschko's direct 21:11 post confirms one person killed in the evening attack on Oct. 26. The event date and city are confirmed. The exact district/site is not established in the ledger source chain."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -6607,9 +6621,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-27",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Donetsk regional police specify a strike at 02:30 on Oct. 27 in Iverske, killing one and injuring another. The Oct. 28 police daily summary repeats the same death; it is not a second incident. Date and settlement confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -7076,9 +7092,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrainian Railways, the regional administration and police identify the station-platform strike on the morning of Oct. 29. Fourteen died initially; a 40-year-old man injured in the same strike died on Oct. 30, raising the final local toll to 15. The incident date remains Oct. 29."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -7160,9 +7178,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The source chain dates the separate reported Izium death to Oct. 29. The date is confirmed, but identity-level overlap with the five-death public-health-centre strike remains unresolved because the reported ages appear to match two named employees. Do not treat this as a confirmed sixth death until the identity is reconciled."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -7279,9 +7299,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Interfax and Ukrinform identify the guided-bomb strike on the public-health institution in Izium on Oct. 29, killing five employees. OHCHR's October report independently confirms five women killed. The event date is confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -7386,9 +7408,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Kyiv City Military Administration's 23:48 Oct. 29 update, followed by the prosecutor and police on Oct. 30, confirms one death in the late-evening Oct. 29 ballistic attack. The event date and city are confirmed."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -7485,9 +7509,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Poltava Regional Administration and police confirm the residential-building strike in Kremenchuk on Oct. 29. The initial two-death count was revised to three the same day. Date and settlement confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -7567,9 +7593,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-30",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Dnipropetrovsk Regional Military Administration's Oct. 30 casualty update confirms one death in Nikopol district during Oct. 30 attacks. The date and district are confirmed; the exact settlement remains unidentified."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -7644,9 +7672,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-30",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The local city administration and contemporaneous reporting confirm two people killed in Sloviansk on Oct. 30, including a 16-year-old railway-college student and a 73-year-old man. Date and settlement confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -7726,9 +7756,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-30",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrainska Pravda and Ukrinform, citing the mayor and regional administration, confirm the enterprise drone attack in Shostka on Oct. 30, killing a 43-year-old woman. Date and settlement confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -7821,9 +7853,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-30",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Zaporizhia regional police report a 53-year-old man killed by an FPV drone in Orikhiv on Oct. 30. The report was published Oct. 31; the event date remains Oct. 30."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -7930,9 +7964,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-31",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The regional administration's Oct. 31 morning update and Suspilne confirm one death in Dnipro district during overnight attacks on Oct. 31. The date is supported; the fatality's settlement is not assigned to any of the three named communities."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -8012,9 +8048,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-31",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Sloviansk City Military Administration head Vadym Liakh's Nov. 1 report says a 43-year-old man was killed during Oct. 31 attacks. The event date is Oct. 31, not the Nov. 1 publication date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
