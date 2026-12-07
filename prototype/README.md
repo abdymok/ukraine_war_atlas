@@ -94,5 +94,5 @@ The source files were parsed as JSON Lines. The join audit found:
 - No duplicate observation IDs in the combined 1,205-record set.
 - Every preview coordinate is copied from an existing reviewed OCHA reference point.
 
-The register's own validators are separate from this prototype join audit. PR #94's observation and place validators passed on the earlier PR head. The prototype does not change or rerun those register validators.
+The register's own validators are separate from this prototype join audit. GitHub Actions run 47839482461 on the merged register commit `6a65f10d35716a5308e6cc6c68a1477f30c4c96a` passed both the observation-record validator and the stable-place validator. The prototype's inline JavaScript passed a syntax check. The prototype does not change the register. A full interactive browser smoke test remains to be performed in a desktop browser and Safari on iPhone because the page depends on live Leaflet, Carto and OCHA services.
 
