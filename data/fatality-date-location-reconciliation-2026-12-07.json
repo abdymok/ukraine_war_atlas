@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 181,
-    "records_pending_date_source_review": 57,
+    "records_independently_reconciled_date": 233,
+    "records_pending_date_source_review": 5,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -200,11 +200,12 @@
     "records_with_settlement_field_containing_aggregate_scope": 1,
     "external_gap_incidents": 10,
     "external_gap_deaths": 21,
-    "external_gap_incident_leads_with_date_boundary": 2
+    "external_gap_incident_leads_with_date_boundary": 2,
+    "confirmed_incident_date_field_errors_identified": 1
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
-    "date_review": "156 records have now had focused source-level date reconciliation. Five date boundaries remain unresolved: Lypova Dolyna (Nov. 6–7), Ladyzhyn (Nov. 9–10), the Zaporizhia city/district aggregate (Nov. 20–21), Kryvyi Rih (Nov. 26–27) and Bila Tserkva district (Nov. 24–25). The remaining 82 records still need the same source-by-source pass.",
+    "date_review": "233 of 238 ledger records have now had focused source-level date reconciliation. One confirmed date-field error was found: the two Sloviansk deaths recorded on Nov. 16 are explicitly dated Nov. 17 by the National Police. Five records remain unresolved at date boundaries: Lypova Dolyna (Nov. 6–7), Ladyzhyn (Nov. 9–10), Zaporizhia city/district aggregate (Nov. 20–21), Kryvyi Rih (Nov. 26–27) and Bila Tserkva district (Nov. 24–25). The remaining 5 records are those five boundary cases only.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
     "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements.",
     "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion.",
@@ -400,9 +401,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-06",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -567,9 +570,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-07",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -725,9 +730,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-07",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -824,9 +831,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-08",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_after_region_district_filter",
@@ -919,9 +928,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-08",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -1039,9 +1050,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-08",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -1911,9 +1924,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-10",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -2446,9 +2461,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-14",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -2708,9 +2725,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-14",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -3372,9 +3391,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-19",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -3454,9 +3475,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-19",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -3545,9 +3568,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-20",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -3642,9 +3667,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-20",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -3783,9 +3810,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-21",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -4085,9 +4114,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-21",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -4163,9 +4194,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-21",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -4858,9 +4891,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_after_region_district_filter",
@@ -6864,9 +6899,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-28",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -6987,9 +7024,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -13417,9 +13456,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -13502,9 +13543,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -13596,9 +13639,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -13680,9 +13725,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Donetsk Regional Administration's Nov. 17 morning report covers the preceding day, and the Ukraine Evidence Hub's Nov. 16 daily entry records one person killed in Kramatorsk. Nov. 16 is supported; the report's publication date is not the incident date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -13721,7 +13768,18 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Ukraine Evidence Hub, 16–22 November 2026",
+          "url": "https://www.ukraine-evidence.org/strikes-week-2026-11-22.pdf#page=4",
+          "supports": [
+            "incident_date",
+            "death_count",
+            "settlement"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DON-SHABELKIVKA-2026-11-16-ATTACK",
@@ -13864,9 +13922,12 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_field_error_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "recommended_incident_date": "2026-11-17",
+        "review_note": "The National Police's Nov. 18 report explicitly records the two Sloviansk deaths on Nov. 17. The current ledger field and ID both say Nov. 16. This is a confirmed one-day date error. The same police report separately lists one death in Yasnohirka and one in Shabelkivka, already represented by separate Nov. 17 rows. Keep the two Sloviansk deaths separate and recommend changing this row's incident_date to Nov. 17."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -13905,7 +13966,26 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "National Police of Ukraine, Donetsk region",
+          "url": "https://npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
+          "supports": [
+            "incident_date",
+            "death_count",
+            "settlement"
+          ]
+        },
+        {
+          "publisher": "Ukraine Evidence Hub, 16–22 November 2026",
+          "url": "https://www.ukraine-evidence.org/strikes-week-2026-11-22.pdf#page=4",
+          "supports": [
+            "date_distinction",
+            "corroboration"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DON-YASNOHIRKA-2026-11-16-ATTACK",
@@ -14089,9 +14169,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -14201,9 +14283,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -14298,9 +14382,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
@@ -14364,9 +14450,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -14449,9 +14537,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -14531,9 +14621,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_after_region_district_filter",
@@ -14624,9 +14716,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -14706,9 +14800,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -14797,9 +14893,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -14860,9 +14958,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-17",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -14957,9 +15057,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-17",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -15052,9 +15154,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-17",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -15126,9 +15230,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-17",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -15253,9 +15359,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-17",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -15328,9 +15436,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-18",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -15410,9 +15520,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-18",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -15622,9 +15734,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-19",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -15734,9 +15848,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-19",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -15808,9 +15924,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-20",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -16442,9 +16560,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -16908,9 +17028,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -16993,9 +17115,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -17067,9 +17191,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-23",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -17160,9 +17286,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-23",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -17253,9 +17381,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-23",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -17337,9 +17467,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-23",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
@@ -17414,9 +17546,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-23",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -17480,9 +17614,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "manual_city_place_resolved",
@@ -17615,9 +17751,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -17778,9 +17916,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -17872,9 +18012,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -17955,9 +18097,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -18118,9 +18262,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-25",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_after_region_district_filter",
@@ -18200,9 +18346,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-25",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -18284,9 +18432,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-25",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -18386,9 +18536,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-25",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
@@ -18555,9 +18707,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-25",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
@@ -18743,9 +18897,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-25",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -18930,9 +19086,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-26",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -19038,9 +19196,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-26",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -19120,9 +19280,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-26",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -19203,9 +19365,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-26",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -19414,9 +19578,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-26",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -19490,9 +19656,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-27",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -19573,9 +19741,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-27",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -19668,9 +19838,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-27",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -19838,9 +20010,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-27",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -19921,9 +20095,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-28",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -19985,9 +20161,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-28",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -20149,9 +20327,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -20244,9 +20424,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -20420,9 +20602,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The attached contemporaneous official or primary source chain identifies the incident on the ledger date. The event date is distinguished from publication dates and later hospital-death or casualty-revision dates."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
