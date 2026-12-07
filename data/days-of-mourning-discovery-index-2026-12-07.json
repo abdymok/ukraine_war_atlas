@@ -11,7 +11,8 @@
     "Where the declaration covers a region or several communities, resolve each incident and settlement separately.",
     "Do not assume every death in the relevant attack wave occurred at the same venue.",
     "Compare each lead against the fatality ledger to identify missing incidents, missing settlements, and unresolved venue classifications.",
-    "A declaration may commemorate several separate incidents over a date range. Expand the declaration into one incident candidate per attack date before comparing with ledger rows."
+    "A declaration may commemorate several separate incidents over a date range. Expand the declaration into one incident candidate per attack date before comparing with ledger rows.",
+    "Use local mourning declarations to split multi-settlement and multi-incident totals into separate ledger records. The Kramatorsk community's 35 deaths on 8 October comprised three separate records across Kramatorsk and Bilenke."
   ],
   "leads": [
     {
@@ -205,16 +206,17 @@
         {
           "settlement": "Pisochyn",
           "incident_date": "2026-10-11",
-          "venue": "Strike near grocery store in densely populated residential area; store building burned; two apartment buildings, one private house and vehicles damaged",
+          "venue": "Fatal strike on the central grocery-store building in residential area; adjacent apartment blocks and vehicles also damaged",
           "reported_deaths_at_incident": 3,
-          "fatality_context": "A 16-year-old boy passing nearby on a scooter and two women, one a shop worker who had stepped outside. The reporting does not establish that all three deaths occurred inside the shop or residential buildings.",
-          "ledger_status": "no_matching_incident_found_in_current_238_record_canonical_ledger_extract",
-          "priority": "high_potential_missing_incident",
+          "fatality_context": "Three civilian deaths confirmed by Kharkiv Regional Council and police: a 16-year-old boy, 19-year-old woman and 51-year-old woman. The sources do not locate all three victims inside the shop.",
+          "ledger_status": "no matching record in canonical 238-record ledger extract after direct comparison; confirmed potential omission",
+          "priority": "confirmed ledger gap for reconciliation",
           "sources": [
             "https://www.ukrinform.net/rubric-ato/4173367-russian-missile-strike-on-kharkiv-suburbs-three-dead-injury-toll-rises-22.html",
             "https://www.pravda.com.ua/eng/news/2026/10/11/8057502/",
             "https://suspilne.media/kharkiv/1425173-prodavcina-vijsla-podihati-povitram-a-hlopec-proizdzav-na-samokati-so-vidomo-pro-zagiblih-cerez-udar-po-pisocinu/",
-            "https://oblrada-kharkiv.gov.ua/2026/10/12/den-zhaloby-na-harkivshhyni-vnaslidok-udaru-po-pisochynu-zagynuly-troye-lyudej/"
+            "https://oblrada-kharkiv.gov.ua/2026/10/12/den-zhaloby-na-harkivshhyni-vnaslidok-udaru-po-pisochynu-zagynuly-troye-lyudej/",
+            "https://npu.gov.ua/news/zahynuv-pidlitok-i-dvoie-doroslykh-25-liudei-postrazhdalo-sered-iakykh-dvoie-ditei-politsiia-dokumentuie-naslidky-voiennoho-zlochynu-na-kharkivshchyni"
           ],
           "important_caveat": "This is a likely ledger omission requiring reconciliation, not an instruction to add three deaths without checking scope and source-date alignment."
         }
@@ -239,14 +241,15 @@
         {
           "settlement": "Chernihiv",
           "incident_date": "2026-10-21",
-          "venue": "Business premises attacked; fatality described as a man near the explosion site, with a shop also referenced in later reporting",
+          "venue": "Street-side ATM beside a shop; the victim was standing at the ATM when struck by shrapnel during a repeat attack",
           "reported_deaths_at_incident": 1,
-          "ledger_status": "no_matching_2026-10-21_Chernihiv_incident_found_in_current_238_record_canonical_ledger_extract",
+          "ledger_status": "no matching record in canonical 238-record ledger extract after direct comparison; confirmed potential omission",
           "priority": "high_potential_missing_incident",
           "sources": [
             "https://www.pravda.com.ua/eng/news/2026/10/21/8059040/index.amp",
             "https://www.chernigiv-rada.gov.ua/news/id-172456/",
-            "https://en.interfax.com.ua/news/general/1228346-amp.html"
+            "https://en.interfax.com.ua/news/general/1228346-amp.html",
+            "https://suspilne.media/chernihiv/1433003-stoav-bila-bankomata-i-oskilok-vluciv-u-golovu-podrobici-zagibeli-colovika-u-cernigovi-vnaslidok-rosijskoi-ataki/"
           ],
           "important_caveat": "The city council mourning notice aggregates three separate dates. The October 21 death is separate from the October 23 enterprise fatality and October 29 deaths."
         },
@@ -357,6 +360,133 @@
         "https://nosgromada.cg.gov.ua/index.php?id=557622&tp=page"
       ],
       "reconciliation_status": "matched_existing_incident; final toll and venue confirmed"
+    },
+    {
+      "mourning_date": "2026-10-09",
+      "declaring_authorities_or_places": [
+        "Kramatorsk community"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-08"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Kramatorsk",
+          "incident_date": "2026-10-08",
+          "venue": "Two scheduled buses struck in central Kramatorsk",
+          "reported_deaths_at_incident": 30,
+          "ledger_status": "matched_existing_ledger_record_UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE",
+          "sources": [
+            "https://www.ukrinform.net/rubric-ato/4172298-death-toll-from-russian-strike-on-two-buses-in-kramatorsk-rises-to-33-18-injured.html",
+            "https://suspilne.media/donbas/1423309-fragmenti-treba-zbirati-vsi-dokupi-u-kramatorsku-trivae-identifikacia-30-zagiblih-cerez-udar-po-avtobusah-v-kramatorsku/"
+          ]
+        },
+        {
+          "settlement": "Bilenke",
+          "incident_date": "2026-10-08",
+          "venue": "Separate strike on settlement; precise venue not resolved in mourning notice",
+          "reported_deaths_at_incident": 3,
+          "ledger_status": "matched_existing_ledger_record_UA-DON-BILENKE-2026-10-08-FAB-STRIKE",
+          "sources": [
+            "https://krm.gov.ua/35-lyudej-vbyla-rosiya-u-kramatorsku-8-zhovtnya-zavtra-u-gromadi-ogolosheno-den-zhaloby/"
+          ]
+        },
+        {
+          "settlement": "Kramatorsk",
+          "incident_date": "2026-10-08",
+          "venue": "Separate drone strike on a car in central Kramatorsk",
+          "reported_deaths_at_incident": 2,
+          "ledger_status": "matched_existing_ledger_record_UA-DON-KRAMATORSK-2026-10-08-FPV-CAR-STRIKE",
+          "sources": [
+            "https://krm.gov.ua/35-lyudej-vbyla-rosiya-u-kramatorsku-8-zhovtnya-zavtra-u-gromadi-ogolosheno-den-zhaloby/"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://krm.gov.ua/35-lyudej-vbyla-rosiya-u-kramatorsku-8-zhovtnya-zavtra-u-gromadi-ogolosheno-den-zhaloby/"
+      ],
+      "reconciliation_status": "three matched incident records; community notice explicitly aggregates 35 deaths across distinct attacks and two settlements. Do not create a single 35-death event."
+    },
+    {
+      "mourning_date": "2026-10-15",
+      "declaring_authorities_or_places": [
+        "Lutsk community"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-14"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Lutsk",
+          "incident_date": "2026-10-14",
+          "venue": "Yevrohurt wholesale goods warehouse on Koniakina Street; four bodies found at fire scene, two further deaths reported after hospitalisation. Separate apartment damage on Sobornosti Avenue caused injuries, not the six deaths.",
+          "reported_deaths_at_incident": 6,
+          "ledger_status": "matched_existing_ledger_record_UA-VOL-LUTSK-2026-10-14-DRONE-STRIKE",
+          "sources": [
+            "https://www.lutskrada.gov.ua/publications/u-lutsku-vnaslidok-vorozhoi-ataky-zahynuly-shestero-liudei-shche-12-travmovani",
+            "https://suspilne.media/lutsk/1427611-15-zovtna-u-luckij-gromadi-ogolosili-den-zalobi-za-zagiblimi-vnaslidok-ataki-rf/",
+            "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf#page=3"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://www.lutskrada.gov.ua/publications/u-lutsku-vnaslidok-vorozhoi-ataky-zahynuly-shestero-liudei-shche-12-travmovani",
+        "https://news2000.org.ua/n/lutsk-den-zhaloby-15-zhovtnia/"
+      ],
+      "reconciliation_status": "matched existing incident; specific warehouse venue confirmed; residential damage must not be misclassified as fatality venue"
+    },
+    {
+      "mourning_date": "2026-10-20",
+      "declaring_authorities_or_places": [
+        "Nova Vodolaha community"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-19"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Nova Vodolaha",
+          "incident_date": "2026-10-19",
+          "venue": "Central park / public recreation area; nearby cafe and homes were damaged but the six deaths are attributed to the park strike",
+          "reported_deaths_at_incident": 6,
+          "ledger_status": "matched_existing_ledger_record_UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE",
+          "sources": [
+            "https://www.ukrinform.net/rubric-ato/4176041-three-children-among-six-killed-in-russian-strike-on-kharkiv-region-park.html",
+            "https://suspilne.media/kharkiv/1420309-u-novij-vodolazi-ogolosili-den-zalobi-za-zagiblimi-cerez-rosijskij-udar-po-parku-19-zovtna/",
+            "https://npu.gov.ua/news/piatero-liudei-zahynuly-sered-iakykh-dvoie-ditei-shche-15-otrymaly-poranennia-politsiia-dokumentuie-naslidky-vorozhoho-obstrilu-kharkivskoho-raionu"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://suspilne.media/kharkiv/1420309-u-novij-vodolazi-ogolosili-den-zalobi-za-zagiblimi-cerez-rosijskij-udar-po-parku-19-zovtna/"
+      ],
+      "reconciliation_status": "matched existing incident; venue and final six-death count confirmed"
+    },
+    {
+      "mourning_date": "2026-11-18",
+      "declaring_authorities_or_places": [
+        "Chernihiv"
+      ],
+      "attack_dates_referenced": [
+        "2026-11-16"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Chernihiv",
+          "incident_date": "2026-11-16",
+          "venue": "Two enterprise sites attacked; the available mourning notice confirms three deaths but does not assign each death to a named facility",
+          "reported_deaths_at_incident": 3,
+          "ledger_status": "matched existing ledger incident UA-CHN-CHERNIHIV-2026-11-16-ENTERPRISE-STRIKE",
+          "sources": [
+            "https://chernigiv-rada.gov.ua/news/id-172755",
+            "https://chernigiv-rada.gov.ua/news/id-172754"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://chernigiv-rada.gov.ua/news/id-172755"
+      ],
+      "reconciliation_status": "matched existing incident; venue detail still requires source-level disaggregation"
     }
   ],
   "out_of_scope_or_contextual_hits": [
@@ -374,6 +504,9 @@
     }
   ],
   "next_reconciliation_targets": [
+    "Reconcile the three confirmed civilian deaths in Pisochyn on 11 October against the canonical ledger. No matching incident record was found.",
+    "Reconcile the one confirmed civilian death in Chernihiv on 21 October against the canonical ledger. No matching incident record was found.",
+    "Check the October 21 Chernihiv repeat-strike source chain and determine whether this event was omitted from the ledger or already represented under a differently dated/clustered incident.",
     "Investigate the 3 deaths in Pisochyn on 11 October. No matching incident was found in the current 238-record ledger extract, making this a high-priority potential omission.",
     "Investigate the 1 death in Chernihiv on 21 October. The city mourning notice explicitly lists it, but no matching incident was found in the current 238-record ledger extract.",
     "Keep the 23 November Kyiv Oblast Salyvinky settlement identification provisional until the primary source is checked.",
