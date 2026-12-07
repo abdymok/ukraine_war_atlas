@@ -14,7 +14,7 @@
     "branch": "prototype/layer-toggle-2026-12-07",
     "path": "data/settlement-crosswalk-audit-2026-12-07.json"
   },
-  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified.",
+  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified. A place-name collision was caught during secondary-source review: the Donetsk-region Yasna Polyana death is in Kramatorsk Raion, not the same-name settlement in Volnovakha Raion. The KATOTTH reference was corrected to UA14120090090054475.",
   "summary": {
     "total_deaths": 40,
     "source_audit_statuses": {
@@ -177,7 +177,14 @@
       ],
       "status": "exact_settlement_identity_recovered_pending_ocha_geometry",
       "pcode": "UA32120170080064470",
-      "basis": "Kyiv Regional Military Administration explicitly identifies the village of Hotiv, Obukhiv district"
+      "basis": "Kyiv Regional Military Administration explicitly identifies the village of Hotiv, Obukhiv district",
+      "coordinates_lon_lat": [
+        30.4686,
+        50.3263
+      ],
+      "coordinate_source_urls": [
+        "https://openheritage.online/en/places/5bf50fde-6d0a-4ad3-b6d8-15098cddbb55"
+      ]
     },
     {
       "incident_id": "UA-DON-SERHIIVKA-2026-11-04-AIRSTRIKE",
@@ -296,12 +303,17 @@
         "https://dn.npu.gov.ua/news/zahynula-liudyna-politsiia-donechchyny-zadokumentuvala-naslidky-rosiiskykh-obstriliv"
       ],
       "status": "exact_settlement_identity_recovered_pending_ocha_geometry",
-      "pcode": "UA14040010290048286",
+      "pcode": "UA14120090090054475",
       "coordinates_lon_lat": [
-        37.0317,
-        47.8817
+        37.52667,
+        48.74361
       ],
-      "basis": "Official KATOTTH identifier resolves Yasna Polyana to Velykonovosilkivska community, Volnovakha Raion; coordinates from a settlement reference listing"
+      "basis": "Official regional administration reporting identifies Yasna Polyana in Kramatorsk district; KATOTTH resolves it to Kramatorska community. This corrects the earlier mistaken Volnovakha candidate.",
+      "coordinate_source_urls": [
+        "https://decentralization.ua/newgromada/3729?page=2",
+        "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-14-lystopada",
+        "https://en.wikipedia.org/wiki/Yasna_Poliana,_Kramatorsk_Raion,_Donetsk_Oblast"
+      ]
     },
     {
       "incident_id": "UA-KHA-BOROVA-2026-11-14-STRIKE",
@@ -412,7 +424,15 @@
       ],
       "status": "exact_settlement_identity_recovered_pending_ocha_geometry",
       "pcode": "UA59100130010040668",
-      "basis": "Contemporaneous reporting places the victim inside a pharmacy in an apartment building in Seredyna-Buda, not merely somewhere in the wider community"
+      "basis": "Contemporaneous reporting places the victim inside a pharmacy in an apartment building in Seredyna-Buda, not merely somewhere in the wider community",
+      "coordinates_lon_lat": [
+        34.030833,
+        52.186944
+      ],
+      "coordinate_source_urls": [
+        "https://decentralization.gov.ua/newgromada/4570?page=3",
+        "https://de.wikipedia.org/wiki/Seredyna-Buda"
+      ]
     },
     {
       "incident_id": "UA-CHE-HORODNIA-2026-11-24-WOODWORKING-ENTERPRISE",
