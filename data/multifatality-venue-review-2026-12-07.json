@@ -17,8 +17,8 @@
       "Oasis shopping centre"
     ],
     "venues_identified_by_type_or_area_only": 27,
-    "underground_school_sites_identified": 1,
-    "underground_school_site_deaths": 2
+    "underground_school_sites_identified": 2,
+    "underground_school_site_deaths": 74
   },
   "venue_rules": [
     "Do not infer that deaths occurred inside a damaged facility unless sources say so.",
@@ -557,7 +557,48 @@
       "source_urls": [
         "https://t.me/zoda_gov_ua/69618"
       ]
+    },
+    {
+      "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB",
+      "incident_date": "2026-11-02",
+      "settlement": "Komyshuvakha",
+      "documented_deaths": 72,
+      "scope_classification": "mixed_non_combatant",
+      "facility_name": "Gymnasium \"Dzherelo\" underground school and humanitarian hub",
+      "facility_status": "Underground school and humanitarian aid distribution point in use at the time of the strike",
+      "death_location_relation": "People were sheltering inside the underground school. The final 72-death toll includes civilians and non-combatant personnel, including police, rescuers, medical staff, school and municipal workers, and four military personnel.",
+      "civilian_map_eligibility": "Do not add all 72 to the civilian-only layer. Reconcile person-level status first. Four people still listed as missing are excluded from the 72.",
+      "source_urls": [
+        "https://www.ukrinform.ua/rubric-regions/4180451-rosiani-vdarili-po-komisuvasi-e-zagiblij-dvoe-poranenih.html",
+        "https://www.reuters.com/world/ukraines-zelenskiy-russian-bombing-kills-18-southeastern-zaporizhzhia-region-2026-11-02/",
+        "https://apnews.com/article/717372f7bbf4e8a805bc918f06f9730f",
+        "https://t.me/zoda_gov_ua/68783",
+        "https://suspilne.media/Zaporizhzhia/1443285-rosiani-udarili-kabami-po-skoli-u-komisuvasi-de-rozdavali-gumanitarnu-dopomogu-18-zaginuli-sonajmense-5-poraneni/",
+        "https://www.pravda.com.ua/news/2026/11/03/8061054/",
+        "https://www.pravda.com.ua/news/2026/11/04/8061205/",
+        "https://t.me/zoda_gov_ua/68789",
+        "https://en.interfax.com.ua/news/general/1231534-amp.html",
+        "https://www.ukrinform.net/amp/rubric-ato/4181666-death-toll-from-airstrike-on-komyshuvakha-rises-to-42-search-operations-continue.html",
+        "https://www.pravda.com.ua/news/2026/11/05/8061362/",
+        "https://t.me/V_Zelenskiy_official/21668",
+        "https://en.interfax.com.ua/news/general/1232268.html",
+        "https://english.nv.ua/russian-war/russian-airstrike-death-toll-in-komyshuvakha-rises-to-53-50656916.html",
+        "https://t.me/dsns_telegram/79884",
+        "https://t.me/zoda_gov_ua/68891",
+        "https://www.ukrinform.net/amp/rubric-ato/4185328-search-and-rescue-operations-completed-in-komyshuvakha-death-toll-rises-to-72.html",
+        "https://www.pravda.com.ua/eng/news/2026/11/16/8063170/",
+        "https://en.interfax.com.ua/news/general/1230015.html",
+        "https://www.ukrinform.net/rubric-ato/4180689-death-toll-from-russian-strikes-on-school-in-komyshuvakha-rises-to-24.html",
+        "https://armyinform.com.ua/2026/11/06/u-komyshuvasi-z-pid-zavaliv-distaly-tila-shhe-vosmy-zagyblyh-kilkist-zhertv-aviaudaru-zrosla-do-50/",
+        "https://interfax.com.ua/news/general/1232264-amp.html",
+        "https://t.me/zoda_gov_ua/68774",
+        "https://t.me/V_Zelenskiy_official/21601",
+        "https://t.me/dsns_telegram/79441",
+        "https://www.president.gov.ua/news/znayemo-vid-rozvidki-sho-rosiya-gotuye-novij-masovanij-udar-107113",
+        "https://suspilne.media/zaporizhzhia/1445351-sukali-poratunku-a-znajsli-ostannij-spocinok-pamati-zagiblih-u-pidzemnij-skoli-komisuvahi/",
+        "https://suspilne.media/zaporizhzhia/1459409-mi-hovaemo-ih-po-cerzi-ak-prihodat-rezultati-dnk-ak-u-zaporizzi-prosautsa-iz-zagiblimi-v-komisuvasi/"
+      ]
     }
   ],
-  "school_context": "The two explicit underground-school site attacks found in the current fatality-ledger source material are Komyshuvakha on 2 November and Balabyne on 5 December. Regional reporting on 7 December refers to 24 underground schools built or being commissioned in Zaporizhia Oblast. That regional total is not a count of attacked facilities."
+  "school_context": "Two attacked underground-school sites are explicitly identified in the current source review: Gymnasium Dzherelo in Komyshuvakha on 2 November and the former underground school/radiation-protection shelter in Balabyne on 5 December. The 72 deaths in Komyshuvakha are a mixed non-combatant total and must not be added wholesale to the civilian-only map. In Balabyne the shelter was empty and two people nearby were killed. Regional reporting on 7 December refers to 24 underground schools built or being commissioned in Zaporizhia Oblast. That regional total is not a count of attacked facilities."
 }
