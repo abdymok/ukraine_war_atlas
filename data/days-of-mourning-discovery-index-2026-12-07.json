@@ -276,6 +276,87 @@
         "https://www.pravda.com.ua/eng/news/2026/10/21/8059040/index.amp"
       ],
       "reconciliation_status": "one_high_priority_potential_omission_plus_two_matched_incidents"
+    },
+    {
+      "mourning_date": "2026-11-12",
+      "declaring_authorities_or_places": [
+        "Chornomorsk community"
+      ],
+      "attack_dates_referenced": [
+        "2026-11-11"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Chornomorsk",
+          "incident_date": "2026-11-11",
+          "venue": "Rankovyi market in central Chornomorsk",
+          "reported_deaths_at_incident": 4,
+          "fatality_context": "Four deaths at the market strike, with further damage to a private house, nearby residential buildings, vehicles and market stalls. The deaths are attributed to the market attack, not the damaged homes.",
+          "ledger_status": "matched_existing_ledger_record_UA-ODE-CHORNOMORSK-2026-11-11-MARKET",
+          "sources": [
+            "https://www.pravda.com.ua/eng/news/2026/11/11/8062304/",
+            "https://ukraine-evidence.org/case-files/cf-36",
+            "https://zmina.info/en/news-en/four-killed-and-11-injured-in-russian-strike-on-chornomorsk-market-in-odesa-oblast/"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://od.cmr.gov.ua/news/379379-na-teritoriyi-cornomorskoyi-miskoyi-teritorialnoyi-gromadi-ogolosujetsia-den-zalobi-za-zagiblimi"
+      ],
+      "reconciliation_status": "matched_existing_incident; useful venue confirmation"
+    },
+    {
+      "mourning_date": "2026-11-17",
+      "declaring_authorities_or_places": [
+        "Mena community"
+      ],
+      "attack_dates_referenced": [
+        "2026-11-14"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Mena",
+          "incident_date": "2026-11-14",
+          "venue": "Critical infrastructure facility",
+          "reported_deaths_at_incident": 2,
+          "fatality_context": "Two local men killed in a drone strike on a critical infrastructure facility. A third person was injured.",
+          "ledger_status": "matched_existing_ledger_record_UA-CHN-MENA-2026-11-14-CRITICAL-INFRASTRUCTURE",
+          "sources": [
+            "https://www.ukrinform.net/rubric-ato/4184725-russian-forces-attack-critical-infrastructure-facility-in-chernihiv-region-two-killed-one-injured.html"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://susidy.city/articles/486089/u-meni-ogolosili-den-zhalobi-za-zagiblimi-sergiyem-hodchenkom-ta-oleksandrom-bolvoyu"
+      ],
+      "reconciliation_status": "matched_existing_incident; venue confirmed"
+    },
+    {
+      "mourning_date": "2026-11-28",
+      "declaring_authorities_or_places": [
+        "Nosivka community"
+      ],
+      "attack_dates_referenced": [
+        "2026-11-27"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Nizhyn",
+          "incident_date": "2026-11-27",
+          "venue": "Industrial enterprise",
+          "reported_deaths_at_incident": 7,
+          "fatality_context": "Seven people killed after a Russian strike on an enterprise. The Nosivka community declared mourning in solidarity with Nizhyn. Early reports said two, then three deaths before the rescue operation concluded.",
+          "ledger_status": "matched_existing_ledger_record_UA-CHE-NIZHYN-2026-11-27-ENTERPRISE-STRIKE",
+          "sources": [
+            "https://www.ukrinform.net/rubric-ato/4189402-death-toll-in-russian-strike-on-nizhyn-rises-to-three-seven-injured.html",
+            "https://www.ukrinform.net/amp/rubric-ato/4189499-seven-killed-as-rescue-operation-concludes-after-russian-attack-on-nizhyn.html"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://nosgromada.cg.gov.ua/index.php?id=557622&tp=page"
+      ],
+      "reconciliation_status": "matched_existing_incident; final toll and venue confirmed"
     }
   ],
   "out_of_scope_or_contextual_hits": [
@@ -301,6 +382,8 @@
     "Reconcile Dymer's final 12 deaths and Vyshneve's final three deaths against their incident-level ledger rows.",
     "Disaggregate the 4 December Kyiv mourning declaration into 2 December and 3 December incident rows, avoiding citywide total double counting.",
     "Inspect the 30 October multi-city mourning record for any fatality incidents absent from the canonical ledger.",
-    "Continue searching local community websites and official Telegram channels for declarations not indexed by national media."
+    "Continue searching local community websites and official Telegram channels for declarations not indexed by national media.",
+    "Search local mourning notices in other regions and communities for incidents not represented in the current ledger.",
+    "Use the Chornomorsk, Mena and Nizhyn examples to add venue classifications to matched ledger incidents without creating duplicate fatality records."
   ]
 }
