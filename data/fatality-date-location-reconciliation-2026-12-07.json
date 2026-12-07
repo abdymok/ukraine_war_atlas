@@ -74,7 +74,7 @@
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
     "settlement_null_records_resolved_in_audit": 2,
-    "settlement_null_records_still_unresolved": 19,
+    "settlement_null_records_still_unresolved": 21,
     "records_missing_district_still_without_candidate": 22,
     "district_field_semantics": {
       "missing": {
@@ -215,7 +215,7 @@
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
     "date_review": "237 of 238 ledger records now have a source-reconciled date. One confirmed date-field error remains: the two Sloviansk deaths should be dated Nov. 17 rather than Nov. 16. Two further date-field corrections are recommended: Lypova Dolyna (Nov. 7 to Nov. 6) and Ladyzhyn (Nov. 9 to Nov. 10). One date window remains unresolved: the Zaporizhia city/district aggregate reported over the Nov. 20–21 24-hour window.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
-    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements. The normalized view also corrects eight misleading settlement-field values: five 'Near [place]' proximity descriptions, two territorial-community names (Krasnopillia and Seredyno-Budska), and one Zaporizhia city-plus-district aggregate. These are retained as location details/community/aggregate scope, not treated as individual settlements. The Brovary fatality remains district-only because the Bohdanivka link has an unresolved victim-age discrepancy. The administrative crosswalk now also assigns raion-level geography to the Seredyno-Budska (Shostka), Krasnopillia (Sumy), Marhanets (Nikopol), Derhachi (Kharkiv), Kherson (Kherson) and Komyshuvakha (Zaporizhia) communities. These are raion-level placements only and do not resolve the exact settlement within each community or nearby-reference area.",
+    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements. The normalized view also corrects eight misleading settlement-field values: five 'Near [place]' proximity descriptions, two territorial-community names (Krasnopillia and Seredyno-Budska), and one Zaporizhia city-plus-district aggregate. These are retained as location details/community/aggregate scope, not treated as individual settlements. The Brovary fatality remains district-only because the Bohdanivka link has an unresolved victim-age discrepancy. The administrative crosswalk now also assigns raion-level geography to the Seredyno-Budska (Shostka), Krasnopillia (Sumy), Marhanets (Nikopol), Derhachi (Kharkiv), Kherson (Kherson) and Komyshuvakha (Zaporizhia) communities. These are raion-level placements only and do not resolve the exact settlement within each community or nearby-reference area. The 19 remaining settlement-null records have been classified to the best supported level: raion/community where named, region-only where no narrower location is published, and facility/corridor where the site is not disclosed. Exact settlement is not being inferred from the nearest named community.",
     "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion.",
     "normalized_location_model": "The audit now separates the fields needed for a usable location record: settlement, administrative raion, territorial community, city district and venue/local-area description. This is a proposed normalized view only. It preserves the original canonical values and makes explicit where a settlement is source-confirmed, provisional or absent.",
     "external_gaps": "The separate audit now consolidates 12 source-confirmed potential omission leads totalling 24 reported deaths: the Oct. 8 Dnipropetrovsk cluster (two in Vasylkivka community and one in Chervonohryhorivka community), the Oct. 11 Kharkiv-region cluster (five across Pisochyn, Kharkiv and near Makarykha), the Oct. 12 Lozova death, the Oct. 13–14 Dnipropetrovsk regional cluster (three deaths, one unallocated), Kremenchuk (two), Rzhyshchiv (three), Chabany (three), Chernihiv (one) and Teplodar (three). These are not canonical additions. Several need final date, exact-site, identity or scope reconciliation before inclusion."
@@ -1503,17 +1503,18 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Sources name attacks on Zaitseve and Petropavlivka communities in Synelnykove district but do not identify which village contained the fatality. Keep settlement null.",
+        "review_note": "Sources name attacks on Zaitseve and Petropavlivka communities in Synelnykove district but do not identify which village contained the fatality. Keep settlement null. Normalized administrative geography: Synelnykove Raion. This does not identify the exact settlement.",
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Dnipropetrovsk region",
-          "administrative_raion": "Synelnykove district",
+          "administrative_raion": "Synelnykove Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "settlement_not_identified_in_source",
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         }
       },
       "overlap_note": null,
@@ -4429,7 +4430,7 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "ZMINA identifies a village in Marhanets community, but does not name the village. Keep community/district level. The Ministry of Reintegration's official territorial list places Marhanetska community under Nikopol Raion.",
+        "review_note": "ZMINA identifies a village in Marhanets community, but does not name the village. Keep community/district level. The Ministry of Reintegration's official territorial list places Marhanetska community under Nikopol Raion. Normalized administrative geography: Nikopol Raion. This does not identify the exact settlement.",
         "district_field_semantics": "territorial_community",
         "normalized_location_candidate": {
           "settlement": null,
@@ -4439,8 +4440,8 @@
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded",
-          "administrative_raion_basis": "official_community_to_raion_crosswalk"
+          "settlement_status": "settlement_not_identified_in_source",
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         },
         "administrative_geography_candidate": {
           "district": "Nikopol Raion",
@@ -5927,17 +5928,18 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The farm is identified only as a cattle-breeding enterprise in Konotop district. No settlement name is present in the cited sources.",
+        "review_note": "The farm is identified only as a cattle-breeding enterprise in Konotop district. No settlement name is present in the cited sources. Normalized administrative geography: Konotop Raion. This does not identify the exact settlement.",
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Sumy region",
-          "administrative_raion": "Konotop district",
+          "administrative_raion": "Konotop Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "settlement_not_identified_in_source",
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         }
       },
       "overlap_note": null,
@@ -8073,17 +8075,18 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The regional update names Slobozhanske, Petrykivka and Tsarychanka communities as affected, but does not assign the death to one. Keep district level.",
+        "review_note": "The regional update names Slobozhanske, Petrykivka and Tsarychanka communities as affected, but does not assign the death to one. Keep district level. Normalized administrative geography: Dnipro Raion. This does not identify the exact settlement.",
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Dnipropetrovsk region",
-          "administrative_raion": "Dnipro district",
+          "administrative_raion": "Dnipro Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "settlement_not_identified_in_source",
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         }
       },
       "overlap_note": null,
@@ -8263,11 +8266,11 @@
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "nearby_reference_not_settlement",
+          "settlement_status": "settlement_not_identified_in_source",
           "location_detail": "Near Komyshuvakha; exact site not reported",
-          "administrative_raion_basis": "official_community_to_raion_crosswalk"
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         },
-        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Komyshuvakha; exact site not reported) and leave normalized settlement null. The official territorial list places Komyshuvaska community under Zaporizhia Raion. The incident is described as near Komyshuvakha, not inside a confirmed settlement.",
+        "review_note": "The canonical settlement field contains a proximity description, not a verified settlement name. Preserve the reference as location_detail (Near Komyshuvakha; exact site not reported) and leave normalized settlement null. The official territorial list places Komyshuvaska community under Zaporizhia Raion. The incident is described as near Komyshuvakha, not inside a confirmed settlement. Normalized administrative geography: Zaporizhia Raion. This does not identify the exact settlement.",
         "administrative_geography_candidate": {
           "district": "Zaporizhia Raion",
           "status": "official_community_to_raion_crosswalk",
@@ -10210,7 +10213,7 @@
         "status": "district_only_secondary_settlement_claim_not_accepted",
         "candidate": null,
         "candidates": [],
-        "review_note": "Keep the settlement null. Bohdanivka is an unverified secondary candidate because the ages and victim details do not align across DSNS, KyivPost and the official police/OVA report.",
+        "review_note": "Keep the settlement null. Bohdanivka is an unverified secondary candidate because the ages and victim details do not align across DSNS, KyivPost and the official police/OVA report. Normalized administrative geography: Brovary Raion. This does not identify the exact settlement.",
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
           "settlement": null,
@@ -10220,7 +10223,8 @@
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "district_only_no_verified_settlement"
+          "settlement_status": "settlement_not_identified_in_source",
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         },
         "source_supported_candidate": {
           "settlement": "Bohdanivka",
@@ -11024,17 +11028,18 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The regional casualty roundup reports one death in Nikopol district across several communities, without a settlement or strike-site attribution. Keep district level.",
+        "review_note": "The regional casualty roundup reports one death in Nikopol district across several communities, without a settlement or strike-site attribution. Keep district level. Normalized administrative geography: Nikopol Raion. This does not identify the exact settlement.",
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Dnipropetrovsk region",
-          "administrative_raion": "Nikopol district",
+          "administrative_raion": "Nikopol Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "settlement_not_identified_in_source",
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         }
       },
       "overlap_note": null,
@@ -11642,7 +11647,7 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Police identify a village in Marhanets community and a private home, but do not name the village. Keep community level. The Ministry of Reintegration's official territorial list places Marhanetska community under Nikopol Raion.",
+        "review_note": "Police identify a village in Marhanets community and a private home, but do not name the village. Keep community level. The Ministry of Reintegration's official territorial list places Marhanetska community under Nikopol Raion. Normalized administrative geography: Nikopol Raion. This does not identify the exact settlement.",
         "district_field_semantics": "territorial_community",
         "normalized_location_candidate": {
           "settlement": null,
@@ -11652,8 +11657,8 @@
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded",
-          "administrative_raion_basis": "official_community_to_raion_crosswalk"
+          "settlement_status": "settlement_not_identified_in_source",
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         },
         "administrative_geography_candidate": {
           "district": "Nikopol Raion",
@@ -12580,17 +12585,18 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Sources identify a regular passenger bus in Zaporizhia district and a delayed hospital death on Nov. 13. They do not identify the route or settlement. Keep district level and assign the death to the Nov. 12 attack.",
+        "review_note": "Sources identify a regular passenger bus in Zaporizhia district and a delayed hospital death on Nov. 13. They do not identify the route or settlement. Keep district level and assign the death to the Nov. 12 attack. Normalized administrative geography: Zaporizhia Raion. This does not identify the exact settlement.",
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Zaporizhia region",
-          "administrative_raion": "Zaporizhia district",
+          "administrative_raion": "Zaporizhia Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "settlement_not_identified_in_source",
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         }
       },
       "overlap_note": null,
@@ -15783,7 +15789,7 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The prime minister's statement attributes one death to Chernihiv region but does not identify a settlement or tie the death to a specific damaged energy facility. Keep region level.",
+        "review_note": "The prime minister's statement attributes one death to Chernihiv region but does not identify a settlement or tie the death to a specific damaged energy facility. Keep region level. Location precision limit: Chernihiv region energy infrastructure; exact settlement not identified in the source chain.",
         "district_field_semantics": "missing",
         "normalized_location_candidate": {
           "settlement": null,
@@ -15793,7 +15799,8 @@
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "region_only_exact_settlement_not_reported",
+          "location_detail": "Chernihiv region energy infrastructure; exact settlement not identified in the source chain"
         }
       },
       "overlap_note": null,
@@ -16157,17 +16164,18 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Regional reports identify Nikopol district and several communities but do not specify which settlement or strike caused the death. Keep district level.",
+        "review_note": "Regional reports identify Nikopol district and several communities but do not specify which settlement or strike caused the death. Keep district level. Normalized administrative geography: Nikopol Raion. This does not identify the exact settlement.",
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Dnipropetrovsk region",
-          "administrative_raion": "Nikopol district",
+          "administrative_raion": "Nikopol Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "settlement_not_identified_in_source",
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         }
       },
       "overlap_note": null,
@@ -19687,7 +19695,7 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Reports describe attacks on Odesa and its suburbs and a 70-year-old man who died in hospital, but do not tie the fatality to a named settlement or site. Keep region level.",
+        "review_note": "Reports describe attacks on Odesa and its suburbs and a 70-year-old man who died in hospital, but do not tie the fatality to a named settlement or site. Keep region level. Location precision limit: Odesa and surrounding suburbs; exact settlement not identified.",
         "district_field_semantics": "missing",
         "normalized_location_candidate": {
           "settlement": null,
@@ -19697,7 +19705,8 @@
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "region_only_exact_settlement_not_reported",
+          "location_detail": "Odesa and surrounding suburbs; exact settlement not identified"
         }
       },
       "overlap_note": null,
@@ -20759,7 +20768,7 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Ukrinform's report of Nov. 29 and Reuters both confirm two deaths in Vinnytsia region. Reuters also covers a separate Russian claim about a tobacco factory in Kharkiv, but its paragraph on Vinnytsia independently corroborates the two deaths. Neither source names the settlement. Keep region level.",
+        "review_note": "Ukrinform's report of Nov. 29 and Reuters both confirm two deaths in Vinnytsia region. Reuters also covers a separate Russian claim about a tobacco factory in Kharkiv, but its paragraph on Vinnytsia independently corroborates the two deaths. Neither source names the settlement. Keep region level. Location precision limit: Vinnytsia region residential building and nearby minibus fire; exact settlement not identified.",
         "district_field_semantics": "missing",
         "normalized_location_candidate": {
           "settlement": null,
@@ -20769,7 +20778,8 @@
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "region_only_exact_settlement_not_reported",
+          "location_detail": "Vinnytsia region residential building and nearby minibus fire; exact settlement not identified"
         }
       },
       "overlap_note": null,
@@ -22910,17 +22920,18 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The Khmelnytsky Regional Military Administration identifies a residential building in Khmelnytsky district but does not name the settlement. The methodology page explicitly records this as district-level. Do not infer Khmelnytsky city.",
+        "review_note": "The Khmelnytsky Regional Military Administration identifies a residential building in Khmelnytsky district but does not name the settlement. The methodology page explicitly records this as district-level. Do not infer Khmelnytsky city. Normalized administrative geography: Khmelnytskyi Raion. This does not identify the exact settlement.",
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
           "settlement": null,
           "region": "Khmelnytsky region",
-          "administrative_raion": "Khmelnytsky district",
+          "administrative_raion": "Khmelnytskyi Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "settlement_not_identified_in_source",
+          "administrative_raion_basis": "source_reported_raion_or_official_community_hierarchy"
         }
       },
       "overlap_note": null,
