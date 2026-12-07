@@ -349,11 +349,12 @@
           "incident_date": "2026-11-27",
           "venue": "Industrial enterprise",
           "reported_deaths_at_incident": 7,
-          "fatality_context": "Seven people killed after a Russian strike on an enterprise. The Nosivka community declared mourning in solidarity with Nizhyn. Early reports said two, then three deaths before the rescue operation concluded.",
+          "fatality_context": "Seven people killed after a Russian strike on an enterprise. The Nosivka community declared mourning in solidarity with Nizhyn. Early reports said two, then three deaths before the rescue operation concluded. The Nizhyn City Council's 27 November notice records the interim count of three deaths while rescue work was still underway. It is an earlier update for this same incident, not a separate fatality event.",
           "ledger_status": "matched_existing_ledger_record_UA-CHE-NIZHYN-2026-11-27-ENTERPRISE-STRIKE",
           "sources": [
             "https://www.ukrinform.net/rubric-ato/4189402-death-toll-in-russian-strike-on-nizhyn-rises-to-three-seven-injured.html",
-            "https://www.ukrinform.net/amp/rubric-ato/4189499-seven-killed-as-rescue-operation-concludes-after-russian-attack-on-nizhyn.html"
+            "https://www.ukrinform.net/amp/rubric-ato/4189499-seven-killed-as-rescue-operation-concludes-after-russian-attack-on-nizhyn.html",
+            "https://www.nizhynrada.gov.ua/news/novini/28-listopada-u-nizhini-ogolosheno-dnem-zhalobi"
           ]
         }
       ],
@@ -520,6 +521,65 @@
         "https://trada.gov.ua/?p=91205"
       ],
       "reconciliation_status": "high-priority potential ledger omission; official community declaration plus Odesa regional authority and prosecutor reporting confirm three deaths"
+    },
+    {
+      "mourning_date": "2026-10-07",
+      "declaring_authorities_or_places": [
+        "Nosivka community"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-07"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Pryluky",
+          "incident_date": "2026-10-07",
+          "venue": "Residential building, children's and youth centre, and an enterprise were among the reported impact sites. The fatality record attributes the final toll to the residential-building strike.",
+          "reported_deaths_at_mourning_notice": "Not specified in the Nosivka solidarity notice. The final incident record and subsequent official reporting document 22 deaths.",
+          "ledger_status": "matched_existing_ledger_record_UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE",
+          "sources": [
+            "https://nosgromada.cg.gov.ua/index.php?id=554408&tp=page",
+            "https://www.pravda.com.ua/eng/news/2026/10/08/8056981/index.amp",
+            "https://suspilne.media/chernihiv/1422061-u-prilukah-zrosla-kilkist-zagiblih-vnaslidok-rosijskoi-raketnoi-ataki/"
+          ],
+          "important_caveat": "The Nosivka notice was issued in solidarity with Pryluky. It does not itself give a death count or assign individual deaths to the three named impact sites."
+        }
+      ],
+      "source_urls": [
+        "https://nosgromada.cg.gov.ua/index.php?id=554408&tp=page"
+      ],
+      "reconciliation_status": "matched existing incident; solidarity mourning notice adds a local-government discovery source but does not establish a separate event"
+    },
+    {
+      "mourning_date": "2026-10-11",
+      "declaring_authorities_or_places": [
+        "Zaporizhia region"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-10"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Zaporizhia",
+          "incident_date": "2026-10-10",
+          "venue": "Residential areas struck by guided aerial bombs; the mourning notice is regional and does not disaggregate individual buildings or venues.",
+          "reported_deaths_at_declaration": 17,
+          "missing_at_declaration": 6,
+          "later_ledger_context": "The canonical ledger contains a matched 23-death civilian incident record for the same date and city. The six people described as missing in the 10 October mourning announcement must not be treated as confirmed deaths at that time. OHCHR's October report separately verifies 21 civilian deaths, while local official reporting and Ukraine's UN letter report 23. Preserve the verification discrepancy.",
+          "ledger_status": "matched_existing_ledger_record_UA-ZAP-ZAPORIZHIA-2026-10-10-RESIDENTIAL-GLIDE-BOMBS",
+          "sources": [
+            "https://www.zoda.gov.ua/news/80907/11-zhovtnya-v-zaporizkiy-oblasti-ogolosheno-den-zhalobi.html",
+            "https://www.pravda.com.ua/eng/news/2026/10/11/8057459/",
+            "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf",
+            "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf"
+          ],
+          "important_caveat": "The regional mourning notice is an interim discovery source. It is not a second incident and must not be added to the final ledger toll."
+        }
+      ],
+      "source_urls": [
+        "https://www.zoda.gov.ua/news/80907/11-zhovtnya-v-zaporizkiy-oblasti-ogolosheno-den-zhalobi.html"
+      ],
+      "reconciliation_status": "matched existing incident; early mourning notice documents an interim count and six missing people, while the final local toll and OHCHR verification remain distinct evidence series"
     }
   ],
   "out_of_scope_or_contextual_hits": [
