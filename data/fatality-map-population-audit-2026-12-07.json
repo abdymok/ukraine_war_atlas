@@ -34,32 +34,34 @@
     "previously_unmatched_deaths": 12,
     "four_city_reference_cohort_deaths": 154,
     "additional_unique_settlement_deaths_added_to_map": 268,
-    "remaining_40_screened_deaths_point_plotted": 39,
-    "point_plotted_deaths": 461,
-    "not_point_plotted_deaths": 24,
+    "remaining_40_screened_deaths_point_plotted": 40,
+    "point_plotted_deaths": 462,
+    "not_point_plotted_deaths": 23,
     "not_point_plotted_breakdown": {
-      "community_or_parent_reference_only": 1,
+      "community_or_parent_reference_only": 0,
       "unresolved_settlement_or_regional_aggregate": 0,
       "no_settlement_name": 23
     },
-    "hollow_reference_deaths": 8,
+    "hollow_reference_deaths": 9,
     "additional_city_level_reference_deaths": 1,
     "additional_settlement_reference_deaths_from_remaining_40": 38,
-    "source_split_location_allocated_deaths": 2
+    "source_split_location_allocated_deaths": 2,
+    "community_reference_deaths": 1,
+    "additional_community_reference_deaths": 1
   },
   "reconciliation": {
     "named_settlement_deaths": "314 unique settlement candidates + 108 city-level references + 40 previously ambiguous/unmatched = 462",
     "four_city_cohort": "Kyiv 56 + Zaporizhia 52 + Dnipro 27 + Kharkiv 19 = 154",
     "unique_settlement_cohort": "314 total, including 46 Dnipro/Kharkiv deaths already in the four-city map; 268 additional deaths added",
-    "remaining_40": "26 strong settlement candidates + 3 provisional settlement candidates + 3 exact settlement identities recovered + 5 near-settlement references + 2 source-split location allocations + 1 parent-only = 40",
-    "total": "461 point-plotted + 24 not point-plotted = 485"
+    "remaining_40": "26 strong settlement candidates + 3 provisional settlement candidates + 3 exact settlement identities recovered + 5 near-settlement references + 2 source-split location allocations + 1 community-level reference = 40",
+    "total": "462 point-plotted + 23 not point-plotted = 485"
   },
   "placement_method": {
     "one_dot_per_documented_civilian_death": true,
     "city_level_references": "OCHA COD-AB v05 administrative reference points",
     "settlement_level_references": "KATOTTH settlement identities with OpenStreetMap or published settlement reference coordinates",
-    "provisional_and_near_references": "Three provisional settlement matches and five near-settlement references are shown as hollow crimson dots. They remain reference anchors, not incident-impact coordinates.",
-    "parent_only_and_unresolved": "One community-level record remains unpointed because only the parent community is supported. The two former Zaporizhia city-and-district aggregate deaths have been allocated to Kushuhum and Zaporizhia city using updated reporting.",
+    "provisional_and_near_references": "Three provisional settlement matches, five near-settlement references and one community-level reference are shown as hollow crimson dots. They remain reference anchors, not incident-impact coordinates.",
+    "parent_only_and_unresolved": "No parent-only or unresolved named-settlement records remain. The one community-only case is represented at its community administrative centre with a hollow marker. The 23 deaths with no settlement name remain unplaced.",
     "no_settlement_name_group": "Retained as a separate unplaced group",
     "impact_coordinates": "No administrative or settlement reference point is presented as an exact incident-impact coordinate"
   },
