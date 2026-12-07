@@ -23599,5 +23599,12 @@
       ],
       "important_caveat": "The regional police report attributes the fatality to Chervonohryhorivka community but does not name the exact settlement. The victim died in hospital after the Oct. 8 attack; keep the incident date as Oct. 8, not the report or hospital-update date."
     }
-  ]
+  ],
+  "related_discovery_index": {
+    "repository": "abdymok/ukraine_war_atlast",
+    "branch": "prototype/layer-toggle-2026-12-07",
+    "path": "data/days-of-mourning-discovery-index-2026-12-07.json",
+    "entries": 23,
+    "source_level_audit_cases": 12
+  }
 }
