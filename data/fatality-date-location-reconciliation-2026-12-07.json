@@ -192,7 +192,7 @@
       "communitySeparated": 20,
       "urbanDistrictSeparated": 41,
       "venueSeparated": 8,
-      "settlementUnconfirmed": 1
+      "settlementUnconfirmed": 3
     },
     "records_with_unresolved_date_boundary": 2,
     "records_with_provisional_community_to_settlement_assignment": 3
@@ -10681,7 +10681,27 @@
         "district_field_contains_territorial_community_not_raion",
         "settlement_may_be_community_name_not_incident_village"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Sumy Regional Police",
+          "url": "https://su.npu.gov.ua/news/odna-liudyna-zahynula-shche-13-postrazhdaly-vnaslidok-vorozhykh-atak-na-sumshchynu-politsiia-dokumentuie-naslidky-obstriliv",
+          "supports": [
+            "death_count",
+            "community",
+            "reporting_window"
+          ]
+        },
+        {
+          "publisher": "Suspilne Sumy",
+          "url": "https://suspilne.media/sumy/1447099-cerez-udar-rosijskogo-drona-u-lipovodolinskij-gromadi-zaginuv-colovik/",
+          "supports": [
+            "death_count",
+            "community",
+            "reporting_window"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-11-08-SUBURB-DRONE",
@@ -11265,7 +11285,34 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Ukrainska Pravda, citing Vinnytsia Regional Military Administration and Ladyzhyn City Council",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/10/8062091/index.amp",
+          "supports": [
+            "settlement",
+            "death_count",
+            "overnight_date_window"
+          ]
+        },
+        {
+          "publisher": "Ukrinform, citing Ladyzhyn City Council secretary",
+          "url": "https://www.ukrinform.net/amp/rubric-ato/4183224-drone-attack-kills-two-in-ladyzhyn.html",
+          "supports": [
+            "settlement",
+            "death_count",
+            "overnight_date_window"
+          ]
+        },
+        {
+          "publisher": "Local Ladyzhyn chronology",
+          "url": "https://pershemedia.com.ua/khronolohiya-nichnykh-tryvoh-i-trahediyi/",
+          "supports": [
+            "overnight_date_window"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-11-10-ATTACK-CLUSTER",
