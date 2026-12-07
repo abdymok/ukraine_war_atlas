@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 12,
-    "records_pending_date_source_review": 226,
+    "records_independently_reconciled_date": 19,
+    "records_pending_date_source_review": 219,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -79,9 +79,9 @@
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
-    "date_review": "The eight records whose IDs embed a different date have been checked against official police, regional-administration and/or National Police reports. The incident_date field is supported in all eight; the ID slug is stale. The three records missing an incident_date support tag have also been checked: their source narratives identify the assigned date, so these are metadata-tag omissions rather than identified date errors. Eleven records have therefore had focused date reconciliation. The remaining 227 records still need the same source-by-source pass. No confirmed incident_date field error has been found in the 11 reviewed cases.",
+    "date_review": "Nineteen records have now had focused source-level date reconciliation, including all eight stale-ID cases and all three missing date-support tags. No confirmed incident_date field error has been found in those 19. The Ivano-Frankivsk Oct. 8 case has a date discrepancy in Ukraine's later UN letter, but the mayor, regional administration and contemporaneous reporting explicitly place the attack on the evening of Oct. 8. The remaining 219 records still need the same source-by-source pass.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
-    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger."
+    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established."
   },
   "records": [
     {
@@ -488,9 +488,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-07",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrinform's 07:42 Oct. 7 report identifies two deaths at a garage cooperative in Darnytsky district during the overnight Oct. 7 attack. The incident date and district in the ledger are confirmed."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -499,7 +501,18 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato/4171757-missile-attack-on-kyiv-two-people-killed-damage-reported-in-several-districts.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KYI-KYIV-DESNIANSKY-2026-10-07-RESIDENTIAL-STRIKE",
@@ -912,9 +925,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-08",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Primary local reporting says the attack occurred on the evening of Oct. 8, with the drone warning at 22:41, explosions around 23:00 and all-clear at 23:14. The ledger's Oct. 8 incident date is correct. Ukraine's Oct. 14 UN letter groups the death under its Oct. 9 reporting paragraph, but the mayor, regional administration and contemporaneous reports explicitly date the incident to the evening of Oct. 8."
       },
       "location_audit": {
         "status": "manual_city_place_confirmed",
@@ -938,7 +953,36 @@
       "review_flags": [
         "geography_layer_follow_up"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/09/8057142/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Suspilne Ivano-Frankivsk",
+          "url": "https://suspilne.media/ivano-frankivsk/1423075-u-frankivsku-zagasili-pozezu-so-vinikla-vnaslidok-padinna-ulamkiv-rosijskogo-bpla/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.ua/rubric-regions/4172524-v-ivanofrankivsku-vid-ataki-bezpilotnika-zaginuv-colovik.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KYI-KYIV-2026-10-08-MORNING-ATTACK-UNALLOCATED",
@@ -1005,9 +1049,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-08",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The Kyiv mayor's 10:38 Oct. 8 update and official city live timeline confirm one death in the morning attack. The later Solomiansky shop deaths are separately counted. The exact site of the morning death is not established; the 09:31 debris incident in Holosiivsky district must not be assumed to be the fatal site."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -1016,7 +1062,27 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Kyiv City Administration live timeline",
+          "url": "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-8-zhovtnia-informatsiia-onovliuietsia",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/08/8057043/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-10-08-SHOP-STRIKE",
@@ -1068,9 +1134,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-08",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Kyiv Police's Oct. 8 update confirms three people killed in the Solomiansky district shop strike. The initial count of two was revised to three. The Oct. 8 event date and district are confirmed."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -1079,7 +1147,27 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Kyiv Police",
+          "url": "https://kyiv.npu.gov.ua/news/troie-liudei-zahynuly-unaslidok-rosiiskoho-udaru-po-budivli-mahazynu-u-solomianskomu-raioni",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.net/amp/rubric-ato/4172407-russian-strike-on-kyiv-store-kills-three-injures-two.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS",
@@ -1131,9 +1219,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-09",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrainska Pravda's Oct. 9 report citing the regional administration confirms one death in Synelnykove district during the Oct. 9 attacks. The date is confirmed; the exact settlement remains unidentified."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -1145,7 +1235,18 @@
       "review_flags": [
         "settlement_not_assigned"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/09/8057257/index.amp",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS",
@@ -1209,9 +1310,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-09",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The Donetsk regional DSNS report and the October OHCHR documentation identify the Kramatorsk residential-building strike and the death of a man on Oct. 9. The ledger event date and city are confirmed."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -1239,7 +1342,27 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Novosti Donbas, citing DSNS",
+          "url": "https://novosti.dn.ua/vijna/401922-rosijski-bezpilotnyky-vdaryly-po-bahatopoverhivkah-u-kramatorsku-vynykly-pozhezhi-ye-zagyblyj-ta-poranena/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "UN Human Rights Monitoring Mission in Ukraine",
+          "url": "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-09-GUIDED-BOMB-STRIKE",
@@ -1291,9 +1414,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-09",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Ukrinform and the Zaporizhia Regional Prosecutor's Office confirm the fatal guided-bomb attack in Zaporizhia on the morning of Oct. 9. The ledger event date and city are confirmed."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -1302,7 +1427,27 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato/4172576-russian-kab-strikes-on-zaporizhzhia-at-dawn-kill-one-person-and-injure-nine-others.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "RBC-Ukraine",
+          "url": "https://newsukraine.rbc.ua/news/russia-strikes-ukraine-s-zaporizhzhia-fatality-1791524072.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DNE-NIKOPOL-POKROVSKE-2026-10-10-DRONE-BOY",
@@ -1348,7 +1493,7 @@
         "incident_id_date_matches_field": true
       },
       "location_audit": {
-        "status": "unique_after_region_district_filter",
+        "status": "community_named_settlement_not_confirmed",
         "candidate": {
           "settlement_uk": "Покровське",
           "settlement_en": "Pokrovske",
@@ -1369,10 +1514,19 @@
           "katottg_id": "UA12080110010027403",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
+        },
+        "review_note": "The attached Ukrainska Pravda and Ukrinform reports identify the Pokrovske community in Nikopol district, not unambiguously the village of Pokrovske. The settlement field may be an over-specific inference from the community name. Keep the community and district, but do not map the village point until a source identifies the exact settlement.",
+        "source_supported_candidate": {
+          "settlement": "Pokrovske",
+          "district": "Nikopol Raion",
+          "basis": "The community name is Pokrovske, but source wording identifies the territorial community, not necessarily the village.",
+          "status": "provisional candidate only"
         }
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "settlement_may_be_community_name_not_incident_village"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
