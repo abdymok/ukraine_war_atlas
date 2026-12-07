@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 157,
-    "records_pending_date_source_review": 81,
+    "records_independently_reconciled_date": 181,
+    "records_pending_date_source_review": 57,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -20849,9 +20849,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-01",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -20931,9 +20933,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-01",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -21055,12 +21059,14 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
-        "status": "unique_geography_candidate",
+        "status": "city_and_urban_district_source_confirmed",
         "candidate": {
           "settlement_uk": "Харків",
           "settlement_en": "Kharkiv",
@@ -21088,11 +21094,18 @@
           "region": "Kharkiv region",
           "administrative_raion": "Kharkiv Raion",
           "territorial_community": null,
-          "urban_district": null,
+          "urban_district": "Osnoviansky district",
           "venue_or_local_area": null,
           "composite_urban_districts": null,
           "settlement_status": "as_recorded"
-        }
+        },
+        "source_supported_candidate": {
+          "settlement": "Kharkiv",
+          "urban_district": "Osnoviansky district",
+          "basis": "RBC-Ukraine and Ukrinform explicitly locate the bus station in Osnoviansky district; mayor's direct posts identify the bus station and final toll of six.",
+          "status": "high confidence"
+        },
+        "review_note": "The canonical district field is blank, but independent reporting explicitly identifies Osnoviansky district. Add this city district in the normalized audit view."
       },
       "overlap_note": null,
       "review_flags": [],
@@ -21173,9 +21186,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -21239,9 +21254,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -21318,9 +21335,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -21382,9 +21401,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -21462,9 +21483,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -21473,14 +21496,16 @@
         "district_field_semantics": "urban_district",
         "normalized_location_candidate": {
           "settlement": "Kyiv",
-          "region": "Kyiv",
+          "region": "Kyiv city",
           "administrative_raion": null,
           "territorial_community": null,
           "urban_district": "Shevchenkivsky district",
           "venue_or_local_area": null,
           "composite_urban_districts": null,
           "settlement_status": "as_recorded"
-        }
+        },
+        "review_note": "The canonical region value is 'Kyiv', but the settlement and Shevchenkivsky district establish that this is Kyiv city, not Kyiv Oblast. Normalize the region label to 'Kyiv city' in the audit view.",
+        "region_normalization_candidate": "Kyiv city"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -21538,9 +21563,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -21642,9 +21669,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -21731,9 +21760,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -21796,9 +21827,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-03",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -21871,9 +21904,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-03",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -21937,9 +21972,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-03",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "unique_after_region_district_filter",
@@ -22060,8 +22097,23 @@
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
-        }
+          "settlement_status": "as_recorded",
+          "location_split": [
+            {
+              "deaths": 1,
+              "settlement": "Kyiv",
+              "urban_district": "Dniprovsky district",
+              "status": "site identified by mayor"
+            },
+            {
+              "deaths": 1,
+              "settlement": "Kyiv",
+              "urban_district": null,
+              "status": "citywide residual; exact site unallocated"
+            }
+          ]
+        },
+        "review_note": "This two-death record contains one identified death at a private house in Dniprovsky district and one citywide residual whose site is not identified. Do not map both deaths to Dniprovsky district."
       },
       "overlap_note": null,
       "review_flags": [
@@ -22097,9 +22149,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-04",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -22184,9 +22238,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-04",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -22269,9 +22325,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-04",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -22356,9 +22414,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-04",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -22428,9 +22488,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-05",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -22485,9 +22547,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-05",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -22581,9 +22645,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-05",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "city_or_city_district_layer_required",
@@ -22648,9 +22714,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-05",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -22735,9 +22803,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-05",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -22821,9 +22891,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-12-05",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Official local-authority, police or prosecutor reporting identifies the incident on the ledger date. Later publication and casualty-revision dates are not substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
