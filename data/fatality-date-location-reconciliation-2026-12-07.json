@@ -74,7 +74,7 @@
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
     "settlement_null_records_resolved_in_audit": 2,
-    "settlement_null_records_still_unresolved": 21,
+    "settlement_null_records_still_unresolved": 19,
     "records_missing_district_still_without_candidate": 22,
     "district_field_semantics": {
       "missing": {
