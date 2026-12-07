@@ -143,6 +143,7 @@ const start=Date.UTC(2026,9,1), end=Date.UTC(2026,11,29), dayMs=86400000;
 const map=L.map("map",{zoomControl:true,scrollWheelZoom:true,tap:true}).setView([48.8,31.1],5);
 L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",{subdomains:"abcd",maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(map);
 const marks=L.layerGroup().addTo(map);
+const canvasRenderer=L.canvas();
 let records=[],latestDate="2026-12-06",boundaryLayer=null,kyivMarker=null;
 const status=document.getElementById("map-status");
 const slider=document.getElementById("time-slider");
@@ -196,7 +197,7 @@ function render(selectedDate){
    const radius=(regional?7.5:4.5)+Math.min(5,Math.log2(sg.count+1));
    L.circleMarker([g.lat,g.lon],{
     radius:radius,color:c,weight:regional?1.5:1.1,opacity:.86,
-    fillColor:c,fillOpacity:regional?.10:.34,renderer:L.canvas()
+    fillColor:c,fillOpacity:regional ? 0.10 : 0.34,renderer:canvasRenderer
    }).addTo(marks).bindPopup(popupFor(g),{maxWidth:370});
   }
  }
