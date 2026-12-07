@@ -75,13 +75,125 @@
     "settlement_null_records_reviewed": 21,
     "settlement_null_records_resolved_in_audit": 2,
     "settlement_null_records_still_unresolved": 19,
-    "records_missing_district_still_without_candidate": 22
+    "records_missing_district_still_without_candidate": 22,
+    "district_field_semantics": {
+      "missing": {
+        "records": 124,
+        "deaths": 273,
+        "values": {
+          "(missing)": 124
+        }
+      },
+      "urban_district": {
+        "records": 41,
+        "deaths": 73,
+        "values": {
+          "Darnytsky district": 2,
+          "Desniansky district": 2,
+          "Solomiansky district": 3,
+          "Kholodnohirsky district": 1,
+          "Holosiivsky district": 4,
+          "Korabelnyi district": 1,
+          "Dniprovsky district": 3,
+          "Sviatoshynsky district": 3,
+          "Novobavarsky district": 2,
+          "Tsentralnyi district": 1,
+          "Osnoviansky district": 1,
+          "Dniprovskyi district": 1,
+          "Saltivsky district": 1,
+          "Kosmichny district": 3,
+          "Khortytsky district": 1,
+          "Obolonsky district": 1,
+          "Podilsky district": 1,
+          "Zavodskyi district": 1,
+          "Voznesenivsky district": 2,
+          "Kovpakivsky district": 1,
+          "Kyivskyi district": 1,
+          "Korabelny district": 1,
+          "Shevchenkivsky district": 2,
+          "Oleksandrivsky district": 1,
+          "Obolon district": 1
+        }
+      },
+      "venue_or_local_area": {
+        "records": 8,
+        "deaths": 55,
+        "values": {
+          "Central Kramatorsk": 2,
+          "Private residential sector": 1,
+          "Railway station": 1,
+          "Sknyliv railway station": 1,
+          "Central Sloviansk": 1,
+          "Residential neighbourhoods": 1,
+          "Central Dnipro": 1
+        }
+      },
+      "administrative_raion_or_district": {
+        "records": 44,
+        "deaths": 137,
+        "values": {
+          "Synelnykove district": 1,
+          "Kramatorsk district": 6,
+          "Kharkiv district": 2,
+          "Zaporizhia district": 8,
+          "Konotop district": 1,
+          "Nikopol district": 4,
+          "Dnipro district": 2,
+          "Obukhiv district": 1,
+          "Brovary district": 1,
+          "Sarny district": 1,
+          "Vyshhorod district": 2,
+          "Boryspil district": 2,
+          "Berislav district": 1,
+          "Izium district": 1,
+          "Kupiansk district": 1,
+          "Bucha district": 2,
+          "Bila Tserkva district": 1,
+          "Odesa district": 1,
+          "Chernihiv district": 1,
+          "Bohodukhiv district": 1,
+          "Chuhuiv district": 1,
+          "Shostka district": 1,
+          "Khmelnytsky district": 1,
+          "Rivne district": 1
+        }
+      },
+      "territorial_community": {
+        "records": 20,
+        "deaths": 23,
+        "values": {
+          "Pokrovske community, Nikopol district": 1,
+          "Marhanets community, Nikopol district": 1,
+          "Lozova community": 1,
+          "Lyman community": 1,
+          "Kramatorsk community": 6,
+          "Putyvl community": 1,
+          "Derhachi community": 1,
+          "Lypova Dolyna community": 1,
+          "Marhanets community": 1,
+          "Kherson community": 2,
+          "Svitlovodsk community": 1,
+          "Velykyi Burluk community": 1,
+          "Novoslobidska community": 1,
+          "Sloviansk community": 1
+        }
+      },
+      "composite_urban_districts": {
+        "records": 1,
+        "deaths": 2,
+        "values": {
+          "Osnoviansky, Shevchenkivsky and Industrial districts": 1
+        }
+      }
+    },
+    "records_with_non_raion_district_value": 70
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
     "date_review": "Nineteen records have now had focused source-level date reconciliation, including all eight stale-ID cases and all three missing date-support tags. No confirmed incident_date field error has been found in those 19. The Ivano-Frankivsk Oct. 8 case has a date discrepancy in Ukraine's later UN letter, but the mayor, regional administration and contemporaneous reporting explicitly place the attack on the evening of Oct. 8. The remaining 219 records still need the same source-by-source pass.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
-    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established."
+    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established.",
+    "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion."
   },
   "records": [
     {
@@ -169,7 +281,8 @@
           "basis": "The Donetsk Regional Prosecutor's Office identifies the attack on the ambulances and apartment building in Kramatorsk. The victim was in a Kramatorsk high-rise.",
           "status": "high confidence"
         },
-        "review_note": "The fatal strike occurred in Kramatorsk city. The incident is the high-rise attack at 22:10, distinct from the ambulance workers injured in the same attack sequence."
+        "review_note": "The fatal strike occurred in Kramatorsk city. The incident is the high-rise attack at 22:10, distinct from the ambulance workers injured in the same attack sequence.",
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -287,7 +400,8 @@
           "katottg_id": "UA65100150010064384",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -443,7 +557,8 @@
           "katottg_id": "UA74080130010045104",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -497,7 +612,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -560,7 +676,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -667,7 +784,8 @@
           "katottg_id": "UA14120090020044386",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -751,10 +869,13 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "venue_or_local_area"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_is_venue_or_local_area_not_administrative_unit"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -858,10 +979,13 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "venue_or_local_area"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_is_venue_or_local_area_not_administrative_unit"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -947,7 +1071,8 @@
           "region": "Ivano-Frankivsk region",
           "status": "manual_candidate_supported_by_named_place_and_administrative_source",
           "note": "City explicitly named by three reports; administrative parent is Ivano-Frankivsk Raion. Canonical location remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -1058,7 +1183,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1143,7 +1269,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1229,7 +1356,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Sources name attacks on Zaitseve and Petropavlivka communities in Synelnykove district but do not identify which village contained the fatality. Keep settlement null."
+        "review_note": "Sources name attacks on Zaitseve and Petropavlivka communities in Synelnykove district but do not identify which village contained the fatality. Keep settlement null.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -1338,7 +1466,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1423,7 +1552,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1523,11 +1653,13 @@
           "district": "Nikopol Raion",
           "basis": "The community name is Pokrovske, but source wording identifies the territorial community, not necessarily the village.",
           "status": "provisional candidate only"
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
       "review_flags": [
-        "settlement_may_be_community_name_not_incident_village"
+        "settlement_may_be_community_name_not_incident_village",
+        "district_field_contains_territorial_community_not_raion"
       ],
       "reconciliation_status": "not_independently_reconciled",
       "external_validation": [
@@ -1620,7 +1752,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1708,7 +1841,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1793,7 +1927,8 @@
           "katottg_id": "UA63120270010096107",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -1879,7 +2014,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2000,7 +2136,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2091,7 +2228,8 @@
           "katottg_id": "UA35040210010019355",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2216,7 +2354,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2331,7 +2470,8 @@
           "katottg_id": "UA07080170010083384",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2417,11 +2557,13 @@
           "katottg_id": "UA63120270010096107",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "composite_urban_districts"
       },
       "overlap_note": null,
       "review_flags": [
-        "incident_date_support_tag_missing"
+        "incident_date_support_tag_missing",
+        "district_field_contains_multiple_city_districts"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -2507,11 +2649,13 @@
           "status": "source_and_official_geography_confirmed",
           "note": "Current canonical district field 'Private residential sector' is a venue label, not an administrative district. Keep venue in incident description and use Kramatorsk Raion for administrative geography after editorial approval."
         },
-        "review_note": "The current district field contains 'Private residential sector', which is not an administrative district. The attack site was the private residential sector of Sloviansk. Kramatorsk Raion is the administrative district. This is a field-semantics correction candidate."
+        "review_note": "The current district field contains 'Private residential sector', which is not an administrative district. The attack site was the private residential sector of Sloviansk. Kramatorsk Raion is the administrative district. This is a field-semantics correction candidate.",
+        "district_field_semantics": "venue_or_local_area"
       },
       "overlap_note": null,
       "review_flags": [
-        "district_field_contains_venue_not_administrative_district"
+        "district_field_contains_venue_not_administrative_district",
+        "district_field_is_venue_or_local_area_not_administrative_unit"
       ],
       "reconciliation_status": "not_independently_reconciled",
       "external_validation": [
@@ -2635,7 +2779,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2775,7 +2920,8 @@
           "katottg_id": "UA65100150010064384",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2938,7 +3084,8 @@
           "katottg_id": "UA63120170010054489",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -2990,7 +3137,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3089,7 +3237,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3156,7 +3305,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3305,7 +3455,8 @@
           "katottg_id": "UA71060210010010251",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3404,7 +3555,8 @@
           "katottg_id": "UA14120030010055241",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3499,7 +3651,8 @@
           "katottg_id": "UA63120210030027845",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -3553,7 +3706,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3620,7 +3774,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3673,7 +3828,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The police locate the fatal strike on the road between Komyshuvakha and Shchaslyve. Neither settlement is established as the incident settlement. Retain a road-corridor description and district-level geography."
+        "review_note": "The police locate the fatal strike on the road between Komyshuvakha and Shchaslyve. Neither settlement is established as the incident settlement. Retain a road-corridor description and district-level geography.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -3746,7 +3902,8 @@
           "katottg_id": "UA23060110010013081",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -3799,11 +3956,13 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "ZMINA identifies a village in Marhanets community, but does not name the village. Keep community/district level."
+        "review_note": "ZMINA identifies a village in Marhanets community, but does not name the village. Keep community/district level.",
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
       "review_flags": [
-        "settlement_not_assigned"
+        "settlement_not_assigned",
+        "district_field_contains_territorial_community_not_raion"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -3909,7 +4068,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4109,7 +4269,8 @@
           "region": "Kharkiv region",
           "status": "manual_candidate_supported_by_named_place_and_administrative_source",
           "note": "The central market is in Lozova city, the administrative centre of Lozova Raion. Canonical location remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -4249,10 +4410,13 @@
           "katottg_id": "UA63100050040061549",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -4336,7 +4500,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4441,7 +4606,8 @@
           "katottg_id": "UA74100390010054825",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4512,7 +4678,8 @@
           "katottg_id": "UA12020010010037010",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4585,7 +4752,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4667,7 +4835,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4749,7 +4918,8 @@
           "katottg_id": "UA12140310010049426",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -4820,10 +4990,13 @@
           "katottg_id": "UA14120110060045900",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -4917,7 +5090,8 @@
           "katottg_id": "UA63120270010096107",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5044,7 +5218,8 @@
           "region": "Kharkiv region",
           "status": "manual_candidate_supported_by_named_place_and_administrative_source",
           "note": "The warehouse strike is in Lozova city, the administrative centre of Lozova Raion. Canonical location remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -5099,7 +5274,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The farm is identified only as a cattle-breeding enterprise in Konotop district. No settlement name is present in the cited sources."
+        "review_note": "The farm is identified only as a cattle-breeding enterprise in Konotop district. No settlement name is present in the cited sources.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -5156,7 +5332,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "DTEK identifies one of its coal-mining enterprises in Dnipropetrovsk region but does not name the mine, settlement or district. Keep region level. This is also a separate inclusion/overlap question in the public running minimum, not a reason to invent a location."
+        "review_note": "DTEK identifies one of its coal-mining enterprises in Dnipropetrovsk region but does not name the mine, settlement or district. Keep region level. This is also a separate inclusion/overlap question in the public running minimum, not a reason to invent a location.",
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -5246,7 +5423,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -5358,7 +5536,8 @@
           "katottg_id": "UA65100150010064384",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5429,7 +5608,8 @@
           "katottg_id": "UA12120070010055676",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5504,7 +5684,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -5581,7 +5762,8 @@
           "katottg_id": "UA14120210020038041",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -5665,10 +5847,13 @@
           "katottg_id": "UA14120090100059300",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -5717,7 +5902,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5803,7 +5989,8 @@
           "katottg_id": "UA14120150030072034",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -5878,7 +6065,8 @@
           "katottg_id": "UA14120150010028915",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -5986,7 +6174,8 @@
           "katottg_id": "UA63120270010096107",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6098,7 +6287,8 @@
           "katottg_id": "UA74100390010054825",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6228,10 +6418,13 @@
           "katottg_id": "UA12020010010037010",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "venue_or_local_area"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_is_venue_or_local_area_not_administrative_unit"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -6299,7 +6492,8 @@
           "katottg_id": "UA63040090010029555",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": "Possible duplicate of one victim in the five-death public-health-centre strike. The 59-year-old woman in a separate regional update may match a named employee who died in the institution strike. Identity not established. Do not add or remove without victim-level proof.",
       "review_flags": [
@@ -6407,7 +6601,8 @@
           "katottg_id": "UA63040090010029555",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6484,7 +6679,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6591,7 +6787,8 @@
           "katottg_id": "UA53020110010031694",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6644,7 +6841,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Regional reporting identifies Nikopol district and several communities but does not identify the victim's settlement. Keep district level."
+        "review_note": "Regional reporting identifies Nikopol district and several communities but does not identify the victim's settlement. Keep district level.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -6728,7 +6926,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6799,7 +6998,8 @@
           "katottg_id": "UA59100170010017917",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6883,7 +7083,8 @@
           "katottg_id": "UA23100170010023304",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -6963,7 +7164,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The regional update names Slobozhanske, Petrykivka and Tsarychanka communities as affected, but does not assign the death to one. Keep district level."
+        "review_note": "The regional update names Slobozhanske, Petrykivka and Tsarychanka communities as affected, but does not assign the death to one. Keep district level.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -7052,7 +7254,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7117,7 +7320,8 @@
       "location_audit": {
         "status": "not_in_crosswalk",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -7205,7 +7409,8 @@
           "katottg_id": "UA14120090020044386",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7291,7 +7496,8 @@
           "katottg_id": "UA14120030010055241",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7377,7 +7583,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7463,7 +7670,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7546,7 +7754,8 @@
           "katottg_id": "UA63040090010029555",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -7869,7 +8078,8 @@
       "location_audit": {
         "status": "not_in_crosswalk",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -7955,7 +8165,8 @@
           "katottg_id": "UA12020010010037010",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8041,7 +8252,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8112,10 +8324,13 @@
           "katottg_id": "UA14120090100059300",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -8173,7 +8388,8 @@
           "basis": "The Kyiv Regional Military Administration and Ukrinform identify the fatal strike in Hotiv. The settlement directory places Hotiv in Feodosiivka community, Obukhiv Raion.",
           "status": "high confidence"
         },
-        "review_note": "The current geography crosswalk misses Hotiv, but the named settlement and its administrative unit are independently identifiable."
+        "review_note": "The current geography crosswalk misses Hotiv, but the named settlement and its administrative unit are independently identifiable.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -8246,7 +8462,8 @@
           "katottg_id": "UA14120010050096041",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8317,10 +8534,13 @@
           "katottg_id": "UA14120090100059300",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -8466,7 +8686,8 @@
           "katottg_id": "UA65100150020050619",
           "status": "manual_candidate_supported_by_named_place_and_administrative_source",
           "note": "Antonivka is listed in Kherson urban territorial community, Kherson Raion. Canonical location remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -8539,10 +8760,13 @@
           "katottg_id": "UA59020150010023159",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -8610,7 +8834,8 @@
           "katottg_id": "UA23060010010065997",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8681,7 +8906,8 @@
           "katottg_id": "UA23060030010056906",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8755,7 +8981,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -8809,7 +9036,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The victim was a 66-year-old man who died in hospital on Nov. 7 from injuries sustained in the Nov. 6 attack. A separate report mentions two injured people at a house in Bohdanivka, including a 26-year-old man and a woman with acute stress. Those details do not identify the 66-year-old fatality as a Bohdanivka resident or as one of those two people. Do not assign Bohdanivka."
+        "review_note": "The victim was a 66-year-old man who died in hospital on Nov. 7 from injuries sustained in the Nov. 6 attack. A separate report mentions two injured people at a house in Bohdanivka, including a 26-year-old man and a woman with acute stress. Those details do not identify the 66-year-old fatality as a Bohdanivka resident or as one of those two people. Do not assign Bohdanivka.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -8864,7 +9092,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The sources identify an unnamed village in Sarny district. No village name is reported. Keep district level."
+        "review_note": "The sources identify an unnamed village in Sarny district. No village name is reported. Keep district level.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -8937,7 +9166,8 @@
           "katottg_id": "UA14120090020044386",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9008,7 +9238,8 @@
           "katottg_id": "UA14120030010055241",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9079,7 +9310,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9131,11 +9363,13 @@
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
       "review_flags": [
-        "geography_layer_follow_up"
+        "geography_layer_follow_up",
+        "district_field_contains_territorial_community_not_raion"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -9204,7 +9438,8 @@
           "katottg_id": "UA51100270010076757",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9275,10 +9510,13 @@
           "katottg_id": "UA59060070010030190",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -9346,7 +9584,8 @@
           "katottg_id": "UA12020010010037010",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9410,7 +9649,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The regional casualty roundup reports one death in Nikopol district across several communities, without a settlement or strike-site attribution. Keep district level."
+        "review_note": "The regional casualty roundup reports one death in Nikopol district across several communities, without a settlement or strike-site attribution. Keep district level.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -9483,7 +9723,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9554,7 +9795,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9618,7 +9860,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The sources identify a destroyed private house and garage in Vyshhorod district but do not name the settlement. Keep district level."
+        "review_note": "The sources identify a destroyed private house and garage in Vyshhorod district but do not name the settlement. Keep district level.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -9691,7 +9934,8 @@
           "katottg_id": "UA51100270010076757",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9763,7 +10007,8 @@
           "katottg_id": "UA05040130010040578",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9834,7 +10079,8 @@
           "katottg_id": "UA12020010010037010",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -9904,11 +10150,13 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Police identify a village in Marhanets community and a private home, but do not name the village. Keep community level."
+        "review_note": "Police identify a village in Marhanets community and a private home, but do not name the village. Keep community level.",
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
       "review_flags": [
-        "settlement_not_assigned"
+        "settlement_not_assigned",
+        "district_field_contains_territorial_community_not_raion"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -9977,7 +10225,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10048,7 +10297,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10132,7 +10382,8 @@
           "katottg_id": "UA63120270010096107",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10203,7 +10454,8 @@
           "katottg_id": "UA32040210010094429",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10285,7 +10537,8 @@
           "katottg_id": "UA32040210010094429",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10405,7 +10658,8 @@
           "katottg_id": "UA51100370010020298",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10493,7 +10747,8 @@
           "katottg_id": "UA14120090020044386",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10566,7 +10821,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10631,7 +10887,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10695,7 +10952,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Sources identify a regular passenger bus in Zaporizhia district and a delayed hospital death on Nov. 13. They do not identify the route or settlement. Keep district level and assign the death to the Nov. 12 attack."
+        "review_note": "Sources identify a regular passenger bus in Zaporizhia district and a delayed hospital death on Nov. 13. They do not identify the route or settlement. Keep district level and assign the death to the Nov. 12 attack.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -10768,7 +11026,8 @@
           "katottg_id": "UA14120090090054475",
           "status": "manual_candidate_supported_by_named_place_and_administrative_source",
           "note": "The state KATOTTH list identifies Yasna Polyana in Kramatorsk urban territorial community, Kramatorsk Raion. Canonical location remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -10841,7 +11100,8 @@
           "katottg_id": "UA65020170040073651",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10924,7 +11184,8 @@
           "katottg_id": "UA51100270010076757",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -10976,7 +11237,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11028,7 +11290,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11091,7 +11354,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11162,7 +11426,8 @@
           "katottg_id": "UA74020030010065172",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11233,7 +11498,8 @@
           "katottg_id": "UA12120070010055676",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11304,7 +11570,8 @@
           "katottg_id": "UA63040050010023832",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11386,7 +11653,8 @@
           "katottg_id": "UA14120030010055241",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11468,7 +11736,8 @@
           "katottg_id": "UA14120170180077003",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11564,7 +11833,8 @@
           "katottg_id": "UA74100390010054825",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11638,7 +11908,8 @@
           "katottg_id": "UA12020010010037010",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11721,7 +11992,8 @@
           "katottg_id": "UA12020010010037010",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": "Citywide residual: one additional death beyond the morning road-strike fatality. Victim and incident site not identified. Keep separate only as a documented residual, not as a mapped incident.",
       "review_flags": [
@@ -11794,7 +12066,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -11882,11 +12155,13 @@
           "katottg_id": "UA14120090080054106",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
       "review_flags": [
-        "incident_id_date_differs_from_incident_date"
+        "incident_id_date_differs_from_incident_date",
+        "district_field_contains_territorial_community_not_raion"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -11955,7 +12230,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12043,11 +12319,13 @@
           "katottg_id": "UA14120090100059300",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
       "review_flags": [
-        "incident_id_date_differs_from_incident_date"
+        "incident_id_date_differs_from_incident_date",
+        "district_field_contains_territorial_community_not_raion"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -12157,7 +12435,8 @@
           "katottg_id": "UA63040010010039074",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12258,7 +12537,8 @@
           "katottg_id": "UA65100150010064384",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12325,11 +12605,13 @@
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
       "review_flags": [
-        "geography_layer_follow_up"
+        "geography_layer_follow_up",
+        "district_field_contains_territorial_community_not_raion"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -12398,10 +12680,13 @@
           "katottg_id": "UA35080170020058306",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -12470,7 +12755,8 @@
           "katottg_id": "UA48060150010035747",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12541,7 +12827,8 @@
           "katottg_id": "UA23060010010065997",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12623,7 +12910,8 @@
           "katottg_id": "UA23060110010013081",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12675,7 +12963,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12755,7 +13044,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12826,7 +13116,8 @@
           "katottg_id": "UA63080010500023770",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -12912,10 +13203,13 @@
           "katottg_id": "UA63080010260079310",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -12975,7 +13269,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13057,7 +13352,8 @@
           "katottg_id": "UA05020030010063857",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13154,7 +13450,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13237,7 +13534,8 @@
           "katottg_id": "UA51100270010076757",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13308,7 +13606,8 @@
           "katottg_id": "UA23060110010013081",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13391,7 +13690,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The prime minister's statement attributes one death to Chernihiv region but does not identify a settlement or tie the death to a specific damaged energy facility. Keep region level."
+        "review_note": "The prime minister's statement attributes one death to Chernihiv region but does not identify a settlement or tie the death to a specific damaged energy facility. Keep region level.",
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -13496,7 +13796,8 @@
           "katottg_id": "UA32080010040086332",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13578,7 +13879,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13660,7 +13962,8 @@
           "katottg_id": "UA12060170010065850",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13713,7 +14016,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Regional reports identify Nikopol district and several communities but do not specify which settlement or strike caused the death. Keep district level."
+        "review_note": "Regional reports identify Nikopol district and several communities but do not specify which settlement or strike caused the death. Keep district level.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -13838,7 +14142,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -13909,10 +14214,13 @@
           "katottg_id": "UA46060250010015970",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "venue_or_local_area"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_is_venue_or_local_area_not_administrative_unit"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -13961,7 +14269,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14016,7 +14325,8 @@
         "status": "no_candidate_in_current_geography_layer",
         "candidate": null,
         "candidates": [],
-        "review_note": "The Nov. 23 regional police report confirms one civilian killed in Stepaniivka on Nov. 21, but does not specify the raion/community. A separate Stepaniivka is listed in Kramatorsk Raion, but the current source does not establish that it is the fatality location. Do not assign a raion by name alone."
+        "review_note": "The Nov. 23 regional police report confirms one civilian killed in Stepaniivka on Nov. 21, but does not specify the raion/community. A separate Stepaniivka is listed in Kramatorsk Raion, but the current source does not establish that it is the fatality location. Do not assign a raion by name alone.",
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -14089,7 +14399,8 @@
           "katottg_id": "UA12020010010037010",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14195,7 +14506,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14266,7 +14578,8 @@
           "katottg_id": "UA32020050090041306",
           "status": "source_confirmed_primary_and_official_administrative_register",
           "note": "Canonical settlement field remains unchanged pending deliberate update."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -14467,7 +14780,8 @@
           "katottg_id": "UA32100030010047254",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14539,7 +14853,8 @@
           "katottg_id": "UA32080090010037585",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14611,10 +14926,13 @@
           "katottg_id": "UA59020110170053914",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -14664,7 +14982,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14746,7 +15065,8 @@
           "katottg_id": "UA12080050010010114",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14828,7 +15148,8 @@
           "katottg_id": "UA12080050010010114",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14910,7 +15231,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -14964,7 +15286,8 @@
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -15030,7 +15353,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15124,7 +15448,8 @@
           "region": "Chernihiv region",
           "status": "manual_candidate_supported_by_named_place_and_administrative_source",
           "note": "The named town of Horodnia is in Chernihiv Raion. The separate Nov. 25 sawmill record in Horodnia also carries Chernihiv district. Canonical location remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -15228,7 +15553,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15293,7 +15619,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The Odesa Regional Administration and prosecutor reporting distinguish this 41-year-old man from the 17-year-old killed in Podilsk, but do not name the settlement within Odesa district. Keep district level."
+        "review_note": "The Odesa Regional Administration and prosecutor reporting distinguish this 41-year-old man from the 17-year-old killed in Podilsk, but do not name the settlement within Odesa district. Keep district level.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -15367,7 +15694,8 @@
           "katottg_id": "UA51120190010049331",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15450,7 +15778,8 @@
           "katottg_id": "UA59080270010036634",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15503,7 +15832,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15585,7 +15915,8 @@
           "katottg_id": "UA18060090010074365",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15661,7 +15992,8 @@
           "katottg_id": "UA74100050010035827",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -15732,10 +16064,13 @@
           "katottg_id": "UA14120210030090722",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -15803,10 +16138,13 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "venue_or_local_area"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_is_venue_or_local_area_not_administrative_unit"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -15873,7 +16211,8 @@
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -15963,7 +16302,8 @@
             ],
             "osm_id": "1749575752"
           }
-        ]
+        ],
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -16018,7 +16358,8 @@
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -16102,7 +16443,8 @@
           "katottg_id": "UA32020010010081183",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16197,7 +16539,8 @@
           "katottg_id": "UA18060130010010134",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16281,7 +16624,8 @@
           "katottg_id": "UA12060170010065850",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16356,10 +16700,13 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "venue_or_local_area"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_is_venue_or_local_area_not_administrative_unit"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -16451,7 +16798,8 @@
           "katottg_id": "UA63120270010096107",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16522,7 +16870,8 @@
           "katottg_id": "UA63120270010096107",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16594,10 +16943,13 @@
           "katottg_id": "UA65100150040069463",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -16661,7 +17013,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Reports describe attacks on Odesa and its suburbs and a 70-year-old man who died in hospital, but do not tie the fatality to a named settlement or site. Keep region level."
+        "review_note": "Reports describe attacks on Odesa and its suburbs and a 70-year-old man who died in hospital, but do not tie the fatality to a named settlement or site. Keep region level.",
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -16760,7 +17113,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16844,7 +17198,8 @@
           "katottg_id": "UA74100390010054825",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -16916,7 +17271,8 @@
           "katottg_id": "UA74040250010023991",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17000,7 +17356,8 @@
           "katottg_id": "UA63040090010029555",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17055,7 +17412,8 @@
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -17144,7 +17502,8 @@
           "katottg_id": "UA18060130010010134",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17197,7 +17556,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17250,7 +17610,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17334,10 +17695,13 @@
           "katottg_id": "UA12020010010037010",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "venue_or_local_area"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_is_venue_or_local_area_not_administrative_unit"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -17407,7 +17771,8 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17491,7 +17856,8 @@
           "katottg_id": "UA51100270010076757",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17557,7 +17923,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "Ukrinform's report of Nov. 29 and Reuters both confirm two deaths in Vinnytsia region. Reuters also covers a separate Russian claim about a tobacco factory in Kharkiv, but its paragraph on Vinnytsia independently corroborates the two deaths. Neither source names the settlement. Keep region level."
+        "review_note": "Ukrinform's report of Nov. 29 and Reuters both confirm two deaths in Vinnytsia region. Reuters also covers a separate Russian claim about a tobacco factory in Kharkiv, but its paragraph on Vinnytsia independently corroborates the two deaths. Neither source names the settlement. Keep region level.",
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -17624,7 +17991,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17696,10 +18064,13 @@
           "katottg_id": "UA14120090040069534",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "territorial_community"
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "district_field_contains_territorial_community_not_raion"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -17768,7 +18139,8 @@
           "katottg_id": "UA63140170010036104",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -17856,7 +18228,8 @@
           "katottg_id": "UA12020010010037010",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -17935,7 +18308,8 @@
           "district": "Nikopol Raion",
           "basis": "National Police explicitly says the garage cooperative was in Nikopol and the attack occurred after 21:00 on Dec. 1.",
           "status": "high confidence"
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -18011,7 +18385,8 @@
           "katottg_id": "UA65100150010064384",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18063,7 +18438,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18195,7 +18571,8 @@
           "katottg_id": "UA63120270010096107",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18283,7 +18660,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": "Citywide residual reconciled against the mayor's nine-death total. Do not merge with district residual or incident rows. A tenth death in other official reporting remains unallocated and excluded.",
       "review_flags": [
@@ -18338,7 +18716,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18406,7 +18785,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18459,7 +18839,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18528,7 +18909,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18593,7 +18975,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18686,7 +19069,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18764,7 +19148,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18818,7 +19203,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18882,7 +19268,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -18956,7 +19343,8 @@
           "katottg_id": "UA23060210010059808",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -19032,7 +19420,8 @@
       "location_audit": {
         "status": "city_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -19094,7 +19483,8 @@
           "katottg_id": "UA63120150010020962",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -19170,7 +19560,8 @@
           "katottg_id": "UA14120210010032554",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -19244,7 +19635,8 @@
           "katottg_id": "UA53020110010031694",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -19320,7 +19712,8 @@
           "katottg_id": "UA59100150010020034",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -19363,7 +19756,8 @@
         "status": "settlement_not_assigned",
         "candidate": null,
         "candidates": [],
-        "review_note": "The Khmelnytsky Regional Military Administration identifies a residential building in Khmelnytsky district but does not name the settlement. The methodology page explicitly records this as district-level. Do not infer Khmelnytsky city."
+        "review_note": "The Khmelnytsky Regional Military Administration identifies a residential building in Khmelnytsky district but does not name the settlement. The methodology page explicitly records this as district-level. Do not infer Khmelnytsky city.",
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [
@@ -19427,7 +19821,8 @@
           "katottg_id": "UA23060110020081965",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -19493,7 +19888,8 @@
       "location_audit": {
         "status": "city_or_city_district_layer_required",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "district_field_semantics": "urban_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -19568,7 +19964,8 @@
           "katottg_id": "UA63040090010029555",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [
@@ -19644,7 +20041,8 @@
           "katottg_id": "UA56060470020082951",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Matches or is consistent with the ledger district field."
-        }
+        },
+        "district_field_semantics": "administrative_raion_or_district"
       },
       "overlap_note": null,
       "review_flags": [],
@@ -19719,7 +20117,8 @@
           "katottg_id": "UA56060470010041018",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "district_field_semantics": "missing"
       },
       "overlap_note": null,
       "review_flags": [],
