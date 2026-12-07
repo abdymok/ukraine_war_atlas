@@ -1963,9 +1963,10 @@
         }
       ],
       "date_audit": {
-        "status": "explicit_incident_date_support_tag_missing",
+        "status": "source narrative supports incident date; explicit incident_date support tag missing",
         "incident_id_date": "2026-10-16",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "review_note": "The attached official or contemporaneous reports identify the attack date matching incident_date. This is a metadata-tag omission, not currently an identified date discrepancy. Add the incident_date support tag only after checking the original source page/post."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -2910,9 +2911,10 @@
         }
       ],
       "date_audit": {
-        "status": "explicit_incident_date_support_tag_missing",
+        "status": "source narrative supports incident date; explicit incident_date support tag missing",
         "incident_id_date": "2026-10-21",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "review_note": "The attached official or contemporaneous reports identify the attack date matching incident_date. This is a metadata-tag omission, not currently an identified date discrepancy. Add the incident_date support tag only after checking the original source page/post."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -4541,7 +4543,8 @@
       "date_audit": {
         "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
         "incident_id_date": "2026-10-26",
-        "incident_id_date_matches_field": false
+        "incident_id_date_matches_field": false,
+        "review_note": "incident_date is 2026-10-25 and the description says the attack occurred on Oct. 25. The ID embeds the next-day reporting date. The project's Dec. 5 methodology note says four Donetsk event dates were corrected using police reports. Do not change incident_date to match the ID."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -4773,7 +4776,8 @@
       "date_audit": {
         "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
         "incident_id_date": "2026-10-27",
-        "incident_id_date_matches_field": false
+        "incident_id_date_matches_field": false,
+        "review_note": "incident_date is 2026-10-26 and the description says the attack occurred on Oct. 26. The ID embeds the next-day reporting date. The project's Dec. 5 methodology note records the Donetsk event-date correction."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -4840,7 +4844,8 @@
       "date_audit": {
         "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
         "incident_id_date": "2026-10-27",
-        "incident_id_date_matches_field": false
+        "incident_id_date_matches_field": false,
+        "review_note": "incident_date is 2026-10-26 and the description says the attack occurred on Oct. 26. The ID embeds the next-day reporting date. The project's Dec. 5 methodology note records the Donetsk event-date correction."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -5111,7 +5116,8 @@
       "date_audit": {
         "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
         "incident_id_date": "2026-10-28",
-        "incident_id_date_matches_field": false
+        "incident_id_date_matches_field": false,
+        "review_note": "incident_date is 2026-10-27 and the description says the attack occurred on Oct. 27. The ID embeds the next-day reporting date. The project's Dec. 5 methodology note records the Donetsk event-date correction."
       },
       "location_audit": {
         "status": "unique_after_region_district_filter",
@@ -10630,7 +10636,8 @@
       "date_audit": {
         "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": false
+        "incident_id_date_matches_field": false,
+        "review_note": "The incident_date field and description both say Nov. 17. The ID embeds Nov. 16 and appears stale. Verify the original police post, then consider an ID-only correction without changing the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -10773,7 +10780,8 @@
       "date_audit": {
         "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
         "incident_id_date": "2026-11-16",
-        "incident_id_date_matches_field": false
+        "incident_id_date_matches_field": false,
+        "review_note": "The incident_date field and description both say Nov. 17. The ID embeds Nov. 16 and appears stale. Verify the original police post, then consider an ID-only correction without changing the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -16190,7 +16198,8 @@
       "date_audit": {
         "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": false
+        "incident_id_date_matches_field": false,
+        "review_note": "The incident_date field and description both identify the attack as the evening of Dec. 1. The ID embeds Dec. 2, apparently the date of the regional update. Keep Dec. 1 as the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -16271,7 +16280,8 @@
       "date_audit": {
         "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
         "incident_id_date": "2026-12-02",
-        "incident_id_date_matches_field": false
+        "incident_id_date_matches_field": false,
+        "review_note": "The incident_date field and description both identify the attack as after 21:00 on Dec. 1. The ID embeds Dec. 2, apparently the date of the regional update. Keep Dec. 1 as the event date."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -17346,9 +17356,10 @@
         }
       ],
       "date_audit": {
-        "status": "explicit_incident_date_support_tag_missing",
+        "status": "source narrative supports incident date; explicit incident_date support tag missing",
         "incident_id_date": "2026-12-04",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "review_note": "The attached official or contemporaneous reports identify the attack date matching incident_date. This is a metadata-tag omission, not currently an identified date discrepancy. Add the incident_date support tag only after checking the original source page/post."
       },
       "location_audit": {
         "status": "city_layer_required",
