@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 11,
-    "records_pending_date_source_review": 227,
+    "records_independently_reconciled_date": 12,
+    "records_pending_date_source_review": 226,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -134,12 +134,14 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-05",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Donetsk Regional Prosecutor's Office reporting and independent Ukrinform and Ukrainska Pravda reports explicitly place the fatal attack in Kramatorsk on the evening of Oct. 5. The ledger date is correct; Oct. 6 is the publication date."
       },
       "location_audit": {
-        "status": "unique_geography_candidate",
+        "status": "source_confirmed_settlement",
         "candidate": {
           "settlement_uk": "Краматорськ",
           "settlement_en": "Kramatorsk",
@@ -160,11 +162,47 @@
           "katottg_id": "UA14120090010038661",
           "status": "unique_candidate_after_record_level_region_district_filter",
           "note": "Candidate raion derived from the settlement crosswalk. Canonical district field remains unchanged pending editorial review."
-        }
+        },
+        "source_supported_candidate": {
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk Raion",
+          "basis": "The Donetsk Regional Prosecutor's Office identifies the attack on the ambulances and apartment building in Kramatorsk. The victim was in a Kramatorsk high-rise.",
+          "status": "high confidence"
+        },
+        "review_note": "The fatal strike occurred in Kramatorsk city. The incident is the high-rise attack at 22:10, distinct from the ambulance workers injured in the same attack sequence."
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Donetsk Regional Prosecutor's Office, via Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/06/8056649/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.net/amp/rubric-ato/4171431-russian-strike-hits-highrise-building-and-ambulance-in-kramatorsk-killing-one-woman-and-injuring-four-people.html",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/06/8056649/",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR",
