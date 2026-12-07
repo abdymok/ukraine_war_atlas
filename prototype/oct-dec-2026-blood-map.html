@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171817">
+<title>Ukraine, 90 days — an accumulating map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{color-scheme:dark;--ink:#eeeae1;--muted:#a9aaa4;--paper:#191b1a;--panel:#232624;--line:#454a46;--red:#c83d3d;--yellow:#e5b84b}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--paper);color:var(--ink);font:15px/1.45 Georgia,"Times New Roman",serif}
+body{padding-bottom:env(safe-area-inset-bottom)}
+header{padding:22px clamp(16px,3vw,42px) 14px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(27px,4vw,42px);font-weight:400;letter-spacing:-.025em;margin:0 0 4px}
+.dek{color:#c4c4bc;margin:0;max-width:850px}
+.kicker{font:11px/1.3 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#c6a7a0;margin-bottom:8px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;padding:14px clamp(12px,2vw,28px) 20px;align-items:start}
+#map-wrap{position:relative;min-width:0}
+#map{height:min(72vh,820px);min-height:520px;background:#dfe1dd;border:1px solid #59605b}
+#map-status{position:absolute;z-index:500;left:10px;top:10px;max-width:min(560px,calc(100% - 20px));padding:7px 10px;background:rgba(24,27,25,.92);border:1px solid #5a605a;color:#eeeae1;font:12px/1.4 Arial,sans-serif}
+#map-status:empty{display:none}
+aside{min-width:0}
+.panel{background:var(--panel);border:1px solid var(--line);padding:13px 14px;margin-bottom:12px}
+.panel h2{font-size:17px;font-weight:400;margin:0 0 9px}
+#date-readout{font-size:25px;line-height:1.15;margin:0 0 4px}
+#date-sub{font:11px/1.4 Arial,sans-serif;color:var(--muted);margin-bottom:10px}
+input[type=range]{display:block;width:100%;accent-color:var(--red);margin:12px 0 5px;min-height:28px;cursor:pointer}
+.ticks{display:flex;justify-content:space-between;font:11px Arial,sans-serif;color:var(--muted)}
+.counts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.count{padding:8px;background:#191c1a;border:1px solid #363b37}
+.count strong{display:block;font:22px/1.15 Arial,sans-serif;font-weight:500;font-variant-numeric:tabular-nums}
+.count span{display:block;color:var(--muted);font:10px/1.35 Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;margin-top:3px}
+.rednum{color:#e26b65}.yellownum{color:#f0ca69}
+.legend{display:grid;gap:9px;font:12px/1.35 Arial,sans-serif;color:#d7d8d1}
+.legend-row{display:flex;gap:9px;align-items:center}
+.swatch{width:13px;height:13px;border-radius:50%;flex:0 0 13px}
+.swatch.red{background:var(--red);box-shadow:0 0 0 2px #c83d3d44}
+.swatch.yellow{background:var(--yellow);box-shadow:0 0 0 2px #e5b84b44}
+.swatch.hollow{background:transparent;border:2px solid #d7d8d1}
+.swatch.heart{width:16px;height:16px;border-radius:0;color:#e24a4a;font-size:18px;line-height:14px;text-align:center}
+.note{font:11px/1.5 Arial,sans-serif;color:var(--muted);margin:10px 0 0}
+#load-summary{font:12px/1.5 Arial,sans-serif;color:#d6d8d1}
+footer{border-top:1px solid var(--line);padding:12px clamp(16px,3vw,42px) 18px;color:var(--muted);font:11px/1.5 Arial,sans-serif}
+a{color:#f0c66b}
+.heart-marker{background:transparent;border:0}
+.heart-marker span{display:block;color:#c92732;font:29px/24px Arial,sans-serif;text-shadow:0 1px 3px #fff,0 0 7px #fff}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#202421;color:#eeeae1}
+.leaflet-popup-content{font:12px/1.45 Arial,sans-serif;max-width:340px;margin:12px 14px}
+.popup-id{font-weight:700;color:#fff;overflow-wrap:anywhere;margin-bottom:5px}
+.popup-meta{color:#c7c8c1;margin-bottom:5px}
+.popup-evidence{margin:7px 0;color:#f0eee7}
+.popup-item{border-top:1px solid #515650;padding:8px 0}
+.popup-links a{display:inline-block;margin:3px 7px 0 0}
+.leaflet-control-attribution{font-size:9px!important}
+@media(max-width:850px){
+ main{grid-template-columns:1fr;padding:10px 10px 16px;gap:10px}
+ #map{height:57vh;min-height:390px;max-height:680px}
+ aside{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .panel{margin:0;padding:11px}
+ .timeline{grid-column:1/-1}
+ .legend-panel{grid-column:1/-1}
+}
+@media(max-width:520px){
+ header{padding:16px 14px 12px}
+ h1{font-size:29px}
+ .dek{font-size:13px}
+ main{padding:8px}
+ #map{height:55vh;min-height:360px}
+ aside{grid-template-columns:1fr 1fr;gap:7px}
+ .panel{padding:9px}
+ #date-readout{font-size:21px}
+ .count strong{font-size:19px}
+ .count span{font-size:9px}
+ .legend{font-size:11px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Ukraine · 1 October — 29 December 2026</div>
+  <h1>Ninety days, accumulating</h1>
+  <p class="dek">A visual record of the damage, the targets reported and the systems affected. Move the date forward. The marks remain.</p>
+</header>
+<main>
+  <section id="map-wrap" aria-label="Map of Ukraine and recorded observations">
+    <div id="map"></div>
+    <div id="map-status">Loading the observation record and archived OCHA boundaries…</div>
+  </section>
+  <aside>
+    <section class="panel timeline">
+      <h2>Move through the record</h2>
+      <div id="date-readout">Loading…</div>
+      <div id="date-sub">The timeline follows the date in each observation's entry ID.</div>
+      <input id="time-slider" type="range" min="0" max="89" step="1" value="66" aria-label="Timeline from 1 October to 29 December 2026">
+      <div class="ticks"><span>1 Oct</span><span>1 Nov</span><span>1 Dec</span><span>29 Dec</span></div>
+      <div class="counts">
+        <div class="count"><strong id="count-records">—</strong><span>Records to date</span></div>
+        <div class="count"><strong id="count-mapped">—</strong><span>With map reference</span></div>
+        <div class="count"><strong class="rednum" id="count-red">—</strong><span>Physical damage</span></div>
+        <div class="count"><strong class="yellownum" id="count-yellow">—</strong><span>Other recorded roles</span></div>
+        <div class="count"><strong id="count-marks">—</strong><span>Reference marks</span></div>
+        <div class="count"><strong id="count-unmapped">—</strong><span>Not plotted</span></div>
+      </div>
+    </section>
+    <section class="panel legend-panel">
+      <h2>Reading the marks</h2>
+      <div class="legend">
+        <div class="legend-row"><span class="swatch red"></span><span>Red · physically damaged, as recorded</span></div>
+        <div class="legend-row"><span class="swatch yellow"></span><span>Yellow · reported target, service or operational effect, or context</span></div>
+        <div class="legend-row"><span class="swatch hollow"></span><span>Hollow, larger mark · regional reference, not an impact point</span></div>
+        <div class="legend-row"><span class="swatch"></span><span>Smaller filled mark · settlement, district or community reference</span></div>
+        <div class="legend-row"><span class="swatch heart">♥</span><span>Kyiv · symbolic city reference</span></div>
+      </div>
+      <p class="note">Marks are placed at the administrative or named-place reference supplied by the register. They are not exact strike coordinates. Repeated records at one reference overlap and darken the mark. No random displacement is applied.</p>
+    </section>
+    <section class="panel">
+      <h2>What is not on the map</h2>
+      <div id="load-summary">Records without a defensible reference remain unplotted. Multi-region records may create more than one reference mark when each region is explicitly named.</div>
+      <p class="note">The December preview crosswalk is prototype-only. It matches explicit names in the December geography text to existing reviewed OCHA reference points. It does not modify the register.</p>
+    </section>
+  </aside>
+</main>
+<footer>
+  Sources: Ukraine War Register observations and geography crosswalk, plus the archived OCHA COD-AB v05 ADM1 boundary layer. The map distinguishes reported targets from recorded physical damage. A mark is not proof of a hit.
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+"use strict";
+const REG="https://raw.githubusercontent.com/abdymok/ukraine-war-register/6a65f10d35716a5308e6cc6c68a1477f30c4c96a/";
+const ATLAS="https://raw.githubusercontent.com/abdymok/ukraine_war_atlast/e18d304b6b34e921df1a2a1b634a09c96b747ab1/";
+const urls={
+ oct:REG+"data/observations/sector-asset-observations-2026-10.jsonl",
+ nov:REG+"data/observations/sector-asset-observations-2026-11.jsonl",
+ dec:REG+"data/observations/sector-asset-observations-2026-12.jsonl",
+ geo:REG+"data/geography/observation-geography-2026-10-11.jsonl",
+ decGeo:ATLAS+"prototype/data/december-geography-preview-2026-12-07.jsonl"
+};
+const OCHA="https://gis.unocha.org/server/rest/services/Hosted/archive_cod_ab_ukr_v05/FeatureServer/4/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&f=geojson";
+const EXPECTED_OCHA_SHA="b4a53532cdf82b334ac0447d1fcb4a80014d04dfa61ea9479cb29a6f868eb7f0";
+const start=Date.UTC(2026,9,1), end=Date.UTC(2026,11,29), dayMs=86400000;
+const map=L.map("map",{zoomControl:true,scrollWheelZoom:true,tap:true}).setView([48.8,31.1],5);
+L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",{subdomains:"abcd",maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(map);
+const marks=L.layerGroup().addTo(map);
+let records=[],latestDate="2026-12-06",boundaryLayer=null,kyivMarker=null;
+const status=document.getElementById("map-status");
+const slider=document.getElementById("time-slider");
+function setStatus(s){status.textContent=s;status.style.display=s?"block":"none";}
+function parseLines(s){return s.split(/\r?\n/).filter(x=>x.trim()).map(x=>JSON.parse(x));}
+async function getText(url){const r=await fetch(url,{cache:"force-cache"});if(!r.ok)throw new Error("HTTP "+r.status+" loading "+url);return r.text();}
+function entryDate(o){const m=(o.entry_id||"").match(/20\d\d-\d\d-\d\d/);return m?m[0]:null;}
+function dateAt(i){return new Date(start+i*dayMs);}
+function fmtDate(d){return d.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"});}
+function escapeText(s){return String(s==null?"":s);}
+function addText(parent,tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;el.textContent=escapeText(txt);parent.appendChild(el);return el;}
+function popupFor(group){
+ const root=document.createElement("div");
+ addText(root,"div","popup-id",group.observations.length+" observation record(s) at this reference");
+ group.observations.sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+ group.observations.slice(0,25).forEach(o=>{
+  const item=addText(root,"div","popup-item","");
+  addText(item,"div","popup-meta",(o.date||"Date unresolved")+" · "+o.observation_role+" · "+(o.precision||"reference"));
+  addText(item,"div","popup-id",o.observation_id);
+  addText(item,"div","",o.geography_text||"Geography not stated");
+  if(o.evidence_text)addText(item,"div","popup-evidence",o.evidence_text);
+  const links=addText(item,"div","popup-links","");
+  (o.source_urls||[]).forEach((u,i)=>{const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Source "+(i+1);links.appendChild(a);});
+ });
+ if(group.observations.length>25)addText(root,"div","popup-meta","And "+(group.observations.length-25)+" more records at this reference.");
+ return root;
+}
+function render(selectedDate){
+ marks.clearLayers();
+ const visible=records.filter(o=>o.date&&o.date<=selectedDate);
+ const mapped=visible.filter(o=>o.refs.length);
+ const groups=new Map();
+ let referenceMarks=0;
+ for(const o of mapped){
+  for(const ref of o.refs){
+   referenceMarks++;
+   const key=Number(ref.lat).toFixed(5)+","+Number(ref.lon).toFixed(5);
+   if(!groups.has(key))groups.set(key,{lat:Number(ref.lat),lon:Number(ref.lon),observations:[],subgroups:new Map()});
+   const g=groups.get(key);g.observations.push(o);
+   const roleClass=o.observation_role==="physically_damaged"?"red":"yellow";
+   const precision=ref.coordinate_precision||"unknown";
+   const sk=roleClass+"|"+precision;
+   if(!g.subgroups.has(sk))g.subgroups.set(sk,{roleClass,precision,count:0});
+   g.subgroups.get(sk).count++;
+  }
+ }
+ for(const g of groups.values()){
+  for(const sg of g.subgroups.values()){
+   const red=sg.roleClass==="red",c=red?"#c83d3d":"#e5b84b";
+   const regional=sg.precision==="region_reference";
+   const radius=(regional?7.5:4.5)+Math.min(5,Math.log2(sg.count+1));
+   L.circleMarker([g.lat,g.lon],{
+    radius:radius,color:c,weight:regional?1.5:1.1,opacity:.86,
+    fillColor:c,fillOpacity:regional?.10:.34,renderer:L.canvas()
+   }).addTo(marks).bindPopup(popupFor(g),{maxWidth:370});
+  }
+ }
+ const total=visible.length, mappedCount=mapped.length, unmapped=total-mappedCount;
+ const redCount=mapped.filter(o=>o.observation_role==="physically_damaged").length;
+ const yellowCount=mappedCount-redCount;
+ document.getElementById("date-readout").textContent=fmtDate(new Date(selectedDate+"T00:00:00Z"));
+ document.getElementById("count-records").textContent=total.toLocaleString("en-GB");
+ document.getElementById("count-mapped").textContent=mappedCount.toLocaleString("en-GB");
+ document.getElementById("count-red").textContent=redCount.toLocaleString("en-GB");
+ document.getElementById("count-yellow").textContent=yellowCount.toLocaleString("en-GB");
+ document.getElementById("count-marks").textContent=referenceMarks.toLocaleString("en-GB");
+ document.getElementById("count-unmapped").textContent=unmapped.toLocaleString("en-GB");
+}
+function addKyivHeart(geo){
+ const k=geo.find(x=>x.coordinate_precision==="settlement_reference"&&x.settlement_name==="Kyiv"&&x.coordinate);
+ if(!k)return;
+ const icon=L.divIcon({className:"heart-marker",html:'<span aria-label="Kyiv">♥</span>',iconSize:[24,24],iconAnchor:[12,12]});
+ kyivMarker=L.marker([k.coordinate.lat,k.coordinate.lon],{icon,zIndexOffset:1000}).addTo(map);
+ kyivMarker.bindPopup("<strong>Kyiv</strong><br>OCHA settlement reference point. Symbolic city marker, not an incident location.");
+}
+async function loadBoundaries(){
+ try{
+  const response=await fetch(OCHA,{cache:"force-cache"});
+  if(!response.ok)throw new Error("OCHA HTTP "+response.status);
+  const bytes=await response.arrayBuffer();
+  const data=JSON.parse(new TextDecoder().decode(bytes));
+  if(data.type!=="FeatureCollection"||!Array.isArray(data.features)||data.features.length!==27)throw new Error("Unexpected OCHA ADM1 GeoJSON structure");
+  if(window.crypto&&crypto.subtle){
+   const digest=await crypto.subtle.digest("SHA-256",bytes);
+   const hash=Array.from(new Uint8Array(digest)).map(b=>b.toString(16).padStart(2,"0")).join("");
+   if(hash!==EXPECTED_OCHA_SHA)throw new Error("OCHA boundary checksum mismatch");
+  }
+  boundaryLayer=L.geoJSON(data,{style:()=>({color:"#707874",weight:1.05,opacity:.9,fillColor:"#aab0aa",fillOpacity:.055}),onEachFeature:(feature,layer)=>{
+   const p=feature.properties||{},label=p.adm1_name||p.ADM1_EN||p.name||p.adm1_pcode||"Administrative area";
+   layer.bindTooltip(String(label),{sticky:true,direction:"auto"});
+  }}).addTo(map);
+  map.fitBounds(boundaryLayer.getBounds().pad(.035));
+  return true;
+ }catch(e){
+  setStatus("Administrative boundaries could not be loaded. The observation layer can still be viewed over the basemap. "+e.message);
+  map.setView([48.8,31.1],5);
+  return false;
+ }
+}
+async function init(){
+ try{
+  if(typeof L==="undefined")throw new Error("Leaflet did not load. Check the connection and reload.");
+  const [octT,novT,decT,geoT,decGeoT]=await Promise.all([getText(urls.oct),getText(urls.nov),getText(urls.dec),getText(urls.geo),getText(urls.decGeo)]);
+  const oct=parseLines(octT),nov=parseLines(novT),dec=parseLines(decT),geo=parseLines(geoT),decGeo=parseLines(decGeoT);
+  const geoById=new Map(geo.map(g=>[g.observation_id,g]));
+  const decById=new Map(decGeo.map(g=>[g.observation_id,g]));
+  records=[];
+  for(const o of [...oct,...nov]){
+   const g=geoById.get(o.observation_id),date=entryDate(o);
+   records.push({...o,date,refs:g&&g.coordinate?[{lat:g.coordinate.lat,lon:g.coordinate.lon,coordinate_precision:g.coordinate_precision,coordinate_source:g.coordinate_source}]:[],precision:g?g.coordinate_precision||"unresolved":"no_crosswalk_row",geography_text:o.geography_text||g?.geography_text||""});
+  }
+  for(const o of dec){
+   const g=decById.get(o.observation_id),date=entryDate(o);
+   records.push({...o,date,refs:g?g.references||[]:[],precision:g&&g.references.length?g.references[0].coordinate_precision:"unresolved",geography_text:o.geography_text||g?.geography_text||""});
+  }
+  const ids=new Set(records.map(o=>o.observation_id));
+  if(ids.size!==records.length)throw new Error("Duplicate observation IDs in source data");
+  const undated=records.filter(o=>!o.date);
+  if(undated.length)throw new Error(undated.length+" observations have no entry date and were not plotted");
+  latestDate=records.reduce((m,o)=>o.date>m?o.date:m,"2026-10-01");
+  addKyivHeart(geo);
+  const latestIndex=Math.max(0,Math.min(89,Math.floor((Date.parse(latestDate+"T00:00:00Z")-start)/dayMs)));
+  slider.value=String(latestIndex);
+  render(latestDate);
+  slider.addEventListener("input",()=>render(dateAt(Number(slider.value)).toISOString().slice(0,10)));
+  document.getElementById("date-sub").textContent="Entry date · latest source record "+fmtDate(new Date(latestDate+"T00:00:00Z"))+" · 90-day window";
+  const total=records.length,withRefs=records.filter(o=>o.refs.length).length;
+  const refMarks=records.reduce((n,o)=>n+o.refs.length,0);
+  const missing=total-withRefs;
+  document.getElementById("load-summary").textContent=total.toLocaleString("en-GB")+" approved observations loaded. "+withRefs.toLocaleString("en-GB")+" have at least one map reference. "+missing+" remain unplotted because no defensible point is available. December references are a separate, prototype-only exact-text match to existing OCHA points.";
+  setStatus("");
+  await loadBoundaries();
+  if(!status.textContent) setStatus("");
+ }catch(e){
+  setStatus("The map could not load its data. "+e.message+" Open this file through a local web server and check the connection.");
+  document.getElementById("load-summary").textContent=e.message;
+ }
+}
+init();
+})();
+</script>
+</body>
+</html>
