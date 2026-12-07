@@ -711,6 +711,96 @@
         "https://sinrada.gov.ua/news/dmitro-zrazhevskij-pro-situaciyu-v-misti-1173"
       ],
       "reconciliation_status": "matched existing incident; official municipal mourning notice confirms the later final toll"
+    },
+    {
+      "mourning_date": "2026-11-12",
+      "declaring_authorities_or_places": [
+        "Chornomorsk community"
+      ],
+      "attack_dates_referenced": [
+        "2026-11-11"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Chornomorsk",
+          "incident_date": "2026-11-11",
+          "venue": "Central market",
+          "reported_deaths_at_incident": 4,
+          "ledger_status": "matched_existing_ledger_record_UA-ODE-CHORNOMORSK-2026-11-11-MARKET",
+          "sources": [
+            "https://od.cmr.gov.ua/documents/379382-pro-ogolosennia-dnia-zalobi-na-teritoriyi-cornomorskoyi-miskoyi-teritorialnoyi-gromadi",
+            "https://od.cmr.gov.ua/news/379379-na-teritoriyi-cornomorskoyi-miskoyi-teritorialnoyi-gromadi-ogolosujetsia-den-zalobi-za-zagiblimi",
+            "https://suspilne.media/odesa/1450199-armia-rf-atakuvala-rinok-u-cornomorsku-e-zagibla-ludina-ta-poraneni/",
+            "https://suspilne.media/odesa/1450321-pisla-udaru-rf-po-rinku-v-cornomorsku-v-likarni-pomerli-se-dvoe-ludej/"
+          ],
+          "important_caveat": "The municipal order and Suspilne updates document the toll progression for one market attack. Do not split the successive hospital deaths into separate incidents."
+        }
+      ],
+      "source_urls": [
+        "https://od.cmr.gov.ua/documents/379382-pro-ogolosennia-dnia-zalobi-na-teritoriyi-cornomorskoyi-miskoyi-teritorialnoyi-gromadi"
+      ],
+      "reconciliation_status": "matched existing incident; municipal order and local reporting corroborate the market venue and final toll"
+    },
+    {
+      "mourning_date": "2026-11-19",
+      "declaring_authorities_or_places": [
+        "Odesa"
+      ],
+      "attack_dates_referenced": [
+        "2026-11-18"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Odesa",
+          "incident_date": "2026-11-18",
+          "venue": "Multiple strikes in central Odesa",
+          "reported_deaths_at_incident": 4,
+          "ledger_status": "matched_existing_ledger_record_UA-ODE-ODESA-2026-11-18-CENTRAL-STRIKES",
+          "sources": [
+            "https://od.tax.gov.ua/media-ark/news-ark/1069838.html",
+            "https://ukraine.un.org/sites/default/files/2026-12/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28November%29_ENG.pdf"
+          ],
+          "important_caveat": "The mourning notice is an aggregate civic remembrance. The existing ledger record is the incident-level entry. Do not create a duplicate record from the day of mourning."
+        }
+      ],
+      "source_urls": [
+        "https://od.tax.gov.ua/media-ark/news-ark/1069838.html"
+      ],
+      "reconciliation_status": "matched existing incident; government notice corroborates the 18 November Odesa deaths"
+    },
+    {
+      "mourning_date": "2026-11-23",
+      "declaring_authorities_or_places": [
+        "Kyiv region"
+      ],
+      "attack_dates_referenced": [
+        "2026-11-22"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Dymer",
+          "incident_date": "2026-11-22",
+          "venue": "Five-storey residential apartment building",
+          "ledger_status": "matched_existing_ledger_record_UA-KYI-DYMER-2026-11-22-RESIDENTIAL"
+        },
+        {
+          "settlement": "Vyshneve",
+          "incident_date": "2026-11-22",
+          "venue": "NOVUS supermarket",
+          "ledger_status": "matched_existing_ledger_record_UA-KYI-VYSHNEVE-2026-11-22-NOVUS-STRIKE"
+        },
+        {
+          "settlement": "Bila Tserkva district",
+          "incident_date": "2026-11-22",
+          "venue": "Private house",
+          "ledger_status": "matched_existing_ledger_record_UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE"
+        }
+      ],
+      "source_urls": [
+        "https://koda.gov.ua/23-lystopada-v-kyyivskij-oblasti-ogolosheno-den-zhaloby-za-zhertvamy-rosijskoyi-ataky/",
+        "https://kv.npu.gov.ua/news/23-lystopada-den-zhaloby-za-zhertvamy-rosiiskoi-ataky"
+      ],
+      "reconciliation_status": "matched multi-settlement regional remembrance; retain the three existing incident records separately and do not add an aggregate fourth incident"
     }
   ],
   "out_of_scope_or_contextual_hits": [
@@ -750,7 +840,7 @@
       "record_count": 238,
       "comparison": "Exact incident-date and settlement checks, followed by review of all records on each target date and the relevant region"
     },
-    "result": "The six potential omissions in this audit are Pisochyn (11 October), Chernihiv (21 October), Teplodar (2 December), Kremenchuk (7 October), Rzhyshchiv (overnight 19–20 October) and Chabany (20 October). No canonical records match the target settlement and incident date. No same-date record in the relevant region was found for Chernihiv, Teplodar, Kremenchuk, Rzhyshchiv or Chabany. The Odesa 9 November and Synelnykove 24 October mourning notices are matched controls, not omissions. These are reconciliation findings, not instructions to add deaths without the project's remaining scope and evidence checks.",
+    "result": "The six potential omissions in this audit are Pisochyn (11 October), Chernihiv (21 October), Teplodar (2 December), Kremenchuk (7 October), Rzhyshchiv (overnight 19–20 October) and Chabany (20 October). No canonical records match the target settlement and incident date. No same-date record in the relevant region was found for Chernihiv, Teplodar, Kremenchuk, Rzhyshchiv or Chabany. The Odesa 9 November, Synelnykove 24 October, Chornomorsk 11 November, Odesa 18 November and Kyiv-region 22 November notices are matched controls, not omissions. These are reconciliation findings, not instructions to add deaths without the project's remaining scope and evidence checks.",
     "cases": [
       {
         "settlement": "Pisochyn",
@@ -910,6 +1000,53 @@
           "https://sinrada.gov.ua/news/dmitro-zrazhevskij-pro-situaciyu-v-misti-1173"
         ],
         "status": "matched existing incident; no ledger addition"
+      },
+      {
+        "settlement": "Chornomorsk",
+        "region": "Odesa region",
+        "incident_date": "2026-11-11",
+        "deaths": 4,
+        "ledger_check": "Matched existing record UA-ODE-CHORNOMORSK-2026-11-11-MARKET.",
+        "source_findings": [
+          "The municipal mourning order dated 11 November declares 12 November a day of mourning for people killed in the 11 November attack on Chornomorsk.",
+          "Suspilne's reporting describes the attack on the central market and traces the final toll through hospital deaths."
+        ],
+        "sources": [
+          "https://od.cmr.gov.ua/documents/379382-pro-ogolosennia-dnia-zalobi-na-teritoriyi-cornomorskoyi-miskoyi-teritorialnoyi-gromadi",
+          "https://suspilne.media/odesa/1450199-armia-rf-atakuvala-rinok-u-cornomorsku-e-zagibla-ludina-ta-poraneni/",
+          "https://suspilne.media/odesa/1450321-pisla-udaru-rf-po-rinku-v-cornomorsku-v-likarni-pomerli-se-dvoe-ludej/"
+        ],
+        "status": "matched existing incident; no ledger addition"
+      },
+      {
+        "settlement": "Odesa",
+        "region": "Odesa region",
+        "incident_date": "2026-11-18",
+        "deaths": 4,
+        "ledger_check": "Matched existing record UA-ODE-ODESA-2026-11-18-CENTRAL-STRIKES.",
+        "source_findings": [
+          "The Odesa regional tax administration published a day-of-mourning notice for 19 November, remembering those killed in the 18 November attack.",
+          "The ledger already contains the central Odesa incident record."
+        ],
+        "sources": [
+          "https://od.tax.gov.ua/media-ark/news-ark/1069838.html"
+        ],
+        "status": "matched existing incident; no ledger addition"
+      },
+      {
+        "settlement": "Kyiv region",
+        "region": "Kyiv region",
+        "incident_date": "2026-11-22",
+        "deaths": null,
+        "ledger_check": "The regional mourning notice corresponds to three existing incident records in Dymer, Vyshneve and Bila Tserkva district.",
+        "source_findings": [
+          "The Kyiv Regional Military Administration declared 23 November a regional day of mourning for the 22 November attack.",
+          "The regional aggregate should not be entered as a separate incident. The three settlement-level records remain distinct."
+        ],
+        "sources": [
+          "https://koda.gov.ua/23-lystopada-v-kyyivskij-oblasti-ogolosheno-den-zhaloby-za-zhertvamy-rosijskoyi-ataky/"
+        ],
+        "status": "matched regional aggregate; no additional incident record"
       }
     ]
   },
