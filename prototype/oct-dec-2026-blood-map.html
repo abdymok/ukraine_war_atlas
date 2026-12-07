@@ -38,6 +38,7 @@ input[type=range]{display:block;width:100%;accent-color:var(--red);margin:12px 0
 .swatch.red{background:var(--red);box-shadow:0 0 0 2px #c83d3d44}
 .swatch.yellow{background:var(--yellow);box-shadow:0 0 0 2px #e5b84b44}
 .swatch.hollow{background:transparent;border:2px solid #d7d8d1}
+.swatch.filled{background:#c6c8c1}
 .swatch.heart{width:16px;height:16px;border-radius:0;color:#e24a4a;font-size:18px;line-height:14px;text-align:center}
 .note{font:11px/1.5 Arial,sans-serif;color:var(--muted);margin:10px 0 0}
 #load-summary{font:12px/1.5 Arial,sans-serif;color:#d6d8d1}
@@ -109,7 +110,7 @@ a{color:#f0c66b}
         <div class="legend-row"><span class="swatch red"></span><span>Red · physically damaged, as recorded</span></div>
         <div class="legend-row"><span class="swatch yellow"></span><span>Yellow · reported target, service or operational effect, or context</span></div>
         <div class="legend-row"><span class="swatch hollow"></span><span>Hollow, larger mark · regional reference, not an impact point</span></div>
-        <div class="legend-row"><span class="swatch"></span><span>Smaller filled mark · settlement, district or community reference</span></div>
+        <div class="legend-row"><span class="swatch filled"></span><span>Smaller filled mark · settlement, district or community reference</span></div>
         <div class="legend-row"><span class="swatch heart">♥</span><span>Kyiv · symbolic city reference</span></div>
       </div>
       <p class="note">Marks are placed at the administrative or named-place reference supplied by the register. They are not exact strike coordinates. Repeated records at one reference overlap and darken the mark. No random displacement is applied.</p>
@@ -142,6 +143,7 @@ const EXPECTED_OCHA_SHA="b4a53532cdf82b334ac0447d1fcb4a80014d04dfa61ea9479cb29a6
 const start=Date.UTC(2026,9,1), end=Date.UTC(2026,11,29), dayMs=86400000;
 const map=L.map("map",{zoomControl:true,scrollWheelZoom:true,tap:true}).setView([48.8,31.1],5);
 L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",{subdomains:"abcd",maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(map);
+map.createPane("boundaries");map.getPane("boundaries").style.zIndex=350;
 const marks=L.layerGroup().addTo(map);
 const canvasRenderer=L.canvas();
 let records=[],latestDate="2026-12-06",boundaryLayer=null,kyivMarker=null;
@@ -182,7 +184,7 @@ function render(selectedDate){
    referenceMarks++;
    const key=Number(ref.lat).toFixed(5)+","+Number(ref.lon).toFixed(5);
    if(!groups.has(key))groups.set(key,{lat:Number(ref.lat),lon:Number(ref.lon),observations:[],subgroups:new Map()});
-   const g=groups.get(key);g.observations.push(o);
+   const g=groups.get(key);g.observations.push({...o,precision:ref.coordinate_precision||"unknown",reference_pcode:ref.admin1_pcode||""});
    const roleClass=o.observation_role==="physically_damaged"?"red":"yellow";
    const precision=ref.coordinate_precision||"unknown";
    const sk=roleClass+"|"+precision;
@@ -231,7 +233,7 @@ async function loadBoundaries(){
    const hash=Array.from(new Uint8Array(digest)).map(b=>b.toString(16).padStart(2,"0")).join("");
    if(hash!==EXPECTED_OCHA_SHA)throw new Error("OCHA boundary checksum mismatch");
   }
-  boundaryLayer=L.geoJSON(data,{style:()=>({color:"#707874",weight:1.05,opacity:.9,fillColor:"#aab0aa",fillOpacity:.055}),onEachFeature:(feature,layer)=>{
+  boundaryLayer=L.geoJSON(data,{pane:"boundaries",style:()=>({color:"#707874",weight:1.05,opacity:.9,fillColor:"#aab0aa",fillOpacity:.055}),onEachFeature:(feature,layer)=>{
    const p=feature.properties||{},label=p.adm1_name||p.ADM1_EN||p.name||p.adm1_pcode||"Administrative area";
    layer.bindTooltip(String(label),{sticky:true,direction:"auto"});
   }}).addTo(map);
