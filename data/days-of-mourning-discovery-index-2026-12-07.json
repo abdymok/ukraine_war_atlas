@@ -1069,5 +1069,16 @@
       ],
       "important_caveat": "This is separate from the Rzhyshchiv enterprise attack in Obukhiv district. The two locations and police district attributions distinguish the incidents."
     }
-  ]
+  ],
+  "related_date_location_audit": {
+    "repository": "abdymok/ukraine_war_atlast",
+    "branch": "prototype/layer-toggle-2026-12-07",
+    "path": "data/fatality-date-location-reconciliation-2026-12-07.json",
+    "ledger_records": 238,
+    "dates_reconciled": 237,
+    "date_windows_unresolved": 1,
+    "external_gap_leads": 12,
+    "external_gap_deaths": 24,
+    "note": "Comprehensive audit of all 238 canonical ledger records plus source-confirmed potential omissions. Canonical ledger remains unchanged."
+  }
 }
