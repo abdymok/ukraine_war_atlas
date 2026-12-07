@@ -64,8 +64,9 @@
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
-    "date_review": "235 records carry at least one source metadata tag for incident_date. Three do not. All 238 date fields still require a source-level pass. Seven identifiers embed a date that differs from the incident_date field; the identifier is not itself evidence of the incident date.",
-    "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately."
+    "date_review": "235 records carry at least one source metadata tag for incident_date. Three do not, although the attached source narratives identify the attack date. All 238 date fields still require a source-level pass. Eight identifiers embed a date that differs from the incident_date field. Four are the Donetsk event-date corrections already documented in the project's Dec. 5 methodology note; the remaining four also appear to have stale identifiers rather than incorrect incident_date fields. Identifier dates are not source evidence.",
+    "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
+    "location_review": "The 21 settlement-null records cover 23 deaths. Most cited sources genuinely stop at district, community or regional level. One record for the Dec. 1 Nikopol garage-cooperative attack explicitly identifies Nikopol in the National Police narrative and can be treated as a source-supported settlement candidate. The Nov. 22 Bila Tserkva district death has Salyvinky as a provisional candidate from a regional mourning notice, but still needs primary-source confirmation. Do not fill the other null settlements by inference."
   },
   "records": [
     {
@@ -1023,7 +1024,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "Sources name attacks on Zaitseve and Petropavlivka communities in Synelnykove district but do not identify which village contained the fatality. Keep settlement null."
       },
       "overlap_note": null,
       "review_flags": [
@@ -3099,7 +3101,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The police locate the fatal strike on the road between Komyshuvakha and Shchaslyve. Neither settlement is established as the incident settlement. Retain a road-corridor description and district-level geography."
       },
       "overlap_note": null,
       "review_flags": [
@@ -3216,7 +3219,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "ZMINA identifies a village in Marhanets community, but does not name the village. Keep community/district level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -4415,7 +4419,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The farm is identified only as a cattle-breeding enterprise in Konotop district. No settlement name is present in the cited sources."
       },
       "overlap_note": null,
       "review_flags": [
@@ -4471,7 +4476,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "DTEK identifies one of its coal-mining enterprises in Dnipropetrovsk region but does not name the mine, settlement or district. Keep region level. This is also a separate inclusion/overlap question in the public running minimum, not a reason to invent a location."
       },
       "overlap_note": null,
       "review_flags": [
@@ -5838,7 +5844,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "Regional reporting identifies Nikopol district and several communities but does not identify the victim's settlement. Keep district level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -6132,7 +6139,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The regional update names Slobozhanske, Petrykivka and Tsarychanka communities as affected, but does not assign the death to one. Keep district level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -7831,7 +7839,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The victim was a 66-year-old man who died in hospital on Nov. 7 from injuries sustained in the Nov. 6 attack. A separate report mentions two injured people at a house in Bohdanivka, including a 26-year-old man and a woman with acute stress. Those details do not identify the 66-year-old fatality as a Bohdanivka resident or as one of those two people. Do not assign Bohdanivka."
       },
       "overlap_note": null,
       "review_flags": [
@@ -7885,7 +7894,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The sources identify an unnamed village in Sarny district. No village name is reported. Keep district level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -8382,7 +8392,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The regional casualty roundup reports one death in Nikopol district across several communities, without a settlement or strike-site attribution. Keep district level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -8573,7 +8584,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The sources identify a destroyed private house and garage in Vyshhorod district but do not name the settlement. Keep district level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -8834,7 +8846,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "Police identify a village in Marhanets community and a private home, but do not name the village. Keep community level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -9560,7 +9573,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "Sources identify a regular passenger bus in Zaporizhia district and a delayed hospital death on Nov. 13. They do not identify the route or settlement. Keep district level and assign the death to the Nov. 12 attack."
       },
       "overlap_note": null,
       "review_flags": [
@@ -12034,7 +12048,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The prime minister's statement attributes one death to Chernihiv region but does not identify a settlement or tie the death to a specific damaged energy facility. Keep region level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -12339,7 +12354,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "Regional reports identify Nikopol district and several communities but do not specify which settlement or strike caused the death. Keep district level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -12850,11 +12866,18 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "A Nov. 23 Kyiv Oblast mourning notice suggests Salyvinky as the settlement for a house strike, matching the canonical one-death Bila Tserkva district record. This is a candidate only. The direct primary police/prosecutor record identifying Salyvinky still needs confirmation.",
+        "source_supported_candidate": {
+          "settlement": "Salyvinky",
+          "basis": "Regional day-of-mourning notice identifies a house fatality in Salyvinky; it appears to match the canonical district-level one-death record.",
+          "status": "provisional; primary police/prosecutor confirmation still required"
+        }
       },
       "overlap_note": null,
       "review_flags": [
-        "settlement_not_assigned"
+        "settlement_not_assigned",
+        "provisional_settlement_candidate_requires_primary_confirmation"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -13805,7 +13828,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The Odesa Regional Administration and prosecutor reporting distinguish this 41-year-old man from the 17-year-old killed in Podilsk, but do not name the settlement within Odesa district. Keep district level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -15068,7 +15092,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "Reports describe attacks on Odesa and its suburbs and a 70-year-old man who died in hospital, but do not tie the fatality to a named settlement or site. Keep region level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -15907,7 +15932,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "Ukrinform's report of Nov. 29 and Reuters both confirm two deaths in Vinnytsia region. Reuters also covers a separate Russian claim about a tobacco factory in Kharkiv, but its paragraph on Vinnytsia independently corroborates the two deaths. Neither source names the settlement. Keep region level."
       },
       "overlap_note": null,
       "review_flags": [
@@ -16250,12 +16276,19 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The National Police source explicitly identifies Nikopol and a garage cooperative there, with the attack after 21:00 on Dec. 1. Add Nikopol as a source-supported settlement candidate in this audit. Canonical location remains unchanged pending a deliberate update.",
+        "source_supported_candidate": {
+          "settlement": "Nikopol",
+          "basis": "National Police source says the FPV drone struck a garage cooperative in Nikopol after 21:00 on Dec. 1.",
+          "status": "high-confidence candidate; canonical location unchanged"
+        }
       },
       "overlap_note": null,
       "review_flags": [
         "settlement_not_assigned",
-        "incident_id_date_differs_from_incident_date"
+        "incident_id_date_differs_from_incident_date",
+        "settlement_candidate_supported_by_primary_source_pending_canonical_update"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -17618,7 +17651,8 @@
       "location_audit": {
         "status": "settlement_not_assigned",
         "candidate": null,
-        "candidates": []
+        "candidates": [],
+        "review_note": "The Khmelnytsky Regional Military Administration identifies a residential building in Khmelnytsky district but does not name the settlement. The methodology page explicitly records this as district-level. Do not infer Khmelnytsky city."
       },
       "overlap_note": null,
       "review_flags": [
