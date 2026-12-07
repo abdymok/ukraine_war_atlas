@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 156,
-    "records_pending_date_source_review": 82,
+    "records_independently_reconciled_date": 157,
+    "records_pending_date_source_review": 81,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -197,7 +197,9 @@
     "records_with_unresolved_date_boundary": 5,
     "records_with_provisional_community_to_settlement_assignment": 3,
     "records_with_settlement_field_containing_community_label": 1,
-    "records_with_settlement_field_containing_aggregate_scope": 1
+    "records_with_settlement_field_containing_aggregate_scope": 1,
+    "external_gap_incidents": 4,
+    "external_gap_deaths": 6
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
@@ -205,7 +207,8 @@
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
     "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements.",
     "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion.",
-    "normalized_location_model": "The audit now separates the fields needed for a usable location record: settlement, administrative raion, territorial community, city district and venue/local-area description. This is a proposed normalized view only. It preserves the original canonical values and makes explicit where a settlement is source-confirmed, provisional or absent."
+    "normalized_location_model": "The audit now separates the fields needed for a usable location record: settlement, administrative raion, territorial community, city district and venue/local-area description. This is a proposed normalized view only. It preserves the original canonical values and makes explicit where a settlement is source-confirmed, provisional or absent.",
+    "external_gaps": "A cross-check against Kharkiv Regional Military Administration's Oct. 12 casualty roundup and the UN October report found four source-confirmed potential omissions totalling six deaths: three in Pisochyn, one in Kharkiv city, one near Makarykha, and one in Lozova on Oct. 12. None has a matching incident row in the current 238-record ledger. These are not canonical additions; they require the same scope, source and duplication checks as every other candidate."
   },
   "records": [
     {
@@ -1987,9 +1990,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-10-11",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "Donetsk Regional Administration's Oct. 11 daily report and the Oct. 12 chronology entry confirm one person killed in Sloviansk on Oct. 11. This fatality is distinct from the 09:45 Oct. 11 FAB strike, which injured seven and had no reported deaths at that time. The one death belongs to a separate fatal incident in the city that day."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -2028,7 +2033,33 @@
       },
       "overlap_note": null,
       "review_flags": [],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Donetsk Regional Administration",
+          "url": "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-11-zhovtnia",
+          "supports": [
+            "incident_date",
+            "settlement",
+            "death_count"
+          ]
+        },
+        {
+          "publisher": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato/4173268-russian-attacks-on-sloviansk-and-kramatorsk-community-injure-nine.html",
+          "supports": [
+            "same-day_nonfatal_strike_distinction"
+          ]
+        },
+        {
+          "publisher": "Donetsk Regional Administration",
+          "url": "https://dn.gov.ua/en/news/shchonaimenshe-1-liudyna-zahynula-i-8-poraneni-vnaslidok-sohodnishnikh-dvokh-udariv-po-sloviansku",
+          "supports": [
+            "death_count",
+            "settlement"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-KHA-KHARKIV-2026-10-12-KHOLODNOGIRSKY-RESIDENTIAL-STRIKE",
@@ -22831,6 +22862,81 @@
       "overlap_note": null,
       "review_flags": [],
       "reconciliation_status": "not_independently_reconciled"
+    }
+  ],
+  "external_gaps": [
+    {
+      "incident_date": "2026-10-11",
+      "settlement": "Pisochyn",
+      "region": "Kharkiv region",
+      "deaths": 3,
+      "site": "Residential area near apartment buildings and grocery stores; one missile hit a shop building",
+      "victim_details": [
+        "16-year-old boy",
+        "19-year-old woman",
+        "51-year-old woman"
+      ],
+      "canonical_check": "No matching Pisochyn or Kharkiv-region incident record dated Oct. 11 in the 238-record canonical ledger. This gap was already identified in the mourning-day audit.",
+      "status": "source_confirmed_potential_omission",
+      "sources": [
+        "https://oblrada-kharkiv.gov.ua/2026/10/12/den-zhaloby-na-harkivshhyni-vnaslidok-udaru-po-pisochynu-zagynuly-troye-lyudej/",
+        "https://www.ukrinform.net/rubric-ato/4173367-russian-missile-strike-on-kharkiv-suburbs-three-dead-injury-toll-rises-22.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/11/8057502/"
+      ]
+    },
+    {
+      "incident_date": "2026-10-11",
+      "settlement": "Kharkiv",
+      "region": "Kharkiv region",
+      "city_district": "Nemyshlyansky district",
+      "deaths": 1,
+      "victim_details": [
+        "36-year-old woman"
+      ],
+      "site": "Residential area struck by two guided aerial bombs",
+      "canonical_check": "No Kharkiv city fatality record dated Oct. 11 in the 238-record canonical ledger. Kharkiv Regional Military Administration's Oct. 12 casualty roundup identifies one woman killed in the city during the previous day. The UN's October incident summary independently groups the five regional deaths under Oct. 11.",
+      "status": "new_source_confirmed_potential_omission",
+      "sources": [
+        "https://kharkivoda.gov.ua/news/137542",
+        "https://www.ukrinform.net/rubric-ato/4176024-russian-drone-strike-on-park-in-kharkiv-region-kills-two-women-and-infant-injures-15-people.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/11/8057548/"
+      ]
+    },
+    {
+      "incident_date": "2026-10-11",
+      "settlement": null,
+      "location_description": "Near Makarykha village, Zolochiv community",
+      "district": "Bohodukhiv Raion",
+      "region": "Kharkiv region",
+      "deaths": 1,
+      "victim_details": [
+        "69-year-old man"
+      ],
+      "site": "Reported killed near Makarykha; source does not establish that the death occurred inside the village",
+      "canonical_check": "No Kharkiv-region incident record dated Oct. 11 in the 238-record canonical ledger. The regional administration's Oct. 12 casualty roundup identifies this death separately from Kharkiv city and Pisochyn.",
+      "status": "new_source_confirmed_potential_omission",
+      "sources": [
+        "https://kharkivoda.gov.ua/news/137542",
+        "https://en.interfax.com.ua/news/general/1218058-amp.html"
+      ]
+    },
+    {
+      "incident_date": "2026-10-12",
+      "settlement": "Lozova",
+      "district": "Lozova Raion",
+      "region": "Kharkiv region",
+      "deaths": 1,
+      "victim_details": [
+        "71-year-old woman, born 1955"
+      ],
+      "site": "Private residential sector",
+      "canonical_check": "No Lozova record and no Kharkiv-region fatality record dated Oct. 12 in the 238-record canonical ledger. The ledger's other Lozova records are separate attacks on Oct. 22 and Oct. 24.",
+      "status": "new_source_confirmed_potential_omission",
+      "sources": [
+        "https://suspilne.media/kharkiv/1425689-vnaslidok-udariv-po-lozovij-zaginula-zinka-se-e-poraneni-dsns/",
+        "https://www.ukrinform.ua/rubric-regions/4173635-vijska-rf-udarili-dronami-po-lozovij-na-harkivsini-zaginula-zinka-se-semero-ludej-postrazdali.html",
+        "https://hk.npu.gov.ua/news/troie-liudei-zahynuly-shche-54-postrazhdaly-politseiski-zadokumentuvaly-naslidky-vorozhykh-udariv-viisk-rf-na-kharkivshchyni"
+      ]
     }
   ]
 }
