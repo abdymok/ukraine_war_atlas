@@ -2,7 +2,7 @@
   "review_id": "underground-school-and-zaporizhia-venue-screening-2026-12-07",
   "status": "screening_leads_not_final_geographic_or_person_level_validation",
   "branch": "prototype/layer-toggle-2026-12-07",
-  "scope": "Venue screening for the four-city multi-fatality cohort, plus related underground-school incidents in Zaporizhia Oblast. This file does not change the canonical fatality ledger.",
+  "scope": "Venue screening for the four-city multi-fatality cohort, plus related school and underground-shelter incidents in Kyiv, Dnipro, Kharkiv and Zaporizhia Oblast. This file does not change the canonical fatality ledger.",
   "principles": [
     "A venue connection does not establish that deaths occurred inside that venue.",
     "A shelter or underground-school site can be recorded as a struck facility even when it was empty.",
@@ -156,6 +156,67 @@
     "one_major_mixed_fatality_case": "Komyshuvakha, 2 Nov",
     "one_empty_shelter_with_two_nearby_deaths": "Balabyne, 5 Dec",
     "confirmed_underground_school_fatality_cases_in_four_city_cohort": 0,
-    "caveat": "This is a first-pass source screen, not an exhaustive finding that no other school/shelter cases exist."
-  }
+    "caveat": "This is a first-pass source screen, not an exhaustive finding that no other school/shelter cases exist. The distinction is between a school/shelter being attacked and deaths being recorded at that venue.",
+    "other_city_result": "The initial screen found school or underground-shelter attacks/contexts in Kyiv, Dnipro and Kharkiv, but no confirmed multi-fatality incident in the four-city cohort located at an underground school. Kyiv school strike: no casualties. Dnipro vocational dormitory strike: two injured, no fatalities. Kharkiv hospital shelter strike: 73 injured, no fatalities reported at the hospital. Dnipro's two deaths on 3 Nov were not attributed to the hospital."
+  },
+  "other_city_school_shelter_context": [
+    {
+      "date": "2026-10-01",
+      "settlement": "Kyiv",
+      "region": "Kyiv City",
+      "venue": "School building in Solomianskyi district; children were inside the shelter when the school was hit",
+      "venue_status": "school_struck; shelter protected pupils",
+      "fatality_context": "No casualties reported.",
+      "civilian_layer_status": "venue_context_only_no_fatalities_reported",
+      "multi_fatality": false,
+      "source_urls": [
+        "https://www.kyivpost.com/post/85806",
+        "https://www.fidelity.com/news/article/default/202610010018RTRSNEWSCOMBINED_KBN3VH38K-OUSWD_1"
+      ],
+      "notes": "A real school-and-shelter attack, but not a fatality event."
+    },
+    {
+      "date": "2026-10-29",
+      "settlement": "Dnipro",
+      "region": "Dnipropetrovsk",
+      "venue": "Vocational School No. 17 student dormitory",
+      "venue_status": "dormitory_struck; fire on upper floor",
+      "fatality_context": "Two teenage girls injured; no fatalities reported at the dormitory.",
+      "civilian_layer_status": "venue_context_only_no_fatalities_reported",
+      "multi_fatality": false,
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-ato/4179523-russian-forces-strike-student-dormitory-in-dnipro-two-teenage-girls-injured.html"
+      ],
+      "notes": "The fatal Dnipro railway-station incident on the same date is a separate venue."
+    },
+    {
+      "date": "2026-11-03",
+      "settlement": "Kharkiv",
+      "region": "Kharkiv",
+      "venue": "Hospital complex with underground shelter used by patients and staff",
+      "venue_status": "hospital_struck; patients sheltered below ground and were evacuated",
+      "fatality_context": "73 injured; no fatalities reported at the hospital.",
+      "civilian_layer_status": "venue_context_only_no_fatalities_reported",
+      "multi_fatality": false,
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-ato/4180763-russian-strike-on-kharkiv-hospital-raises-injury-toll-to-73.html",
+        "https://www.pravda.com.ua/eng/news/2026/11/03/8061088/"
+      ],
+      "notes": "Already represented in underground_school_cases. Repeated here as a cross-city shelter context, not as an additional incident."
+    },
+    {
+      "date": "2026 academic year",
+      "settlement": "Kharkiv",
+      "region": "Kharkiv",
+      "venue": "Metro schools and underground schools operating as learning spaces",
+      "venue_status": "operational_context; no fatal strike link identified in this screen",
+      "fatality_context": "No specific multi-fatality incident linked to these learning sites in the sources reviewed.",
+      "civilian_layer_status": "context_only_no_fatality_attribution",
+      "multi_fatality": false,
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/articles/2026/10/08/8056946/"
+      ],
+      "notes": "Confirms the underground-school network exists, not that a fatality event occurred at one."
+    }
+  ]
 }
