@@ -1402,5 +1402,29 @@
       },
       "coordinate_status": "assigned_reference_not_impact_point"
     }
-  ]
+  ],
+  "crosswalk_reconciliation": {
+    "original_settlement_screen": {
+      "total_deaths": 462,
+      "unique_settlement_candidates": 314,
+      "ambiguous": 28,
+      "unmatched": 120,
+      "source_file": "data/settlement-crosswalk-audit-2026-12-07.json"
+    },
+    "city_reference_reclassification": {
+      "Kyiv_deaths": 56,
+      "Zaporizhia_deaths": 52,
+      "total_recovered_from_unmatched": 108,
+      "basis": "The existing audit marks both city-name rows unmatched. This review assigns them to supported OCHA city-level administrative references: Kyiv ADM1 UA80 and Zaporizhia ADM4 UA2306007001.",
+      "status": "candidate_reclassification_for_review"
+    },
+    "revised_screening_if_accepted": {
+      "unique_settlement_candidates": 314,
+      "city_level_administrative_references": 108,
+      "ambiguous": 28,
+      "still_unmatched": 12,
+      "total": 462
+    },
+    "caution": "The revised 12 unmatched figure is conditional on accepting the city-reference reclassification. The 28 ambiguous deaths remain unresolved. The 23 civilian deaths with no settlement name in the ledger are outside this 462-death settlement-name screen."
+  }
 }
