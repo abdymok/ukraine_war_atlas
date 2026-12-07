@@ -10,13 +10,22 @@
     "Separate deaths from the incident that triggered mourning from any wider month-to-date or multi-incident remembrance totals.",
     "Where the declaration covers a region or several communities, resolve each incident and settlement separately.",
     "Do not assume every death in the relevant attack wave occurred at the same venue.",
-    "Compare each lead against the fatality ledger to identify missing incidents, missing settlements, and unresolved venue classifications."
+    "Compare each lead against the fatality ledger to identify missing incidents, missing settlements, and unresolved venue classifications.",
+    "A declaration may commemorate several separate incidents over a date range. Expand the declaration into one incident candidate per attack date before comparing with ledger rows."
   ],
   "leads": [
     {
       "mourning_date": "2026-10-30",
-      "declaring_authorities_or_places": ["Dnipro", "Chernihiv", "Kremenchuk", "Poltava region"],
-      "attack_dates_referenced": ["2026-10-29", "2026-10-30"],
+      "declaring_authorities_or_places": [
+        "Dnipro",
+        "Chernihiv",
+        "Kremenchuk",
+        "Poltava region"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-29",
+        "2026-10-30"
+      ],
       "incidents_to_reconcile": [
         {
           "settlement": "Dnipro",
@@ -57,8 +66,12 @@
     },
     {
       "mourning_date": "2026-10-31",
-      "declaring_authorities_or_places": ["Izium community"],
-      "attack_dates_referenced": ["2026-10-29"],
+      "declaring_authorities_or_places": [
+        "Izium community"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-29"
+      ],
       "incidents_to_reconcile": [
         {
           "settlement": "Izium",
@@ -74,15 +87,19 @@
     },
     {
       "mourning_date": "2026-11-03",
-      "declaring_authorities_or_places": ["Zaporizhia region"],
-      "attack_dates_referenced": ["2026-11-02"],
+      "declaring_authorities_or_places": [
+        "Zaporizhia region"
+      ],
+      "attack_dates_referenced": [
+        "2026-11-02"
+      ],
       "incidents_to_reconcile": [
         {
           "settlement": "Komyshuvakha",
           "incident_date": "2026-11-02",
           "venue": "Dzherelo Gymnasium underground shelter / resilience and humanitarian-aid hub",
           "reported_deaths_at_declaration": 24,
-          "later_ledger_context": "The current project review identifies a mixed-scope reported total of 72, including civilian and non-civilian personnel. Do not treat the 24 reported at the time of the mourning announcement as the final total, and do not place all 72 in the civilian layer without person-level eligibility review.",
+          "later_ledger_context": "The regional authority reported 29 deaths on 3 November. A separate early mourning notice reported 24. The canonical ledger has a mixed-scope incident record of 72. Reconcile source chronology and scope classifications rather than treating any one interim toll as final civilian deaths.",
           "sources": [
             "https://www.ukrinform.net/rubric-ato/4180664-zaporizhzhia-region-declares-day-of-mourning-for-victims-of-komyshuvakha-attack.html",
             "https://www.pravda.com.ua/eng/news/2026/11/02/8060954/"
@@ -93,8 +110,12 @@
     },
     {
       "mourning_date": "2026-11-23",
-      "declaring_authorities_or_places": ["Kyiv Oblast"],
-      "attack_dates_referenced": ["2026-11-22"],
+      "declaring_authorities_or_places": [
+        "Kyiv Oblast"
+      ],
+      "attack_dates_referenced": [
+        "2026-11-22"
+      ],
       "incidents_to_reconcile": [
         {
           "settlement": "Dymer",
@@ -136,8 +157,13 @@
     },
     {
       "mourning_date": "2026-12-04",
-      "declaring_authorities_or_places": ["Kyiv City"],
-      "attack_dates_referenced": ["2026-12-02", "2026-12-03"],
+      "declaring_authorities_or_places": [
+        "Kyiv City"
+      ],
+      "attack_dates_referenced": [
+        "2026-12-02",
+        "2026-12-03"
+      ],
       "incidents_to_reconcile": [
         {
           "settlement": "Kyiv",
@@ -165,6 +191,91 @@
         "https://ukranews.com/en/news/1191945-december-4-declared-day-of-mourning-in-kyiv-for-those-killed-by-russian-attacks"
       ],
       "reconciliation_status": "citywide_multi_day_declaration; disaggregate by attack date, district, and venue before comparing totals"
+    },
+    {
+      "mourning_date": "2026-10-12",
+      "declaring_authorities_or_places": [
+        "Pisochyn community",
+        "Kharkiv Oblast"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-11"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Pisochyn",
+          "incident_date": "2026-10-11",
+          "venue": "Strike near grocery store in densely populated residential area; store building burned; two apartment buildings, one private house and vehicles damaged",
+          "reported_deaths_at_incident": 3,
+          "fatality_context": "A 16-year-old boy passing nearby on a scooter and two women, one a shop worker who had stepped outside. The reporting does not establish that all three deaths occurred inside the shop or residential buildings.",
+          "ledger_status": "no_matching_incident_found_in_current_238_record_canonical_ledger_extract",
+          "priority": "high_potential_missing_incident",
+          "sources": [
+            "https://www.ukrinform.net/rubric-ato/4173367-russian-missile-strike-on-kharkiv-suburbs-three-dead-injury-toll-rises-22.html",
+            "https://www.pravda.com.ua/eng/news/2026/10/11/8057502/",
+            "https://suspilne.media/kharkiv/1425173-prodavcina-vijsla-podihati-povitram-a-hlopec-proizdzav-na-samokati-so-vidomo-pro-zagiblih-cerez-udar-po-pisocinu/",
+            "https://oblrada-kharkiv.gov.ua/2026/10/12/den-zhaloby-na-harkivshhyni-vnaslidok-udaru-po-pisochynu-zagynuly-troye-lyudej/"
+          ],
+          "important_caveat": "This is a likely ledger omission requiring reconciliation, not an instruction to add three deaths without checking scope and source-date alignment."
+        }
+      ],
+      "source_urls": [
+        "https://oblrada-kharkiv.gov.ua/2026/10/12/den-zhaloby-na-harkivshhyni-vnaslidok-udaru-po-pisochynu-zagynuly-troye-lyudej/",
+        "https://www.slk.kh.ua/oblast-online/pisocin/u-pisocinskij-gromadi-ogolosili-den-zalobi-za-zagiblimi.html"
+      ],
+      "reconciliation_status": "high_priority_potential_omission"
+    },
+    {
+      "mourning_date": "2026-10-30",
+      "declaring_authorities_or_places": [
+        "Chernihiv"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-21",
+        "2026-10-23",
+        "2026-10-29"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Chernihiv",
+          "incident_date": "2026-10-21",
+          "venue": "Business premises attacked; fatality described as a man near the explosion site, with a shop also referenced in later reporting",
+          "reported_deaths_at_incident": 1,
+          "ledger_status": "no_matching_2026-10-21_Chernihiv_incident_found_in_current_238_record_canonical_ledger_extract",
+          "priority": "high_potential_missing_incident",
+          "sources": [
+            "https://www.pravda.com.ua/eng/news/2026/10/21/8059040/index.amp",
+            "https://www.chernigiv-rada.gov.ua/news/id-172456/",
+            "https://en.interfax.com.ua/news/general/1228346-amp.html"
+          ],
+          "important_caveat": "The city council mourning notice aggregates three separate dates. The October 21 death is separate from the October 23 enterprise fatality and October 29 deaths."
+        },
+        {
+          "settlement": "Chernihiv",
+          "incident_date": "2026-10-23",
+          "venue": "Enterprise",
+          "reported_deaths_at_incident": 1,
+          "ledger_status": "matching ledger incident exists",
+          "sources": [
+            "https://www.ukrinform.net/rubric-ato/4177517-russian-forces-attack-enterprise-in-chernihiv-leaving-one-killed-25-injured.html"
+          ]
+        },
+        {
+          "settlement": "Chernihiv",
+          "incident_date": "2026-10-29",
+          "venue": "Central city strike; venue type needs further review",
+          "reported_deaths_at_incident": 2,
+          "ledger_status": "matching ledger incident exists",
+          "sources": [
+            "https://www.ukrinform.net/rubric-ato/4179356-russian-drone-attack-on-central-chernihiv-kills-two-teenage-girls-injures-11.html"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://chernigiv-rada.gov.ua/news/id-172456/",
+        "https://www.pravda.com.ua/eng/news/2026/10/21/8059040/index.amp"
+      ],
+      "reconciliation_status": "one_high_priority_potential_omission_plus_two_matched_incidents"
     }
   ],
   "out_of_scope_or_contextual_hits": [
@@ -182,6 +293,10 @@
     }
   ],
   "next_reconciliation_targets": [
+    "Investigate the 3 deaths in Pisochyn on 11 October. No matching incident was found in the current 238-record ledger extract, making this a high-priority potential omission.",
+    "Investigate the 1 death in Chernihiv on 21 October. The city mourning notice explicitly lists it, but no matching incident was found in the current 238-record ledger extract.",
+    "Keep the 23 November Kyiv Oblast Salyvinky settlement identification provisional until the primary source is checked.",
+    "Resolve the Izium October 29 separate ledger row for one death against the five-death public-health-centre strike, to ensure it is not a duplicate or a distinct event.",
     "Check whether Salyvinky resolves the currently settlement-null Bila Tserkva district death on 22 November.",
     "Reconcile Dymer's final 12 deaths and Vyshneve's final three deaths against their incident-level ledger rows.",
     "Disaggregate the 4 December Kyiv mourning declaration into 2 December and 3 December incident rows, avoiding citywide total double counting.",
