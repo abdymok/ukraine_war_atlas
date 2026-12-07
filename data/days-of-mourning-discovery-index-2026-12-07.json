@@ -1,0 +1,191 @@
+{
+  "title": "Days of mourning discovery index",
+  "compiled_on": "2026-12-07",
+  "status": "provisional_discovery_index",
+  "branch": "prototype/layer-toggle-2026-12-07",
+  "purpose": "Use municipal and regional days-of-mourning declarations as an independent discovery index for fatality incidents, then reconcile each declaration with the canonical ledger and source evidence.",
+  "method": [
+    "A mourning declaration is a discovery lead, not proof of an exact death toll or venue.",
+    "Record the date of the declaration separately from the date of the attack.",
+    "Separate deaths from the incident that triggered mourning from any wider month-to-date or multi-incident remembrance totals.",
+    "Where the declaration covers a region or several communities, resolve each incident and settlement separately.",
+    "Do not assume every death in the relevant attack wave occurred at the same venue.",
+    "Compare each lead against the fatality ledger to identify missing incidents, missing settlements, and unresolved venue classifications."
+  ],
+  "leads": [
+    {
+      "mourning_date": "2026-10-30",
+      "declaring_authorities_or_places": ["Dnipro", "Chernihiv", "Kremenchuk", "Poltava region"],
+      "attack_dates_referenced": ["2026-10-29", "2026-10-30"],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Dnipro",
+          "incident_date": "2026-10-29",
+          "venue": "Railway station platform with a passenger train present",
+          "reported_deaths_at_incident": "14 initially; a wounded victim died on 30 October, bringing the final total to 15",
+          "important_caveat": "The city mourning declaration also remembered nine other Dnipro residents killed in attacks during October. Those nine are a month-to-date subtotal, not additional deaths from the railway-station attack.",
+          "sources": [
+            "https://en.interfax.com.ua/news/general/1228317-amp.html",
+            "https://abdymok.github.io/40/articles/critical-infrastructure-archive-2026-10.html"
+          ]
+        },
+        {
+          "settlement": "Chernihiv",
+          "incident_date": "2026-10-29",
+          "venue": "Central city area; exact building/site needs source-level resolution",
+          "reported_deaths_at_incident": 2,
+          "important_caveat": "The October 30 mourning order covered deaths from attacks on Chernihiv between October 21 and 29, not necessarily only the October 29 attack.",
+          "sources": [
+            "https://www.ukrinform.net/amp/rubric-ato/4179467-attack-on-chernihiv-city-center-leaves-two-dead-and-raises-injury-toll-to-25.html",
+            "https://abdymok.github.io/40/articles/critical-infrastructure-archive-2026-10.html"
+          ]
+        },
+        {
+          "settlement": "Kremenchuk",
+          "incident_date": "2026-10-29",
+          "venue": "Apartment buildings, private houses and a boarding-school building damaged; deaths need venue-by-venue attribution",
+          "reported_deaths_at_incident": 3,
+          "sources": [
+            "https://abdymok.github.io/40/articles/critical-infrastructure-archive-2026-10.html"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://abdymok.github.io/40/articles/critical-infrastructure-archive-2026-10.html"
+      ],
+      "reconciliation_status": "partially_resolved; check each incident against canonical ledger"
+    },
+    {
+      "mourning_date": "2026-10-31",
+      "declaring_authorities_or_places": ["Izium community"],
+      "attack_dates_referenced": ["2026-10-29"],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Izium",
+          "incident_date": "2026-10-29",
+          "venue": "Multi-storey building, floors one through five partially destroyed",
+          "reported_deaths_at_incident": 5,
+          "sources": [
+            "https://www.ukrinform.net/rubric-ato/4179811-october-31-declared-day-of-mourning-in-izium-as-death-toll-from-russian-airstrike-rises-to-five.html"
+          ]
+        }
+      ],
+      "reconciliation_status": "candidate_incident; match to ledger and verify venue classification"
+    },
+    {
+      "mourning_date": "2026-11-03",
+      "declaring_authorities_or_places": ["Zaporizhia region"],
+      "attack_dates_referenced": ["2026-11-02"],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Komyshuvakha",
+          "incident_date": "2026-11-02",
+          "venue": "Dzherelo Gymnasium underground shelter / resilience and humanitarian-aid hub",
+          "reported_deaths_at_declaration": 24,
+          "later_ledger_context": "The current project review identifies a mixed-scope reported total of 72, including civilian and non-civilian personnel. Do not treat the 24 reported at the time of the mourning announcement as the final total, and do not place all 72 in the civilian layer without person-level eligibility review.",
+          "sources": [
+            "https://www.ukrinform.net/rubric-ato/4180664-zaporizhzhia-region-declares-day-of-mourning-for-victims-of-komyshuvakha-attack.html",
+            "https://www.pravda.com.ua/eng/news/2026/11/02/8060954/"
+          ]
+        }
+      ],
+      "reconciliation_status": "incident_matched; death-count and scope reconciliation remains essential"
+    },
+    {
+      "mourning_date": "2026-11-23",
+      "declaring_authorities_or_places": ["Kyiv Oblast"],
+      "attack_dates_referenced": ["2026-11-22"],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Dymer",
+          "incident_date": "2026-11-22",
+          "venue": "Five-storey residential apartment building",
+          "reported_deaths": "At least 11 in initial reporting; final project ledger records 12",
+          "sources": [
+            "https://www.kyivindependent.com/apartment-building-destroyed-in-kyiv-oblast-following-russian-drone-attack/",
+            "https://unn.ua/en/news/on-november-23-a-day-of-mourning-was-declared-in-the-kyiv-region-for-those-killed-as-a-result-of-the-russian-attack"
+          ]
+        },
+        {
+          "settlement": "Vyshneve",
+          "incident_date": "2026-11-22",
+          "venue": "NOVUS supermarket",
+          "reported_deaths": "Two in early reporting; final project ledger records three",
+          "sources": [
+            "https://www.kyivindependent.com/apartment-building-destroyed-in-kyiv-oblast-following-russian-drone-attack/",
+            "https://okosphere.com/event/na-kyivshchyni-23-lystopada-oholosyly-dnem-zhaloby-1n9z2"
+          ]
+        },
+        {
+          "settlement": "Salyvinky, Bila Tserkva district",
+          "incident_date": "2026-11-22",
+          "venue": "House",
+          "reported_deaths": 1,
+          "sources": [
+            "https://okosphere.com/event/na-kyivshchyni-23-lystopada-oholosyly-dnem-zhaloby-1n9z2"
+          ],
+          "important_caveat": "The canonical ledger has a Bila Tserkva district death on 22 November with no settlement assigned. Salyvinky is a candidate settlement to verify, not yet an accepted crosswalk resolution."
+        }
+      ],
+      "source_urls": [
+        "https://unn.ua/en/news/on-november-23-a-day-of-mourning-was-declared-in-the-kyiv-region-for-those-killed-as-a-result-of-the-russian-attack",
+        "https://okosphere.com/event/na-kyivshchyni-23-lystopada-oholosyly-dnem-zhaloby-1n9z2",
+        "https://www.kyivindependent.com/apartment-building-destroyed-in-kyiv-oblast-following-russian-drone-attack/"
+      ],
+      "reconciliation_status": "high_value_lead; one settlement candidate may resolve an unplaced ledger death"
+    },
+    {
+      "mourning_date": "2026-12-04",
+      "declaring_authorities_or_places": ["Kyiv City"],
+      "attack_dates_referenced": ["2026-12-02", "2026-12-03"],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Kyiv",
+          "incident_date": "2026-12-02",
+          "venue": "Multiple districts and sites, including residential buildings, infrastructure and vehicles",
+          "reported_deaths": "Reports vary by publication and update time; reconcile against ledger incident-by-incident",
+          "sources": [
+            "https://www.pravda.com.ua/eng/news/2026/12/04/8066022/",
+            "https://english.nv.ua/nation/kyiv-marks-day-of-mourning-for-victims-of-russian-attacks-on-dec-2-and-3-50664912.html"
+          ]
+        },
+        {
+          "settlement": "Kyiv",
+          "incident_date": "2026-12-03",
+          "venue": "Oasis shopping centre and separate infrastructure facility",
+          "reported_deaths": "Four in the initial event reporting; later citywide mourning totals aggregate 2 and 3 December",
+          "sources": [
+            "https://www.pravda.com.ua/eng/news/2026/12/04/8066022/",
+            "https://english.nv.ua/nation/kyiv-marks-day-of-mourning-for-victims-of-russian-attacks-on-dec-2-and-3-50664912.html"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/12/04/8066022/",
+        "https://ukranews.com/en/news/1191945-december-4-declared-day-of-mourning-in-kyiv-for-those-killed-by-russian-attacks"
+      ],
+      "reconciliation_status": "citywide_multi_day_declaration; disaggregate by attack date, district, and venue before comparing totals"
+    }
+  ],
+  "out_of_scope_or_contextual_hits": [
+    {
+      "mourning_date": "2026-08-30",
+      "place": "Kyiv Oblast",
+      "reason": "Outside the current October 1–December 31 register window. The declaration relates to the August 28–29 attacks, including 27 deaths in Bucha district and a separate death in Boryspil district.",
+      "source": "https://www.ukrinform.net/rubric-society/4158887-august-30-declared-day-of-mourning-in-kyiv-region.html"
+    },
+    {
+      "mourning_date": "2026-07-07",
+      "place": "Kyiv City",
+      "reason": "Outside the current register window. Useful only as an earlier methodological example.",
+      "source": "https://newsukraine.rbc.ua/news/july-7-declared-day-of-mourning-in-kyiv-after-1783324036.html"
+    }
+  ],
+  "next_reconciliation_targets": [
+    "Check whether Salyvinky resolves the currently settlement-null Bila Tserkva district death on 22 November.",
+    "Reconcile Dymer's final 12 deaths and Vyshneve's final three deaths against their incident-level ledger rows.",
+    "Disaggregate the 4 December Kyiv mourning declaration into 2 December and 3 December incident rows, avoiding citywide total double counting.",
+    "Inspect the 30 October multi-city mourning record for any fatality incidents absent from the canonical ledger.",
+    "Continue searching local community websites and official Telegram channels for declarations not indexed by national media."
+  ]
+}
