@@ -818,12 +818,15 @@
     }
   ],
   "next_reconciliation_targets": [
-    "Decide the final inclusion and ledger representation for the three source-confirmed potential omissions in Pisochyn (11 October), Chernihiv (21 October) and Teplodar (2 December). Keep the canonical ledger unchanged until the remaining scope and evidence checks are complete.",
-    "Investigate the 1 death in Chernihiv on 21 October. The city mourning notice explicitly lists it, but no matching incident was found in the current 238-record ledger extract.",
+    "Reconcile the six source-confirmed potential omissions against original incident evidence and the project's scope rules: Kremenchuk (7 October), Pisochyn (11 October), Rzhyshchiv (overnight 19–20 October), Chabany (20 October), Chernihiv (21 October) and Teplodar (2 December). Keep the canonical ledger unchanged until each case is fully resolved.",
+    "Resolve the Rzhyshchiv incident-date boundary using the original DSNS and mayoral posts. Keep 19 and 20 October as candidate dates until publication chronology is verified.",
+    "Resolve the exact victim identities and residential-site attribution for Kremenchuk on 7 October. Preserve the 72/74-year-old discrepancy in the police updates.",
+    "Reconcile the Chabany roadside attack on 20 October separately from the Rzhyshchiv enterprise attack. Do not merge the Fastiv and Obukhiv district events.",
+    "Check the underlying primary prosecutor statement for the Teplodar 2 December enterprise attack before any canonical addition.",
     "Keep the 23 November Kyiv Oblast Salyvinky settlement identification provisional until the primary source is checked.",
     "Resolve the Izium October 29 separate ledger row for one death against the five-death public-health-centre strike, to ensure it is not a duplicate or a distinct event.",
     "Check whether Salyvinky resolves the currently settlement-null Bila Tserkva district death on 22 November.",
-    "Reconcile Dymer's final 12 deaths and Vyshneve's final three deaths against their incident-level ledger rows.",
+    "Reconcile Dymer's final toll and Vyshneve's final toll against their incident-level ledger rows.",
     "Disaggregate the 4 December Kyiv mourning declaration into 2 December and 3 December incident rows, avoiding citywide total double counting.",
     "Inspect the 30 October multi-city mourning record for any fatality incidents absent from the canonical ledger.",
     "Continue searching local community websites and official Telegram channels for declarations not indexed by national media.",
