@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 104,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 237,
-    "records_pending_date_source_review": 1,
+    "records_independently_reconciled_date": 238,
+    "records_pending_date_source_review": 0,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -194,7 +194,7 @@
       "venueSeparated": 8,
       "settlementUnconfirmed": 3
     },
-    "records_with_unresolved_date_boundary": 1,
+    "records_with_unresolved_date_boundary": 0,
     "records_with_provisional_community_to_settlement_assignment": 3,
     "records_with_settlement_field_containing_community_label": 2,
     "records_with_settlement_field_containing_aggregate_scope": 1,
@@ -368,13 +368,14 @@
           "location_detail": null
         }
       ]
-    }
+    },
+    "records_with_aggregate_location_splits_recommended": 1
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
-    "date_review": "237 of 238 ledger records now have a source-reconciled date. One confirmed date-field error remains: the two Sloviansk deaths should be dated Nov. 17 rather than Nov. 16. Two further date-field corrections are recommended: Lypova Dolyna (Nov. 7 to Nov. 6) and Ladyzhyn (Nov. 9 to Nov. 10). One date window remains unresolved: the Zaporizhia city/district aggregate reported over the Nov. 20–21 24-hour window.",
+    "date_review": "All 238 of 238 canonical ledger records now have a source-reconciled incident date. One confirmed date-field error remains for correction (Sloviansk: Nov. 16 to Nov. 17). Two further date corrections are recommended (Lypova Dolyna: Nov. 7 to Nov. 6; Ladyzhyn: Nov. 9 to Nov. 10). No date windows remain unresolved.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
-    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements. The normalized view also corrects eight misleading settlement-field values: five 'Near [place]' proximity descriptions, two territorial-community names (Krasnopillia and Seredyno-Budska), and one Zaporizhia city-plus-district aggregate. These are retained as location details/community/aggregate scope, not treated as individual settlements. The Brovary fatality remains district-only because the Bohdanivka link has an unresolved victim-age discrepancy. The administrative crosswalk now also assigns raion-level geography to the Seredyno-Budska (Shostka), Krasnopillia (Sumy), Marhanets (Nikopol), Derhachi (Kharkiv), Kherson (Kherson) and Komyshuvakha (Zaporizhia) communities. These are raion-level placements only and do not resolve the exact settlement within each community or nearby-reference area. The 19 remaining settlement-null records have been classified to the best supported level: raion/community where named, region-only where no narrower location is published, and facility/corridor where the site is not disclosed. Exact settlement is not being inferred from the nearest named community.",
+    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements. The normalized view also corrects eight misleading settlement-field values: five 'Near [place]' proximity descriptions, two territorial-community names (Krasnopillia and Seredyno-Budska), and one Zaporizhia city-plus-district aggregate. These are retained as location details/community/aggregate scope, not treated as individual settlements. The Brovary fatality remains district-only because the Bohdanivka link has an unresolved victim-age discrepancy. The administrative crosswalk now also assigns raion-level geography to the Seredyno-Budska (Shostka), Krasnopillia (Sumy), Marhanets (Nikopol), Derhachi (Kharkiv), Kherson (Kherson) and Komyshuvakha (Zaporizhia) communities. These are raion-level placements only and do not resolve the exact settlement within each community or nearby-reference area. The 19 remaining settlement-null records have been classified to the best supported level: raion/community where named, region-only where no narrower location is published, and facility/corridor where the site is not disclosed. Exact settlement is not being inferred from the nearest named community. The final Nov. 20 Zaporizhia city/district aggregate is now disaggregated in the normalized view into one death in Zaporizhia city and one in Kushuhum, both on Nov. 20. A canonical split is recommended before mapping.",
     "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion.",
     "normalized_location_model": "The audit now separates the fields needed for a usable location record: settlement, administrative raion, territorial community, city district and venue/local-area description. This is a proposed normalized view only. It preserves the original canonical values and makes explicit where a settlement is source-confirmed, provisional or absent.",
     "external_gaps": "The separate audit now consolidates 12 source-confirmed potential omission leads totalling 24 reported deaths: the Oct. 8 Dnipropetrovsk cluster (two in Vasylkivka community and one in Chervonohryhorivka community), the Oct. 11 Kharkiv-region cluster (five across Pisochyn, Kharkiv and near Makarykha), the Oct. 12 Lozova death, the Oct. 13–14 Dnipropetrovsk regional cluster (three deaths, one unallocated), Kremenchuk (two), Rzhyshchiv (three), Chabany (three), Chernihiv (one) and Teplodar (three). These are not canonical additions. Several need final date, exact-site, identity or scope reconciliation before inclusion."
@@ -16604,18 +16605,18 @@
         }
       ],
       "date_audit": {
-        "status": "overnight_or_reporting_window_unresolved",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-20",
         "incident_id_date_matches_field": true,
-        "reconciled": false,
+        "reconciled": true,
         "candidate_incident_dates": [
-          "2026-11-20",
-          "2026-11-21"
+          "2026-11-20"
         ],
-        "review_note": "The Zaporizhia Regional Administration's Nov. 21 bulletin reports two deaths across the city and district during the preceding 24 hours. It does not identify the exact incident times or allocate the deaths to separate sites. Nov. 20 is the ledger's current date, but the reporting window can include early Nov. 21. Keep the cluster date unresolved and do not split the two deaths without site-level evidence."
+        "review_note": "Suspilne's updated report explicitly dates the regional attack tally to Nov. 20 and identifies both fatalities by settlement. The Nov. 21 publication time is not the incident date.",
+        "recommended_incident_date": "2026-11-20"
       },
       "location_audit": {
-        "status": "aggregate_city_and_district_not_single_settlement",
+        "status": "aggregate_disaggregated_by_primary_source; split_recommended",
         "candidate": null,
         "candidates": [],
         "district_field_semantics": "missing",
@@ -16628,15 +16629,57 @@
           "venue_or_local_area": null,
           "composite_urban_districts": null,
           "settlement_status": "aggregate_not_single_settlement",
-          "aggregate_scope": "Zaporizhia city and Zaporizhia district"
+          "aggregate_scope": "Two separate fatalities in Zaporizhia city and Kushuhum on Nov. 20",
+          "location_split": [
+            {
+              "incident_date": "2026-11-20",
+              "settlement": "Zaporizhia",
+              "region": "Zaporizhia region",
+              "deaths": 1,
+              "victim": "56-year-old man",
+              "site": "Enterprise and preschool struck by UAV",
+              "urban_district": null,
+              "settlement_status": "city_confirmed_district_not_reported"
+            },
+            {
+              "incident_date": "2026-11-20",
+              "settlement": "Kushuhum",
+              "administrative_raion": "Zaporizhia Raion",
+              "region": "Zaporizhia region",
+              "deaths": 1,
+              "victim": "59-year-old man",
+              "site": "FPV drone strike",
+              "settlement_status": "settlement_confirmed"
+            }
+          ]
         },
-        "review_note": "The record covers two deaths reported across Zaporizhia city and Zaporizhia district, but the sources do not allocate each death to a specific settlement or site. The current settlement field 'Zaporizhia city and district' is an aggregate label, not a settlement. Keep it as an aggregate geography and do not map it as a single city point."
+        "review_note": "Suspilne's 11:00 update on Nov. 21 disaggregates the two deaths: a 59-year-old man killed in Kushuhum by an FPV drone and a 56-year-old man killed in Zaporizhia city when a UAV hit an enterprise and preschool. These are separate settlement-level incidents within the Nov. 20 regional casualty total. Do not map the two deaths to one aggregate point. A canonical split into two incident records is recommended for geospatial accuracy."
       },
       "overlap_note": null,
       "review_flags": [
         "settlement_field_contains_aggregate_scope"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Suspilne Zaporizhzhia, updated 11:00 on Nov. 21",
+          "url": "https://suspilne.media/zaporizhzhia/1455707-vijska-rf-minuloi-dobi-zavdali-majze-490-udariv-po-48-naselenih-punktah-zaporizkoi-oblasti-e-zagibli-ta-poraneni/",
+          "supports": [
+            "incident_date",
+            "two_death_total",
+            "Zaporizhia_city_death",
+            "Kushuhum_death",
+            "site"
+          ]
+        },
+        {
+          "publisher": "Zaporizhia Regional Military Administration, Ivan Fedorov",
+          "url": "https://t.me/ivan_fedorov_zp/",
+          "supports": [
+            "Nov20_regional_casualty_total"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-DON-STEPANIIVKA-2026-11-21-CIVILIAN",
