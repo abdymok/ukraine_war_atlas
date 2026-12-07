@@ -16,3 +16,5 @@ Preserved:
 - The existing register PR history.
 
 No register file was changed. No deployment was made. No merge or pull request was created for this prototype branch.
+
+README follow-up: added a rendered preview link and recorded the successful register Actions run on merged commit `6a65f10`.
