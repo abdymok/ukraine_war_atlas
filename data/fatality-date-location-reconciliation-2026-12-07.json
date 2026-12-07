@@ -209,7 +209,166 @@
     "normalized_settlement_unassigned_records": 27,
     "normalized_settlement_unassigned_after_confirmed_candidate_resolutions": 25,
     "date_field_correction_recommendations": 2,
-    "records_missing_district_without_unique_geography_candidate": 20
+    "records_missing_district_without_unique_geography_candidate": 20,
+    "unresolved_settlement_precision": {
+      "total": 19,
+      "raion_or_community_or_corridor_known": 15,
+      "region_or_undisclosed_site_only": 4,
+      "records": [
+        {
+          "incident_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS",
+          "incident_date": "2026-10-09",
+          "region": "Dnipropetrovsk region",
+          "raion": "Synelnykove Raion",
+          "community_or_district": "Synelnykove district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE",
+          "incident_date": "2026-10-21",
+          "region": "Zaporizhia region",
+          "raion": "Zaporizhia district",
+          "community_or_district": "Zaporizhia district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-DNE-NIKOPOL-MARHANETS-2026-10-22-RESIDENTIAL-SHELLING",
+          "incident_date": "2026-10-22",
+          "region": "Dnipropetrovsk region",
+          "raion": "Nikopol Raion",
+          "community_or_district": "Marhanets community, Nikopol district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-SUM-KONOTOP-2026-10-24-FARM-DRONE-STRIKE",
+          "incident_date": "2026-10-24",
+          "region": "Sumy region",
+          "raion": "Konotop Raion",
+          "community_or_district": "Konotop district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER",
+          "incident_date": "2026-10-25",
+          "region": "Dnipropetrovsk region",
+          "raion": null,
+          "community_or_district": null,
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-10-30-ATTACK",
+          "incident_date": "2026-10-30",
+          "region": "Dnipropetrovsk region",
+          "raion": "Nikopol district",
+          "community_or_district": "Nikopol district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-DNE-DNIPRO-DISTRICT-2026-10-31-OVERNIGHT-ATTACK",
+          "incident_date": "2026-10-31",
+          "region": "Dnipropetrovsk region",
+          "raion": "Dnipro Raion",
+          "community_or_district": "Dnipro district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-KYI-BROVARY-DISTRICT-2026-11-06-OVERNIGHT",
+          "incident_date": "2026-11-06",
+          "region": "Kyiv region",
+          "raion": "Brovary Raion",
+          "community_or_district": "Brovary district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-RIV-SARNY-DISTRICT-2026-11-06-DRONE-ATTACK",
+          "incident_date": "2026-11-06",
+          "region": "Rivne region",
+          "raion": "Sarny district",
+          "community_or_district": "Sarny district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-08-ATTACK",
+          "incident_date": "2026-11-08",
+          "region": "Dnipropetrovsk region",
+          "raion": "Nikopol Raion",
+          "community_or_district": "Nikopol district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-KYI-VYSHHOROD-DISTRICT-2026-11-09-RESIDENTIAL",
+          "incident_date": "2026-11-09",
+          "region": "Kyiv region",
+          "raion": "Vyshhorod district",
+          "community_or_district": "Vyshhorod district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-DNE-MARGANETS-COMMUNITY-2026-11-10-DRONE-HOME",
+          "incident_date": "2026-11-10",
+          "region": "Dnipropetrovsk region",
+          "raion": "Nikopol Raion",
+          "community_or_district": "Marhanets community",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-ZAP-ZAPORIZHIA-DISTRICT-2026-11-12-PASSENGER-BUS",
+          "incident_date": "2026-11-12",
+          "region": "Zaporizhia region",
+          "raion": "Zaporizhia Raion",
+          "community_or_district": "Zaporizhia district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-CHN-CHERNIHIV-REGION-2026-11-19-ENERGY-ATTACK",
+          "incident_date": "2026-11-19",
+          "region": "Chernihiv region",
+          "raion": null,
+          "community_or_district": null,
+          "location_detail": "Chernihiv region energy infrastructure; exact settlement not identified in the source chain"
+        },
+        {
+          "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-20-ATTACK",
+          "incident_date": "2026-11-20",
+          "region": "Dnipropetrovsk region",
+          "raion": "Nikopol Raion",
+          "community_or_district": "Nikopol district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-ODE-ODESA-DISTRICT-2026-11-24-EVENING",
+          "incident_date": "2026-11-24",
+          "region": "Odesa region",
+          "raion": "Odesa district",
+          "community_or_district": "Odesa district",
+          "location_detail": null
+        },
+        {
+          "incident_id": "UA-ODE-ODESA-REGION-2026-11-26-OVERNIGHT-ATTACK",
+          "incident_date": "2026-11-26",
+          "region": "Odesa region",
+          "raion": null,
+          "community_or_district": null,
+          "location_detail": "Odesa and surrounding suburbs; exact settlement not identified"
+        },
+        {
+          "incident_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK",
+          "incident_date": "2026-11-29",
+          "region": "Vinnytsia region",
+          "raion": null,
+          "community_or_district": null,
+          "location_detail": "Vinnytsia region residential building and nearby minibus fire; exact settlement not identified"
+        },
+        {
+          "incident_id": "UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE",
+          "incident_date": "2026-12-05",
+          "region": "Khmelnytsky region",
+          "raion": "Khmelnytskyi Raion",
+          "community_or_district": "Khmelnytsky district",
+          "location_detail": null
+        }
+      ]
+    }
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
