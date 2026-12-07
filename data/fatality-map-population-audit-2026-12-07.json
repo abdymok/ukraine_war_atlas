@@ -1,0 +1,70 @@
+{
+  "title": "Fatality map population and placement audit",
+  "generated_on": "2026-12-07",
+  "status": "prototype_review_only_not_deployed",
+  "source_ledger": {
+    "repository": "abdymok/40",
+    "branch": "main",
+    "path": "fatality-ledger/incidents.json",
+    "scope": "scope_classification=civilian"
+  },
+  "source_crosswalk": {
+    "repository": "abdymok/ukraine_war_atlast",
+    "branch": "prototype/layer-toggle-2026-12-07",
+    "path": "data/settlement-crosswalk-audit-2026-12-07.json"
+  },
+  "source_four_city_audit": {
+    "repository": "abdymok/ukraine_war_atlast",
+    "branch": "prototype/layer-toggle-2026-12-07",
+    "path": "data/four-city-fatality-reference-audit-2026-12-07.json"
+  },
+  "source_remaining_resolution": {
+    "repository": "abdymok/ukraine_war_atlast",
+    "branch": "prototype/layer-toggle-2026-12-07",
+    "path": "data/remaining-fatality-geography-review-2026-12-07.json"
+  },
+  "summary": {
+    "civilian_deaths_in_map_population": 485,
+    "incident_records": 233,
+    "deaths_with_named_settlement": 462,
+    "deaths_without_settlement_name": 23,
+    "unique_settlement_candidate_deaths": 314,
+    "city_level_references_recovered_for_kyiv_and_zaporizhia": 108,
+    "previously_ambiguous_deaths": 28,
+    "previously_unmatched_deaths": 12,
+    "four_city_reference_cohort_deaths": 154,
+    "additional_unique_settlement_deaths_added_to_map": 268,
+    "remaining_40_screened_deaths_point_plotted": 32,
+    "point_plotted_deaths": 454,
+    "not_point_plotted_deaths": 31,
+    "not_point_plotted_breakdown": {
+      "community_or_parent_reference_only": 5,
+      "unresolved_settlement_or_regional_aggregate": 3,
+      "no_settlement_name": 23
+    },
+    "hollow_reference_deaths": 3
+  },
+  "reconciliation": {
+    "named_settlement_deaths": "314 unique settlement candidates + 108 city-level references + 40 previously ambiguous/unmatched = 462",
+    "four_city_cohort": "Kyiv 56 + Zaporizhia 52 + Dnipro 27 + Kharkiv 19 = 154",
+    "unique_settlement_cohort": "314 total, including 46 Dnipro/Kharkiv deaths already in the four-city map; 268 additional deaths added",
+    "remaining_40": "26 strong settlement candidates + 2 provisional settlement candidates + 3 exact settlement identities recovered + 1 near-settlement reference + 5 parent-only + 3 unresolved = 40",
+    "total": "454 point-plotted + 31 not point-plotted = 485"
+  },
+  "placement_method": {
+    "one_dot_per_documented_civilian_death": true,
+    "city_level_references": "OCHA COD-AB v05 administrative reference points",
+    "settlement_level_references": "KATOTTH settlement identities with OpenStreetMap or published settlement reference coordinates",
+    "provisional_and_near_references": "Hollow crimson dots",
+    "parent_only_and_unresolved": "Not point-plotted until suitable administrative geometry or further source evidence is available",
+    "no_settlement_name_group": "Retained as a separate unplaced group",
+    "impact_coordinates": "No administrative or settlement reference point is presented as an exact incident-impact coordinate"
+  },
+  "exclusions_and_safeguards": [
+    "The 72 deaths at the Komyshuvakha underground school remain outside this civilian-only map population pending person-level scope reconciliation because the incident is classified mixed_non_combatant.",
+    "The two Balabyne deaths are included as civilian deaths near the empty former underground school, not inside the facility.",
+    "No original ledger records were edited.",
+    "No changes were made to main.",
+    "No deployment was performed."
+  ]
+}
