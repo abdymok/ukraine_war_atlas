@@ -300,7 +300,11 @@
           "sources": [
             "https://www.pravda.com.ua/eng/news/2026/11/11/8062304/",
             "https://ukraine-evidence.org/case-files/cf-36",
-            "https://zmina.info/en/news-en/four-killed-and-11-injured-in-russian-strike-on-chornomorsk-market-in-odesa-oblast/"
+            "https://zmina.info/en/news-en/four-killed-and-11-injured-in-russian-strike-on-chornomorsk-market-in-odesa-oblast/",
+            "https://od.cmr.gov.ua/documents/379382-pro-ogolosennia-dnia-zalobi-na-teritoriyi-cornomorskoyi-miskoyi-teritorialnoyi-gromadi",
+            "https://od.cmr.gov.ua/news/379379-na-teritoriyi-cornomorskoyi-miskoyi-teritorialnoyi-gromadi-ogolosujetsia-den-zalobi-za-zagiblimi",
+            "https://suspilne.media/odesa/1450199-armia-rf-atakuvala-rinok-u-cornomorsku-e-zagibla-ludina-ta-poraneni/",
+            "https://suspilne.media/odesa/1450321-pisla-udaru-rf-po-rinku-v-cornomorsku-v-likarni-pomerli-se-dvoe-ludej/"
           ]
         }
       ],
@@ -711,35 +715,6 @@
         "https://sinrada.gov.ua/news/dmitro-zrazhevskij-pro-situaciyu-v-misti-1173"
       ],
       "reconciliation_status": "matched existing incident; official municipal mourning notice confirms the later final toll"
-    },
-    {
-      "mourning_date": "2026-11-12",
-      "declaring_authorities_or_places": [
-        "Chornomorsk community"
-      ],
-      "attack_dates_referenced": [
-        "2026-11-11"
-      ],
-      "incidents_to_reconcile": [
-        {
-          "settlement": "Chornomorsk",
-          "incident_date": "2026-11-11",
-          "venue": "Central market",
-          "reported_deaths_at_incident": 4,
-          "ledger_status": "matched_existing_ledger_record_UA-ODE-CHORNOMORSK-2026-11-11-MARKET",
-          "sources": [
-            "https://od.cmr.gov.ua/documents/379382-pro-ogolosennia-dnia-zalobi-na-teritoriyi-cornomorskoyi-miskoyi-teritorialnoyi-gromadi",
-            "https://od.cmr.gov.ua/news/379379-na-teritoriyi-cornomorskoyi-miskoyi-teritorialnoyi-gromadi-ogolosujetsia-den-zalobi-za-zagiblimi",
-            "https://suspilne.media/odesa/1450199-armia-rf-atakuvala-rinok-u-cornomorsku-e-zagibla-ludina-ta-poraneni/",
-            "https://suspilne.media/odesa/1450321-pisla-udaru-rf-po-rinku-v-cornomorsku-v-likarni-pomerli-se-dvoe-ludej/"
-          ],
-          "important_caveat": "The municipal order and Suspilne updates document the toll progression for one market attack. Do not split the successive hospital deaths into separate incidents."
-        }
-      ],
-      "source_urls": [
-        "https://od.cmr.gov.ua/documents/379382-pro-ogolosennia-dnia-zalobi-na-teritoriyi-cornomorskoyi-miskoyi-teritorialnoyi-gromadi"
-      ],
-      "reconciliation_status": "matched existing incident; municipal order and local reporting corroborate the market venue and final toll"
     },
     {
       "mourning_date": "2026-11-19",
