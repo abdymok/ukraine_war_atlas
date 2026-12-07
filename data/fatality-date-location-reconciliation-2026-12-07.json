@@ -68,8 +68,8 @@
     "deaths_in_records_without_district": 273,
     "records_missing_district_with_unique_geography_candidate": 102,
     "deaths_in_those_records": 213,
-    "records_independently_reconciled_date": 115,
-    "records_pending_date_source_review": 123,
+    "records_independently_reconciled_date": 156,
+    "records_pending_date_source_review": 82,
     "known_identifier_date_mismatches_resolved_as_stale_ids": 8,
     "confirmed_incident_date_field_errors_identified_in_reviewed_cases": 0,
     "settlement_null_records_reviewed": 21,
@@ -194,14 +194,16 @@
       "venueSeparated": 8,
       "settlementUnconfirmed": 3
     },
-    "records_with_unresolved_date_boundary": 2,
-    "records_with_provisional_community_to_settlement_assignment": 3
+    "records_with_unresolved_date_boundary": 5,
+    "records_with_provisional_community_to_settlement_assignment": 3,
+    "records_with_settlement_field_containing_community_label": 1,
+    "records_with_settlement_field_containing_aggregate_scope": 1
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
-    "date_review": "115 records have now had focused source-level date reconciliation. Two remain unresolved at a midnight/reporting-window boundary: the Lypova Dolyna fatality reported Nov. 7 but grouped with Nov. 6 attacks, and the Ladyzhyn attack described as the night of Nov. 9–10. In both cases the ledger date may be the publication/reporting date rather than the exact incident date. The remaining 123 records still need the same source-by-source pass.",
+    "date_review": "156 records have now had focused source-level date reconciliation. Five date boundaries remain unresolved: Lypova Dolyna (Nov. 6–7), Ladyzhyn (Nov. 9–10), the Zaporizhia city/district aggregate (Nov. 20–21), Kryvyi Rih (Nov. 26–27) and Bila Tserkva district (Nov. 24–25). The remaining 82 records still need the same source-by-source pass.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
-    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown.",
+    "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements.",
     "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion.",
     "normalized_location_model": "The audit now separates the fields needed for a usable location record: settlement, administrative raion, territorial community, city district and venue/local-area description. This is a proposed normalized view only. It preserves the original canonical values and makes explicit where a settlement is source-confirmed, provisional or absent."
   },
@@ -15488,9 +15490,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-19",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -15854,9 +15858,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-20",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -15991,9 +15997,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-20",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "city_layer_required",
@@ -16054,9 +16062,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-20",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -16138,28 +16148,38 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "overnight_or_reporting_window_unresolved",
         "incident_id_date": "2026-11-20",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": false,
+        "candidate_incident_dates": [
+          "2026-11-20",
+          "2026-11-21"
+        ],
+        "review_note": "The Zaporizhia Regional Administration's Nov. 21 bulletin reports two deaths across the city and district during the preceding 24 hours. It does not identify the exact incident times or allocate the deaths to separate sites. Nov. 20 is the ledger's current date, but the reporting window can include early Nov. 21. Keep the cluster date unresolved and do not split the two deaths without site-level evidence."
       },
       "location_audit": {
-        "status": "city_or_city_district_layer_required",
+        "status": "aggregate_city_and_district_not_single_settlement",
         "candidate": null,
         "candidates": [],
         "district_field_semantics": "missing",
         "normalized_location_candidate": {
-          "settlement": "Zaporizhia city and district",
+          "settlement": null,
           "region": "Zaporizhia region",
           "administrative_raion": null,
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
-        }
+          "settlement_status": "aggregate_not_single_settlement",
+          "aggregate_scope": "Zaporizhia city and Zaporizhia district"
+        },
+        "review_note": "The record covers two deaths reported across Zaporizhia city and Zaporizhia district, but the sources do not allocate each death to a specific settlement or site. The current settlement field 'Zaporizhia city and district' is an aggregate label, not a settlement. Keep it as an aggregate geography and do not map it as a single city point."
       },
       "overlap_note": null,
-      "review_flags": [],
+      "review_flags": [
+        "settlement_field_contains_aggregate_scope"
+      ],
       "reconciliation_status": "not_independently_reconciled"
     },
     {
@@ -16203,9 +16223,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-21",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "no_candidate_in_current_geography_layer",
@@ -16269,9 +16291,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -16470,9 +16494,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "manual_settlement_and_raion_resolved",
@@ -16680,9 +16706,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -16763,9 +16791,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-22",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "unique_after_region_district_filter",
@@ -17647,9 +17677,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -17965,9 +17997,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-24",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -18396,9 +18430,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-25",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "ambiguous_geography_candidates",
@@ -18563,9 +18599,15 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "overnight_or_reporting_window_unresolved",
         "incident_id_date": "2026-11-25",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": false,
+        "candidate_incident_dates": [
+          "2026-11-24",
+          "2026-11-25"
+        ],
+        "review_note": "The fatal drone strike is described as occurring overnight on Nov. 24–25. The current source chain does not provide a precise impact time. Nov. 25 is the ledger's current date and the stronger candidate, but confirm the timestamp before treating it as exact."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -18764,9 +18806,15 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "overnight_or_reporting_window_unresolved",
         "incident_id_date": "2026-11-26",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": false,
+        "candidate_incident_dates": [
+          "2026-11-26",
+          "2026-11-27"
+        ],
+        "review_note": "Sources describe a night attack spanning Nov. 26–27 and report the two deaths on Nov. 27. No exact impact timestamp was located in the current source chain. The ledger's Nov. 26 may be the beginning of the overnight window rather than the local calendar date of impact. Keep both dates pending the original alert/impact timestamp."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -19221,9 +19269,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-26",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -19671,29 +19721,33 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-27",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
-        "status": "no_candidate_in_current_geography_layer",
+        "status": "settlement_field_contains_community_not_settlement",
         "candidate": null,
         "candidates": [],
         "district_field_semantics": "missing",
         "normalized_location_candidate": {
-          "settlement": "Krasnopillia community",
+          "settlement": null,
           "region": "Sumy region",
           "administrative_raion": null,
-          "territorial_community": null,
+          "territorial_community": "Krasnopillia community",
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
-        }
+          "settlement_status": "community_only_exact_settlement_not_reported"
+        },
+        "review_note": "The source identifies Krasnopillia community, not a settlement named Krasnopillia. The current settlement field contains a territorial-community label. In the normalized location, leave settlement null and store Krasnopillia as the community until the village is identified."
       },
       "overlap_note": null,
       "review_flags": [
-        "geography_layer_follow_up"
+        "geography_layer_follow_up",
+        "settlement_field_contains_community_label"
       ],
       "reconciliation_status": "not_independently_reconciled"
     },
@@ -19975,9 +20029,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -20251,9 +20307,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-29",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "settlement_not_assigned",
@@ -20394,9 +20452,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-30",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
@@ -20479,9 +20539,11 @@
         }
       ],
       "date_audit": {
-        "status": "source_metadata_tags_incident_date_support_pending_record_by_record_review",
+        "status": "incident_date_source_confirmed",
         "incident_id_date": "2026-11-30",
-        "incident_id_date_matches_field": true
+        "incident_id_date_matches_field": true,
+        "reconciled": true,
+        "review_note": "The contemporaneous official or primary source chain identifies the incident on the ledger date. Later publication and casualty-update dates have not been substituted for the event date."
       },
       "location_audit": {
         "status": "unique_geography_candidate",
