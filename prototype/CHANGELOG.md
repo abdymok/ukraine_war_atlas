@@ -18,3 +18,6 @@ Preserved:
 No register file was changed. No deployment was made. No merge or pull request was created for this prototype branch.
 
 README follow-up: added a rendered preview link and recorded the successful register Actions run on merged commit `6a65f10`.
+
+
+Reliability fix: embedded all five observation and geography datasets directly in the map HTML after the rendered preview failed on cross-origin GitHub data requests. The OCHA boundary layer remains a runtime request. If OCHA cannot be reached, the observation layer should still render without administrative boundaries.
