@@ -580,6 +580,68 @@
         "https://www.zoda.gov.ua/news/80907/11-zhovtnya-v-zaporizkiy-oblasti-ogolosheno-den-zhalobi.html"
       ],
       "reconciliation_status": "matched existing incident; early mourning notice documents an interim count and six missing people, while the final local toll and OHCHR verification remain distinct evidence series"
+    },
+    {
+      "mourning_date": "2026-10-08",
+      "declaring_authorities_or_places": [
+        "Kremenchuk"
+      ],
+      "attack_dates_referenced": [
+        "2026-10-07"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Kremenchuk",
+          "incident_date": "2026-10-07",
+          "venue": "Residential district and private-sector area. Regional police and contemporaneous reporting confirm the deaths in the Kremenchuk community. Exact building-level allocation is not established in the sources reviewed.",
+          "reported_deaths_at_incident": 2,
+          "fatality_context": "The mayor's mourning announcement and regional police confirm two civilian deaths. Police reporting gives the woman’s age inconsistently as 72 and 74 across updates. A later contemporaneous report identifies the male victim as 40. Do not create separate incident records from the interim updates.",
+          "ledger_status": "No Kremenchuk record and no Poltava-region record dated 7 October in the canonical 238-record ledger. The ledger's only Kremenchuk records in the checked file are dated 29 October and 4 December. High-priority potential omission.",
+          "priority": "high potential omission",
+          "sources": [
+            "https://npa.kremen.gov.ua/site/prescription?page=3&per-page=10",
+            "https://www.ukrinform.ua/amp/rubric-regions/4172075-u-kremencuci-8-zovtna-ogolosili-dnem-zalobi.html",
+            "https://pl.npu.gov.ua/news/na-poltavshchyni-dvi-liudyny-zahynuly-ta-semero-travmovani-politsiia-ta-sbu-dokumentuiut-naslidky-vorozhoho-obstrilu-kremenchutskoi-hromady",
+            "https://pl.npu.gov.ua/news/kilkist-postrazhdalykh-unaslidok-raketnoho-obstrilu-kremenchutskoi-hromady-zrosla-do-34-osib",
+            "https://suspilne.media/poltava/1421851-h-101-ta-iskanderi-atakuvali-kremencuk-dvoe-zagiblih-41-ludina-travmovana/",
+            "https://poltava.to/news/88492/"
+          ],
+          "important_caveat": "The attack also damaged a separate enterprise in Kremenchuk district. The deaths are attributed by the cited sources to the attack on Kremenchuk's residential area, not to that district enterprise. Keep the city incident separate from the district impact."
+        }
+      ],
+      "source_urls": [
+        "https://npa.kremen.gov.ua/site/prescription?page=3&per-page=10",
+        "https://www.ukrinform.ua/amp/rubric-regions/4172075-u-kremencuci-8-zovtna-ogolosili-dnem-zalobi.html"
+      ],
+      "reconciliation_status": "high-priority potential ledger omission; official mourning order metadata, mayor's announcement and regional police corroborate the incident"
+    },
+    {
+      "mourning_date": "2026-11-10",
+      "declaring_authorities_or_places": [
+        "Odesa"
+      ],
+      "attack_dates_referenced": [
+        "2026-11-09"
+      ],
+      "incidents_to_reconcile": [
+        {
+          "settlement": "Odesa",
+          "incident_date": "2026-11-09",
+          "venue": "Warehouse storing food supplies for kindergartens and schools",
+          "reported_deaths_at_incident": 3,
+          "ledger_status": "matched_existing_ledger_record_UA-ODE-ODESA-2026-11-09-FOOD-WAREHOUSE",
+          "sources": [
+            "https://suspilne.media/odesa/1448653-v-odesi-ogolosili-den-zalobi-za-zagiblimi-vnaslidok-ataki-rf-2/",
+            "https://www.pravda.com.ua/eng/news/2026/11/09/8061916/",
+            "https://en.interfax.com.ua/news/general/1233425.html"
+          ],
+          "important_caveat": "The mourning notice is a corroborating local discovery source for the existing warehouse incident. Do not create a second Odesa incident or count the citywide remembrance separately."
+        }
+      ],
+      "source_urls": [
+        "https://suspilne.media/odesa/1448653-v-odesi-ogolosili-den-zalobi-za-zagiblimi-vnaslidok-ataki-rf-2/"
+      ],
+      "reconciliation_status": "matched existing incident; local day-of-mourning notice corroborates the warehouse strike and venue"
     }
   ],
   "out_of_scope_or_contextual_hits": [
