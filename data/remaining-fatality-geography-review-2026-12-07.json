@@ -1,0 +1,535 @@
+{
+  "title": "Remaining civilian fatality settlement resolution review",
+  "generated_on": "2026-12-07",
+  "status": "review_only_not_production_not_yet_map_ready",
+  "scope": "The 40 deaths remaining after the four-city reconciliation: 28 previously ambiguous and 12 previously unmatched",
+  "source_ledger": {
+    "repository": "abdymok/40",
+    "branch": "main",
+    "path": "fatality-ledger/incidents.json",
+    "scope": "scope_classification=civilian"
+  },
+  "source_audit": {
+    "repository": "abdymok/ukraine_war_atlast",
+    "branch": "prototype/layer-toggle-2026-12-07",
+    "path": "data/settlement-crosswalk-audit-2026-12-07.json"
+  },
+  "method": "Resolve incident records individually using the recorded region, district, named community, and source descriptions. KATOTTH settlement candidates are candidate references only until matched to OCHA COD-AB geometry. Parent/community associations must not be rendered as exact incident locations. No source ledger records are modified.",
+  "summary": {
+    "total_deaths": 40,
+    "source_audit_statuses": {
+      "ambiguous_deaths": 28,
+      "unmatched_deaths": 12
+    },
+    "strong_settlement_candidates": 26,
+    "provisional_settlement_candidates": 2,
+    "exact_settlement_identity_recovered": 3,
+    "parent_reference_only": 5,
+    "unresolved": 4
+  },
+  "map_rules": {
+    "one_dot_per_documented_death": true,
+    "coordinates_are_reference_anchors_not_impact_points": true,
+    "parent_only_records_require_distinct_precision_style": true,
+    "unresolved_records_remain_unplaced": true,
+    "do_not_infer_missing_district_or_facility": true
+  },
+  "incidents": [
+    {
+      "incident_id": "UA-DON-BILENKE-2026-10-08-FAB-STRIKE",
+      "incident_date": "2026-10-08",
+      "settlement": "Bilenke",
+      "region": "Donetsk region",
+      "district": null,
+      "documented_deaths": 3,
+      "incident_description": "A separate Russian strike hit Bilenke, a settlement in Kramatorsk community, on Oct. 8. Three residents were killed. Kramatorsk City Council's Oct. 9 incident-by-incident recap lists a 10:10 strike by two FAB-250 bombs and one FAB-500 that killed two men born in 1975 and 1976 and a woman born in 1955, damaging 22 houses. The council's Oct. 8 memorial statement and Suspilne Donbas identify the three deaths as occurring in Bilenke. This is separate from the 10:00 bus strike in central Kramatorsk and the 18:40 FPV strike on a car.",
+      "source_urls": [
+        "https://krm.gov.ua/35-lyudej-vbyla-rosiya-u-kramatorsku-8-zhovtnya-zavtra-u-gromadi-ogolosheno-den-zhaloby/",
+        "https://krm.gov.ua/mynuloyi-doby-8-zhovtnya-kramatorsk-zaznav-18-obstriliv-35-zagyblyh-ta-22-poranenyh/",
+        "https://suspilne.media/donbas/1423309-fragmenti-treba-zbirati-vsi-dokupi-u-kramatorsku-trivae-identifikacia-30-zagiblih-cerez-udar-po-avtobusah/",
+        "https://www.rbc.ua/rus/news/rf-vbila-30-lyudey-udarom-avtobusu-kramatorsku-1791453837.html",
+        "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-9-zhovtnia-09-10-26"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA14120090020044386",
+      "basis": "Donetsk region; Kramatorsk community identified in the incident description",
+      "note": "Separates this record from same-name Bilenke in Zaporizhia"
+    },
+    {
+      "incident_id": "UA-DNE-NIKOPOL-POKROVSKE-2026-10-10-DRONE-BOY",
+      "incident_date": "2026-10-10",
+      "settlement": "Pokrovske",
+      "region": "Dnipropetrovsk region",
+      "district": "Pokrovske community, Nikopol district",
+      "documented_deaths": 1,
+      "incident_description": "Russian drone dropped a munition on the Pokrovske community in Nikopol district on Oct. 10, killing an 11-year-old boy and injuring two other children, aged 12 and 10.",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/10/8057359/",
+        "https://www.ukrinform.ua/rubric-regions/4173032-na-dnipropetrovini-cerez-vorozu-ataku-zaginuv-hlopcik-se-dvoe-ditej-poraneni.html"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA12080110010027403",
+      "basis": "Pokrovske community, Nikopol district"
+    },
+    {
+      "incident_id": "UA-KHA-LOZOVA-2026-10-22-CENTRAL-MARKET",
+      "incident_date": "2026-10-22",
+      "settlement": "Lozova",
+      "region": "Kharkiv region",
+      "district": null,
+      "documented_deaths": 5,
+      "incident_description": "Russian strike hit the crowded central market in Lozova at lunchtime. Two women were killed at the scene. A third woman died in hospital on Oct. 23, a man died from his injuries by Oct. 24, and another injured man died by Oct. 25. The locally reported final toll is five (three women and two men). OHCHR's October report independently verifies four civilians (two women and two men); the one-death difference is the third locally reported woman who died in hospital on Oct. 23 and is not in the UN-verified tally. This discrepancy remains unresolved. This is separate from the Oct. 24 warehouse strike, which killed another man.",
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-ato/4177082-russian-forces-strike-market-in-lozova-casualties-reported.html",
+        "https://en.interfax.com.ua/news/general/1225020-amp.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/22/8059213/",
+        "https://ukraine-evidence.org/case-files/cf-24",
+        "https://suspilne.media/kharkiv/1436119-kilkist-zagiblih-cerez-udar-po-rynku-v-lozovij-zrosla-pomer-se-odin-colovik/",
+        "https://t.me/Zelenskiy_Sergiy/12783",
+        "https://www.ukrinform.ua/rubric-regions/4177908-u-likarni-pomer-colovik-akij-zaznav-poranen-unaslidok-udaru-po-rynku-v-lozovij.html",
+        "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA63100050010081626",
+      "basis": "Named central market in the city of Lozova; city candidate is the Lozova Raion feature"
+    },
+    {
+      "incident_id": "UA-KHA-LYMANIVKA-2026-10-22-ATTACK",
+      "incident_date": "2026-10-22",
+      "settlement": "Lymanivka",
+      "region": "Kharkiv region",
+      "district": "Lozova community",
+      "documented_deaths": 1,
+      "incident_description": "Russian attack killed a 42-year-old woman in Lymanivka, Lozova community, and damaged four private houses.",
+      "source_urls": [
+        "https://kharkivoda.gov.ua/news/137640",
+        "https://suspilne.media/amp/kharkiv/1433655-limanivka-lozivskogo-rajonu-zaznala-rosijskogo-udaru-zaginula-zinka-sered-postrazdalih-diti/",
+        "https://www.ukrinform.ua/rubric-regions/4176937-na-harkivsini-cerez-udari-rf-odna-ludina-zaginula-i-se-15-postrazdali.html",
+        "https://www.pravda.com.ua/news/2026/10/22/8059166/",
+        "https://nakypilo.ua/novyny/naslidky-obstriliv-kharkivshchyny-zahynula-zhinka-postrazhdaly-ponad-15-doroslykh-i-ditei/",
+        "https://t.me/synegubov/26867",
+        "https://t.me/police_kh_region/59378"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA63100050040061549",
+      "basis": "Lozova community; candidate in Lozova Raion"
+    },
+    {
+      "incident_id": "UA-KHA-LOZOVA-2026-10-24-WAREHOUSE-MISSILE",
+      "incident_date": "2026-10-24",
+      "settlement": "Lozova",
+      "region": "Kharkiv region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "Russian missile strike hit a warehouse building in Lozova on Oct. 24, killing a 45-year-old man and injuring two men aged 26 and 43. A 37-year-old woman also required medical attention for an acute stress reaction.",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1225605.html",
+        "https://www.ukrinform.net/amp/rubric-ato/4177789-russian-missile-strike-on-lozova-kills-one-person-and-injures-two-others.html"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA63100050010081626",
+      "basis": "Named warehouse in the city of Lozova; city candidate is the Lozova Raion feature"
+    },
+    {
+      "incident_id": "UA-DON-NOVODONETSKE-2026-10-28-ATTACK",
+      "incident_date": "2026-10-27",
+      "settlement": "Novodonetske",
+      "region": "Donetsk region",
+      "district": "Kramatorsk district",
+      "documented_deaths": 1,
+      "incident_description": "A Russian attack killed one person in Novodonetske on Oct. 27, according to Donetsk regional police's Oct. 28 morning report. Filashkin also reported the death in his Oct. 28 update.",
+      "source_urls": [
+        "https://t.me/VadymFilashkin/18948?single",
+        "https://dn.npu.gov.ua/news/vnaslidok-obstriliv-donechchyny-zahynulo-dvoie-liudei-shche-troie-zaznaly-poranen"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA14120150010028915",
+      "basis": "Kramatorsk district narrows the candidates to Kramatorsk Raion"
+    },
+    {
+      "incident_id": "UA-DON-BILENKE-2026-11-02-FPV",
+      "incident_date": "2026-11-02",
+      "settlement": "Bilenke",
+      "region": "Donetsk region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "Russian FPV drones struck near a DTEK vehicle in Bilenke, killing one person.",
+      "source_urls": [
+        "https://t.me/VadymFilashkin/19038",
+        "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
+        "https://interfax.com.ua/news/general/1230312-amp.html"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA14120090020044386",
+      "basis": "Donetsk region; official police source identifies Bilenke in Kramatorsk community"
+    },
+    {
+      "incident_id": "UA-KYI-HOTIV-2026-11-03-PRIVATE-HOUSE",
+      "incident_date": "2026-11-03",
+      "settlement": "Hotiv",
+      "region": "Kyiv region",
+      "district": "Obukhiv district",
+      "documented_deaths": 1,
+      "incident_description": "A Russian drone struck and destroyed a private house in Hotiv, killing a 14-year-old child and injuring one parent.",
+      "source_urls": [
+        "https://koda.gov.ua/vnaslidok-udaru-rosijskogo-drona-v-obuhivskomu-rajoni-zagynula-14-richna-dytyna/",
+        "https://www.ukrinform.net/rubric-ato/4180942-russian-drone-hits-house-in-kyiv-region-14yearold-child-killed.html"
+      ],
+      "status": "exact_settlement_identity_recovered_pending_ocha_geometry",
+      "pcode": "UA32120170080064470",
+      "basis": "Kyiv Regional Military Administration explicitly identifies the village of Hotiv, Obukhiv district"
+    },
+    {
+      "incident_id": "UA-DON-SERHIIVKA-2026-11-04-AIRSTRIKE",
+      "incident_date": "2026-11-04",
+      "settlement": "Serhiivka",
+      "region": "Donetsk region",
+      "district": "Kramatorsk district",
+      "documented_deaths": 2,
+      "incident_description": "Russian airstrike on Serhiivka on Nov. 4 killed two civilians and injured others. These deaths are separate from the two people killed in Yasnohirka on the same date.",
+      "source_urls": [
+        "https://dn.npu.gov.ua/news/chotyry-liudyny-zahynuly-piatero-zaznaly-poranen-naslidky-masovanykh-obstriliv-donechchyny",
+        "https://www.ukrinform.ua/rubric-regions/4181599-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA14120010050096041",
+      "basis": "Kramatorsk district narrows the four candidates to Kramatorsk Raion"
+    },
+    {
+      "incident_id": "UA-KHE-ANTONIVKA-2026-11-04-DRONE-ATTACK",
+      "incident_date": "2026-11-04",
+      "settlement": "Antonivka",
+      "region": "Kherson region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "Russian drone attack killed a man in Antonivka at about 16:00 on Nov. 4, according to Kherson City Military Administration head Yaroslav Shanko. The man's identity was being established.",
+      "source_urls": [
+        "https://www.facebook.com/yaroslav.shanko/posts/pfbid02HxkkrhhYH51xYzYzfjiF31L4EfP6BbhsPMLWJPCWggKEHAARgxzLHBRxAgU37EJbl",
+        "https://t.me/olexandrprokudin/16156",
+        "https://suspilne.media/kherson/1445095-u-peredmisti-hersona-antonivci-cerez-ataku-drona-rf-zaginuv-colovik/",
+        "https://www.ukrinform.ua/rubric-regions/4181527-vorozij-dron-vdariv-po-antonivci-na-hersonsini-zaginuv-colovik.html",
+        "https://www.pravda.com.ua/eng/news/2026/11/04/8061293/"
+      ],
+      "status": "provisional_candidate_needs_context_check",
+      "pcode": "UA65100150020050619",
+      "alternative_pcodes": [
+        "UA65060130020015575",
+        "UA65080150200063448"
+      ],
+      "basis": "Kherson City Military Administration head reports the death in Antonivka, but the ledger has no district; Kherson Raion candidate is geographically plausible but not yet confirmed"
+    },
+    {
+      "incident_id": "UA-ZAP-BILENKE-2026-11-04-RSZO",
+      "incident_date": "2026-11-04",
+      "settlement": "Bilenke",
+      "region": "Zaporizhia region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "Russian multiple-launch rocket system struck a private house in Bilenke, killing a 54-year-old woman.",
+      "source_urls": [
+        "https://zp.npu.gov.ua/news/troie-liudei-zahynuly-shche-odnyn-cholovik-otrymav-poranennia-vnaslidok-rosiiskykh-obstriliv-na-zaporizhzhi-politsiia-dokumentuie-naslidky-voiennykh-zlochyniv-rosiian",
+        "https://1news.zp.ua/try-lyudyny-zagynuly-pid-vorozhymy-udaramy-buly-53-mista-ta-sela-zaporizkoyi-oblasti/"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA23060010010065997",
+      "basis": "Zaporizhia region and Zaporizhia district"
+    },
+    {
+      "incident_id": "UA-DON-BILENKE-2026-11-07-GUIDED-BOMBS",
+      "incident_date": "2026-11-07",
+      "settlement": "Bilenke",
+      "region": "Donetsk region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "Russian guided-bomb strikes in Bilenke killed one person on Nov. 7 and injured two. The regional administration described two strikes in the settlement.",
+      "source_urls": [
+        "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-8-lystopada",
+        "https://www.pravda.com.ua/eng/news/2026/11/08/8061775/"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA14120090020044386",
+      "basis": "Donetsk region; regional administration source identifies Bilenke"
+    },
+    {
+      "incident_id": "UA-KHA-BEZRUKY-2026-11-07-FPV-CAR",
+      "incident_date": "2026-11-07",
+      "settlement": "Near Bezruky",
+      "region": "Kharkiv region",
+      "district": "Derhachi community",
+      "documented_deaths": 1,
+      "incident_description": "A Russian FPV drone struck a moving car on the Derhachi–Kozacha Lopan road near Bezruky, killing a woman passenger. The driver was not injured.",
+      "source_urls": [
+        "https://t.me/prokuratura_kharkiv/31264",
+        "https://suspilne.media/kharkiv/1447439-na-harkivsini-7-listopada-fpv-dron-vluciv-v-avtomobil-zaginula-pasazirka/"
+      ],
+      "status": "near_settlement_parent_reference_only",
+      "parent": "Derhachi community, Kharkiv region",
+      "basis": "Official prosecutor report says road from Derhachi to Kozacha Lopan near Bezruky; no impact coordinate"
+    },
+    {
+      "incident_id": "UA-DON-BILENKE-2026-11-12-ATTACK",
+      "incident_date": "2026-11-12",
+      "settlement": "Bilenke",
+      "region": "Donetsk region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "Russian attacks on Bilenke on Nov. 12 killed one woman and injured another, according to the Donetsk Regional Prosecutor's Office and the National Police's regional daily tally.",
+      "source_urls": [
+        "https://suspilne.media/donbas/1451609-cetvero-zagiblih-ta-sestero-poranenih-vnaslidok-obstriliv-kramatorska-12-listopada/",
+        "https://freeradio.com.ua/u-kramatorskii-hromadi-zahynuly-chetvero-tsyvilnykh-poraneni-shche-semero-iak-mynulo-12-lystopada-na-donechchyni-zvedennyu/",
+        "https://en.interfax.com.ua/news/general/1235912-amp.html"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA14120090020044386",
+      "basis": "Donetsk region; regional prosecutor and police identify Bilenke"
+    },
+    {
+      "incident_id": "UA-DON-YASNA-POLYANA-2026-11-13-ATTACK",
+      "incident_date": "2026-11-13",
+      "settlement": "Yasna Polyana",
+      "region": "Donetsk region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "Russian attack in Yasna Polyana killed one resident on Nov. 13.",
+      "source_urls": [
+        "https://t.me/VadymFilashkin/19259",
+        "https://dn.npu.gov.ua/news/zahynula-liudyna-politsiia-donechchyny-zadokumentuvala-naslidky-rosiiskykh-obstriliv"
+      ],
+      "status": "exact_settlement_identity_recovered_pending_ocha_geometry",
+      "pcode": "UA14040010290048286",
+      "coordinates_lon_lat": [
+        37.0317,
+        47.8817
+      ],
+      "basis": "Official KATOTTH identifier resolves Yasna Polyana to Velykonovosilkivska community, Volnovakha Raion; coordinates from a settlement reference listing"
+    },
+    {
+      "incident_id": "UA-KHA-BOROVA-2026-11-14-STRIKE",
+      "incident_date": "2026-11-14",
+      "settlement": "Borova",
+      "region": "Kharkiv region",
+      "district": "Izium district",
+      "documented_deaths": 1,
+      "incident_description": "Russian strike on Borova at about 12:20 killed a 67-year-old man.",
+      "source_urls": [
+        "https://t.me/prokuratura_kharkiv/31327",
+        "https://www.pravda.com.ua/news/2026/11/14/8062897/"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA63040050010023832",
+      "basis": "Izium district narrows the candidates to Izium Raion"
+    },
+    {
+      "incident_id": "UA-KHE-SADOVE-2026-11-16-MOPED-DRONE",
+      "incident_date": "2026-11-16",
+      "settlement": "Near Sadove",
+      "region": "Kherson region",
+      "district": "Kherson community",
+      "documented_deaths": 1,
+      "incident_description": "Russian drone struck a local man riding a moped near Sadove at about 10:20. He died of his injuries; his identity was being established.",
+      "source_urls": [
+        "https://t.me/olexandrprokudin/16451",
+        "https://www.pravda.com.ua/news/2026/11/16/8063058/",
+        "https://interfax.com.ua/news/general/1237028.html"
+      ],
+      "status": "near_settlement_parent_reference_only",
+      "parent": "Kherson community, Kherson region",
+      "basis": "Official statement says near the village of Sadove; not at a confirmed point in the settlement"
+    },
+    {
+      "incident_id": "UA-ZAP-BILENKE-2026-11-16-FPV",
+      "incident_date": "2026-11-16",
+      "settlement": "Bilenke",
+      "region": "Zaporizhia region",
+      "district": "Zaporizhia district",
+      "documented_deaths": 1,
+      "incident_description": "Russian FPV drone struck civilian infrastructure in Bilenke, killing a 59-year-old man.",
+      "source_urls": [
+        "https://t.me/zoda_gov_ua/69069",
+        "https://www.ukrinform.ua/amp/rubric-regions/4184998-na-zaporizzi-vnaslidok-dronovoi-ataki-zaginuv-colovik.html"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA23060010010065997",
+      "basis": "Zaporizhia region and Zaporizhia district"
+    },
+    {
+      "incident_id": "UA-ZAP-ZAPORIZHIA-REGION-2026-11-20-ATTACK-CLUSTER",
+      "incident_date": "2026-11-20",
+      "settlement": "Zaporizhia city and district",
+      "region": "Zaporizhia region",
+      "district": null,
+      "documented_deaths": 2,
+      "incident_description": "Russian attacks across Zaporizhia city and Zaporizhia district during the 24 hours before the Nov. 21 regional bulletin killed two people and injured 22. The regional report covered 489 strikes on 48 settlements and did not allocate the two deaths to individual locations or strikes; this record preserves that source-defined attack cluster.",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/11/21/8063909/",
+        "https://en.lb.ua/news/2026/11/21/50858_two_killed_22_injured_shelling.html"
+      ],
+      "status": "unresolved_regional_aggregate",
+      "basis": "Source-defined cluster covers Zaporizhia city and district and does not allocate two deaths to specific settlements"
+    },
+    {
+      "incident_id": "UA-DON-STEPANIIVKA-2026-11-21-CIVILIAN",
+      "incident_date": "2026-11-21",
+      "settlement": "Stepaniivka",
+      "region": "Donetsk region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "One civilian death in Stepaniivka, reported retrospectively by the National Police in its Nov. 23 casualty roundup. The source does not provide a more specific strike description in that roundup.",
+      "source_urls": [
+        "https://t.me/don_gunp/24430",
+        "https://dn.npu.gov.ua/news/shchonaimenshe-dvi-liudyny-zahynuly-shche-piatero-zaznaly-poranen-unaslidok-obstriliv-donechchyny"
+      ],
+      "status": "unresolved_multiple_settlements",
+      "basis": "Police source confirms Stepaniivka in Donetsk region but supplies no district; multiple same-name settlements remain"
+    },
+    {
+      "incident_id": "UA-KYI-VYSHNEVE-2026-11-22-NOVUS-STRIKE",
+      "incident_date": "2026-11-22",
+      "settlement": "Vyshneve",
+      "region": "Kyiv region",
+      "district": "Bucha district",
+      "documented_deaths": 3,
+      "incident_description": "Russian Shahed drone struck a NOVUS supermarket in Vyshneve, killing three people and injuring at least 15. Earlier updates reported one death and then two; the final reported toll was three. The incident is counted once at three deaths.",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/11/22/8064090/",
+        "https://t.me/tkachenkotymur/3128"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA32080090010037585",
+      "basis": "Bucha district narrows the two candidates to Bucha Raion"
+    },
+    {
+      "incident_id": "UA-SUM-SEREDYNO-BUDSKA-2026-11-23-DRONE",
+      "incident_date": "2026-11-23",
+      "settlement": "Seredyna-Buda",
+      "region": "Sumy region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "A 69-year-old man died in hospital on Nov. 25 after being wounded in a Russian drone attack in Seredyno-Budska community on Nov. 23.",
+      "source_urls": [
+        "https://npu.gov.ua/news/dvoie-liudei-zahynulo-troie-poraneno-politseiski-sumshchyny-pratsiuiut-na-mistsiakh-vorozhykh-obstriliv",
+        "https://interfax.com.ua/news/general/1241846.html"
+      ],
+      "status": "exact_settlement_identity_recovered_pending_ocha_geometry",
+      "pcode": "UA59100130010040668",
+      "basis": "Contemporaneous reporting places the victim inside a pharmacy in an apartment building in Seredyna-Buda, not merely somewhere in the wider community"
+    },
+    {
+      "incident_id": "UA-CHE-HORODNIA-2026-11-24-WOODWORKING-ENTERPRISE",
+      "incident_date": "2026-11-24",
+      "settlement": "Horodnia",
+      "region": "Chernihiv region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "A Russian attack on a woodworking enterprise in Horodnia on Nov. 24 killed a 61-year-old man, according to the National Police of Ukraine.",
+      "source_urls": [
+        "https://che.cn.ua/index.php/viyna/item/rosiiany-vdaryly-po-derevoobrobnomu-pidpryiemstvu-v-horodni-zahynuv-cholovik/",
+        "https://cn.npu.gov.ua/news/politsiia-dokumentuie-naslidky-vorozhykh-atak-po-myrnomu-naselenniu-chernihivshchyny-ie-zahyblyi"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA74100050010035827",
+      "basis": "Named town Horodnia; Chernihiv Raion candidate"
+    },
+    {
+      "incident_id": "UA-CHE-HORODNIA-2026-11-25-SAWMILL-ATTACK",
+      "incident_date": "2026-11-25",
+      "settlement": "Horodnia",
+      "region": "Chernihiv region",
+      "district": "Chernihiv district",
+      "documented_deaths": 1,
+      "incident_description": "A Russian drone struck a sawmill in Horodnia on Nov. 25, injuring three men. One of the injured men, a local resident aged about 40, later died in hospital, Horodnia community head Andrii Bohdan told Suspilne Chernihiv.",
+      "source_urls": [
+        "https://suspilne.media/chernihiv/1457420-na-cernigivsini-vnaslidok-ataki-rf-zagorilasa-pilorama-travm-zaznali-troe-colovikiv/",
+        "https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernigivskomu-rajoni/"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA74100050010035827",
+      "basis": "Horodnia and Chernihiv district stated in the source"
+    },
+    {
+      "incident_id": "UA-KHA-DOVZHYK-2026-11-25-ROAD-ATTACK",
+      "incident_date": "2026-11-25",
+      "settlement": "Near Dovzhyk",
+      "region": "Kharkiv region",
+      "district": "Bohodukhiv district",
+      "documented_deaths": 2,
+      "incident_description": "Russian attacks on Kharkiv region killed two people on a road near Dovzhyk. The regional administration included the deaths in its four-fatality toll for the previous day, with the other two deaths occurring in a separate strike in Kharkiv.",
+      "source_urls": [
+        "https://times.kharkiv.ua/2026/11/25/rosiyani-znovu-vbili-dvoh-lyudej-v-avtivtsi-na-harkivshhini/",
+        "https://t.me/prokuratura_kharkiv/31488",
+        "https://kharkivoda.gov.ua/news/138096"
+      ],
+      "status": "parent_reference_only",
+      "parent": "Zolochiv community, Kharkiv region",
+      "basis": "Source identifies the Myronivka–Dovzhyk road within Zolochiv community, not an exact point"
+    },
+    {
+      "incident_id": "UA-KHA-FEDORIVKA-2026-11-25-PASSENGER-BUS",
+      "incident_date": "2026-11-25",
+      "settlement": "Fedorivka",
+      "region": "Kharkiv region",
+      "district": "Chuhuiv district",
+      "documented_deaths": 1,
+      "incident_description": "Russian drone strike on a scheduled passenger minibus on a road near Fedorivka killed one person and injured seven.",
+      "source_urls": [
+        "https://t.me/synegubov/28015",
+        "https://www.ukrinform.net/rubric-ato/4188311-one-killed-seven-injured-as-russian-drone-hits-minibus-in-kharkiv-region.html",
+        "https://www.pravda.com.ua/eng/news/2026/11/25/8064526/"
+      ],
+      "status": "provisional_candidate_needs_ocha_check",
+      "pcode": "UA63140130170064563",
+      "alternative_pcodes": [
+        "UA63140030540076510"
+      ],
+      "basis": "Chuhuiv district leaves two candidates. Independent geolocation index coordinate matches the eastern candidate, but the official source only says near Fedorivka",
+      "note": "Do not treat the point as an impact coordinate"
+    },
+    {
+      "incident_id": "UA-KHA-MASLII-2026-11-25-ROAD-ATTACK",
+      "incident_date": "2026-11-25",
+      "settlement": "Near Maslii",
+      "region": "Kharkiv region",
+      "district": "Kharkiv district",
+      "documented_deaths": 1,
+      "incident_description": "A Russian drone struck a Volkswagen Crafter travelling on the Derhachi–Zolochiv road near the turn to Fesky, killing the 42-year-old driver. This is separate from the two people killed in a different attack on a car near Dovzhyk.",
+      "source_urls": [
+        "https://npu.gov.ua/news/piatero-liudei-zahynuly-shche-shestero-postrazhdaly-politseiski-dokumentuiut-naslidky-zbroinoi-ahresii-rf-na-kharkivshchyni",
+        "https://suspilne.media/amp/kharkiv/1457557-na-avtodorozi-dergaci-zolociv-cerez-udar-rf-zaginuv-colovik/"
+      ],
+      "status": "unresolved_administrative_conflict",
+      "basis": "Ledger says Kharkiv district, while source describes Derhachi–Zolochiv road near the turn to Fesky. Confirm the correct community/district before assigning a polygon"
+    },
+    {
+      "incident_id": "UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL",
+      "incident_date": "2026-11-27",
+      "settlement": "Krasnopillia community",
+      "region": "Sumy region",
+      "district": null,
+      "documented_deaths": 1,
+      "incident_description": "A Russian guided aerial bomb struck a residential area in Krasnopillia community on Nov. 27, killing a 62-year-old woman. Sumy Regional Police confirmed the death on Nov. 30.",
+      "source_urls": [
+        "https://su.npu.gov.ua/news/odna-liudyna-zahynula-shche-odna-poranena-politsiia-dokumentuie-naslidky-vorozhykh-obstriliv-sumshchyny",
+        "https://suspilne.media/sumy/1459125-zaginula-zinka-dvoe-ludej-travmovani-naslidki-rosijskih-obstriliv-sumsini/"
+      ],
+      "status": "parent_reference_only",
+      "parent": "Krasnopillia community, Sumy region",
+      "basis": "Official police and regional reporting identify the community but do not identify the individual settlement"
+    },
+    {
+      "incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
+      "incident_date": "2026-12-03",
+      "settlement": "Novooleksandrivka",
+      "region": "Zaporizhia region",
+      "district": "Zaporizhia district",
+      "documented_deaths": 1,
+      "incident_description": "A Russian strike on Novooleksandrivka in Zaporizhia district on Dec. 3 killed one man, according to acting Zaporizhia Regional Military Administration head Mykhailo Semikin.",
+      "source_urls": [
+        "https://t.me/zoda_gov_ua/69567",
+        "https://mezha.net/eng/news/mezha-7131c95cabc52630fd164249_one_person_killed/"
+      ],
+      "status": "strong_candidate_pending_ocha_geometry",
+      "pcode": "UA23060210010059808",
+      "basis": "Zaporizhia district narrows the candidates to Zaporizhia Raion"
+    }
+  ]
+}
