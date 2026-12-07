@@ -1075,8 +1075,10 @@
     "branch": "prototype/layer-toggle-2026-12-07",
     "path": "data/fatality-date-location-reconciliation-2026-12-07.json",
     "ledger_records": 238,
-    "dates_reconciled": 237,
-    "date_windows_unresolved": 1,
+    "dates_reconciled": 238,
+    "date_windows_unresolved": 0,
+    "confirmed_date_field_errors": 1,
+    "recommended_date_corrections": 2,
     "external_gap_leads": 12,
     "external_gap_deaths": 24,
     "note": "Comprehensive audit of all 238 canonical ledger records plus source-confirmed potential omissions. Canonical ledger remains unchanged."
