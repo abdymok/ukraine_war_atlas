@@ -198,8 +198,8 @@
     "records_with_provisional_community_to_settlement_assignment": 3,
     "records_with_settlement_field_containing_community_label": 1,
     "records_with_settlement_field_containing_aggregate_scope": 1,
-    "external_gap_incidents": 10,
-    "external_gap_deaths": 21,
+    "external_gap_incidents": 12,
+    "external_gap_deaths": 24,
     "external_gap_incident_leads_with_date_boundary": 2,
     "confirmed_incident_date_field_errors_identified": 1,
     "records_with_probable_settlement_candidate_due_identity_conflict": 1
@@ -211,7 +211,7 @@
     "location_review": "All 21 settlement-null records have been reviewed against their cited source notes and available primary reporting. Two are now resolved to a named settlement: Nikopol (Dec. 1) and Salyvinky, Hrebinka community, Bila Tserkva Raion (Nov. 22). The remaining 19 genuinely lack a named settlement in the sources currently attached. Of 124 records without a district field, 102 now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths; 22 still lack a defensible district candidate. The crosswalk provides 153 unique candidates. Eight manual resolutions correct false ambiguities or coverage gaps. One Fedorivka remains genuinely ambiguous, seven labels have no candidate in the current geography layer, one label is absent from the crosswalk, and 47 Kyiv and Zaporizhia city records require a dedicated city geography layer. All candidates remain in this separate audit, not the canonical ledger. One further location caution: the Oct. 10 Pokrovske record's sources name the Pokrovske community, not necessarily the village of Pokrovske. Treat that settlement point as provisional until the exact village is established. Three settlement fields are now explicitly provisional because the sources name a territorial community or suburb rather than the exact settlement: Pokrovske, Putyvl and Lypova Dolyna. Dnipro on Nov. 8 is retained at city level because the later regional casualty roundup assigns the death to Dnipro, although the exact suburb is unknown. The Nov. 27 Krasnopillia record stores a territorial-community name in the settlement field, and the Nov. 20 Zaporizhia cluster stores a city-plus-district aggregate in the settlement field. Both are corrected in the normalized audit view to avoid mapping them as single settlements.",
     "district_field_semantics": "The canonical 'district' field is not a consistent administrative-raion field. It contains 44 raion/district values, 41 city districts, 20 territorial-community labels, eight venue or local-area descriptions, one composite list of three city districts, and 124 blanks. Eight values are clearly venues/areas rather than administrative units (for example, 'Railway station' and 'Private residential sector'). These should be split into separate administrative_area, urban_district and venue/locality_detail fields in a future schema revision. Do not interpret every nonblank district value as a raion.",
     "normalized_location_model": "The audit now separates the fields needed for a usable location record: settlement, administrative raion, territorial community, city district and venue/local-area description. This is a proposed normalized view only. It preserves the original canonical values and makes explicit where a settlement is source-confirmed, provisional or absent.",
-    "external_gaps": "The separate audit now consolidates ten source-confirmed potential omission leads totalling 21 reported deaths: the Oct. 11 Kharkiv-region cluster (five deaths across Pisochyn, Kharkiv and near Makarykha), the Oct. 12 Lozova death, the Oct. 13–14 Dnipropetrovsk regional cluster (three deaths, one unallocated), Kremenchuk (two), Rzhyshchiv (three), Chabany (three), Chernihiv (one) and Teplodar (three). These are not canonical additions. Several need final date, exact-site, identity or scope reconciliation before inclusion."
+    "external_gaps": "The separate audit now consolidates 12 source-confirmed potential omission leads totalling 24 reported deaths: the Oct. 8 Dnipropetrovsk cluster (two in Vasylkivka community and one in Chervonohryhorivka community), the Oct. 11 Kharkiv-region cluster (five across Pisochyn, Kharkiv and near Makarykha), the Oct. 12 Lozova death, the Oct. 13–14 Dnipropetrovsk regional cluster (three deaths, one unallocated), Kremenchuk (two), Rzhyshchiv (three), Chabany (three), Chernihiv (one) and Teplodar (three). These are not canonical additions. Several need final date, exact-site, identity or scope reconciliation before inclusion."
   },
   "records": [
     {
@@ -23364,6 +23364,48 @@
         "https://www.ukrinform.ua/rubric-regions/4191066-kilkist-zagiblih-cerez-udar-rf-po-pidpriemstvu-na-odesini-zrosla-do-troh.html",
         "https://interfax.com.ua/news/general/1246240.html"
       ]
+    },
+    {
+      "incident_date": "2026-10-08",
+      "settlement": null,
+      "region": "Dnipropetrovsk region",
+      "district": "Synelnykove Raion",
+      "territorial_community": "Vasylkivka community",
+      "deaths": 2,
+      "victim_details": [
+        "62-year-old man",
+        "62-year-old man"
+      ],
+      "site": "Residential buildings destroyed by a guided aerial bomb",
+      "canonical_check": "No Dnipropetrovsk-region incident record dated Oct. 8 appears in the 238-record canonical ledger. The Oct. 9 Synelnykove-district row is a separate fatality from attacks on Zaitseve and Petropavlivka communities on Oct. 9.",
+      "status": "source_confirmed_potential_omission",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2026/10/08/8057079/",
+        "https://www.ukrinform.ua/rubric-regions/4172396-vorog-vdariv-kabom-po-gromadi-na-dnipropetrovsini-dvoe-zagiblih.html",
+        "https://en.interfax.com.ua/news/general/1216628.html",
+        "https://suspilne.media/dnipro/1422071-golovni-novini-dnipra-ta-oblasti-8-zovtna-2/"
+      ],
+      "important_caveat": "The sources identify the Vasylkivka territorial community, not the exact village. Do not map the deaths to the town of Vasylkivka without a source naming that settlement."
+    },
+    {
+      "incident_date": "2026-10-08",
+      "settlement": null,
+      "region": "Dnipropetrovsk region",
+      "district": "Nikopol Raion",
+      "territorial_community": "Chervonohryhorivka community",
+      "deaths": 1,
+      "victim_details": [
+        "68-year-old man"
+      ],
+      "site": "Residential buildings struck by artillery; the man died in hospital from shrapnel injuries",
+      "canonical_check": "No Dnipropetrovsk-region incident record dated Oct. 8 appears in the 238-record canonical ledger. The existing Oct. 9 Synelnykove-district row is a separate death in a different district and on a different incident date.",
+      "status": "source_confirmed_potential_omission",
+      "sources": [
+        "https://dnipro.tv/news-dnipro/troie-liudei-zahynuly-cherez-rosiiski-udary-po-dnipropetrovshchyni-politsiia-dokumentuie-naslidky/",
+        "https://www.ukrinform.ua/rubric-regions/4172396-vorog-vdariv-kabom-po-gromadi-na-dnipropetrovsini-dvoe-zagiblih.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/09/8057257/"
+      ],
+      "important_caveat": "The regional police report attributes the fatality to Chervonohryhorivka community but does not name the exact settlement. The victim died in hospital after the Oct. 8 attack; keep the incident date as Oct. 8, not the report or hospital-update date."
     }
   ]
 }
