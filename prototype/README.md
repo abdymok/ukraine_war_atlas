@@ -2,7 +2,7 @@
 
 **Working branch:** `prototype/oct-dec-2026-blood-map-2026-12-07`
 
-**Preview:** [`oct-dec-2026-blood-map.html`](./oct-dec-2026-blood-map.html)
+**Preview:** [Open the rendered map](https://htmlpreview.github.io/?https://raw.githubusercontent.com/abdymok/ukraine_war_atlast/ed31eb30ab0281e232e07208a2275313334bd71f/prototype/oct-dec-2026-blood-map.html) · [HTML source](./oct-dec-2026-blood-map.html)
 
 This is a separate prototype. The existing root `index.html` and all register source files are unchanged.
 
