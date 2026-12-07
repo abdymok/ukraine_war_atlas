@@ -446,8 +446,8 @@
     ]
   },
   "kyiv_oblast_fatality_ledger_screen": {
-    "incident_records": 11,
-    "documented_deaths": 25,
+    "incident_records": 10,
+    "documented_deaths": 24,
     "records": [
       {
         "incident_id": "UA-KYI-HOTIV-2026-11-03-PRIVATE-HOUSE",
@@ -758,34 +758,6 @@
             "notes": "Censor.NET's original Ukrainian article page is dated 25 November 2026 at 06:45. It reports the fatality in Bila Tserkva district and damage to two trucks and a commercial premises. The displayed time's timezone is not specified, so the ledger records the date only. The incident's one-death toll is unchanged."
           }
         ]
-      },
-      {
-        "incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
-        "date": "2026-12-02",
-        "settlement": "Kyiv",
-        "district": "Shevchenkivsky district",
-        "deaths": 1,
-        "scope_classification": "civilian",
-        "venue_classification": "not_resolved_from_current_ledger_sources",
-        "venue_status": "needs_source_review",
-        "classification_note": null,
-        "evidence": [
-          {
-            "publisher": "Ministry of Culture of Ukraine",
-            "url": "https://mincult.gov.ua/en/news/ukrayinska-kultura-pid-rosijskym-vognem-udar-poblyzu-naczionalnoyi-opery/",
-            "notes": "Confirms damage to the National Opera and one death near the site."
-          },
-          {
-            "publisher": "Interfax-Ukraine",
-            "url": "https://en.interfax.com.ua/news/general/1246208.html",
-            "notes": "Reports damage to the Opera's walls and windows and confirms one employee was killed."
-          },
-          {
-            "publisher": "Reuters",
-            "url": "https://www.reuters.com/world/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity-2026-12-02/",
-            "notes": "Identifies the victim as 80-year-old double bassist Oleksandr Melnyk and reports damage to the Opera."
-          }
-        ]
       }
     ]
   },
@@ -833,5 +805,39 @@
       ]
     }
   ],
-  "caution": "This screen confirms a substantial residential-building component but is not a complete count of all residential deaths in Kyiv City or Kyiv Oblast. The 14 city cohort records and 11 Oblast ledger records have different selection rules. Do not add their totals together as a single regional fatality total, and do not treat the venue classifications as map coordinates."
+  "caution": "This screen confirms a substantial residential-building component but is not a complete count of all residential deaths in Kyiv City or Kyiv Oblast. The 14 city cohort records and 11 Oblast ledger records have different selection rules. Do not add their totals together as a single regional fatality total, and do not treat the venue classifications as map coordinates.",
+  "kyiv_city_single_fatality_context": {
+    "incident_records": 1,
+    "documented_deaths": 1,
+    "records": [
+      {
+        "incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
+        "date": "2026-12-02",
+        "settlement": "Kyiv",
+        "district": "Shevchenkivsky district",
+        "deaths": 1,
+        "scope_classification": "civilian",
+        "venue_classification": "National Opera vicinity / street-side",
+        "venue_status": "site_context_supported_death_not_residential",
+        "classification_note": "Ministry of Culture and Interfax report one employee killed near the National Opera. This is a Kyiv City incident and not part of the 14-record multi-fatality cohort.",
+        "evidence": [
+          {
+            "publisher": "Ministry of Culture of Ukraine",
+            "url": "https://mincult.gov.ua/en/news/ukrayinska-kultura-pid-rosijskym-vognem-udar-poblyzu-naczionalnoyi-opery/",
+            "notes": "Confirms damage to the National Opera and one death near the site."
+          },
+          {
+            "publisher": "Interfax-Ukraine",
+            "url": "https://en.interfax.com.ua/news/general/1246208.html",
+            "notes": "Reports damage to the Opera's walls and windows and confirms one employee was killed."
+          },
+          {
+            "publisher": "Reuters",
+            "url": "https://www.reuters.com/world/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity-2026-12-02/",
+            "notes": "Identifies the victim as 80-year-old double bassist Oleksandr Melnyk and reports damage to the Opera."
+          }
+        ]
+      }
+    ]
+  }
 }
