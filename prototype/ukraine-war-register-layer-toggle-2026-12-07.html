@@ -86,25 +86,6 @@ for(const [name,lon,lat] of places){const [x,y]=xy([lon,lat]);el('text',{x,y:y-7
 const records=[...D.oct,...D.nov,...D.dec].map(o=>{const m=(o.entry_id||'').match(/20\d\d-\d\d-\d\d/);const date=m?m[0]:null;let refs=[];if(o.entry_id&&date){const g=(date<'2026-12-01'?D.geo.find(x=>x.observation_id===o.observation_id):D.decGeo.find(x=>x.observation_id===o.observation_id));if(g){if(g.coordinate)refs=[{lat:g.coordinate.lat,lon:g.coordinate.lon,coordinate_precision:g.coordinate_precision}];else refs=g.references||[];}}return {...o,date,refs}});
 const start=Date.UTC(2026,9,1),day=86400000;
 function fmt(s){return new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}
-// Demonstration geometry only. These are not casualty records or death counts.
-const FATALITY_STAIN_DEMO=[
-  {name:'Kyiv',lon:30.52,lat:50.45,maxRadius:37,seed:2},
-  {name:'Dnipro',lon:35.05,lat:48.46,maxRadius:27,seed:7}
-];
-function blobPath(cx,cy,r,seed){
-  const pts=Array.from({length:18},(_,i)=>{
-    const a=(Math.PI*2*i)/18;
-    const wobble=1+0.13*Math.sin(i*2.17+seed)+0.07*Math.cos(i*3.31+seed*1.7);
-    return [cx+Math.cos(a)*r*wobble,cy+Math.sin(a)*r*wobble*0.84];
-  });
-  const mid=(a,b)=>[(a[0]+b[0])/2,(a[1]+b[1])/2];
-  let d='M'+mid(pts[pts.length-1],pts[0]).map(v=>v.toFixed(2)).join(',');
-  for(let i=0;i<pts.length;i++){
-    const p=pts[i],m=mid(p,pts[(i+1)%pts.length]);
-    d+=' Q'+p.map(v=>v.toFixed(2)).join(',')+' '+m.map(v=>v.toFixed(2)).join(',');
-  }
-  return d+' Z';
-}
 let activeLayer='damage';
 function render(){
   const idx=+document.getElementById('slider').value;
