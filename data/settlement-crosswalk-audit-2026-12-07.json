@@ -1,0 +1,2477 @@
+{
+  "generated_utc": "2026-12-07",
+  "ledger_repository": "abdymok/40",
+  "ledger_branch": "main",
+  "ledger_file": "fatality-ledger/incidents.json",
+  "ledger_blob_sha": "c27512069d19bdd12ff968c27e4be698f6c41540",
+  "ledger_scope": "scope_classification=civilian",
+  "geography_repository": "bnotezz/ua-settlements",
+  "geography_branch": "main",
+  "geography_file": "assets/data/settlements.json",
+  "geography_blob_sha": "1ebe4bd3924c05012d27dc4bd8bae00065e2facc",
+  "geography_record_count": 31748,
+  "geography_method": "KATOTTH administrative names and codes enriched with OpenStreetMap coordinates; this is a secondary cross-check, not the OCHA ADM4 coordinate layer.",
+  "source_license_note": "The source repository README attributes KATOTTH, OpenStreetMap, Wikidata, decentralization portal and HDX COD-AB Ukraine v05; coordinate provenance is not OCHA-only.",
+  "settlement_labels": 86,
+  "unique_candidates": 62,
+  "ambiguous": 12,
+  "unmatched": 12,
+  "audit": [
+    {
+      "settlement": "Antonivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kherson region"
+      ],
+      "ledger_district_values": [],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Антонівка",
+          "settlement_en": "Antonivka",
+          "oblast_en": "Kherson Oblast",
+          "raion_en": "Kakhovka Raion",
+          "katotth_id": "UA65060130020015575",
+          "coordinates_lon_lat": [
+            33.8302262,
+            46.7833776
+          ],
+          "osm_id": "337686873"
+        },
+        {
+          "settlement_uk": "Антонівка",
+          "settlement_en": "Antonivka",
+          "oblast_en": "Kherson Oblast",
+          "raion_en": "Skadovsk Raion",
+          "katotth_id": "UA65080150200063448",
+          "coordinates_lon_lat": [
+            32.950027,
+            46.1447692
+          ],
+          "osm_id": "337691923"
+        },
+        {
+          "settlement_uk": "Антонівка",
+          "settlement_en": "Antonivka",
+          "oblast_en": "Kherson Oblast",
+          "raion_en": "Kherson Raion",
+          "katotth_id": "UA65100150020050619",
+          "coordinates_lon_lat": [
+            32.7368083,
+            46.679927
+          ],
+          "osm_id": "337688220"
+        }
+      ]
+    },
+    {
+      "settlement": "Balabyne",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Zaporizhia region"
+      ],
+      "ledger_district_values": [
+        "Zaporizhia district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Балабине",
+          "settlement_en": "Balabyne",
+          "oblast_en": "Zaporizhia Oblast",
+          "raion_en": "Zaporizhia Raion",
+          "katotth_id": "UA23060110020081965",
+          "coordinates_lon_lat": [
+            35.2169637,
+            47.7472362
+          ],
+          "osm_id": "337670581"
+        }
+      ]
+    },
+    {
+      "settlement": "Balakliia",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Балаклія",
+          "settlement_en": "Balakliia",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Izium Raion",
+          "katotth_id": "UA63040010010039074",
+          "coordinates_lon_lat": [
+            36.8397826,
+            49.4521336
+          ],
+          "osm_id": "337558289"
+        }
+      ]
+    },
+    {
+      "settlement": "Bila Tserkva",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kyiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Біла Церква",
+          "settlement_en": "Bila Tserkva",
+          "oblast_en": "Kyiv Oblast",
+          "raion_en": "Bila Tserkva Raion",
+          "katotth_id": "UA32020010010081183",
+          "coordinates_lon_lat": [
+            30.1158069,
+            49.7969703
+          ],
+          "osm_id": "255259998"
+        }
+      ]
+    },
+    {
+      "settlement": "Bilenke",
+      "incident_records": 6,
+      "documented_civilian_deaths": 8,
+      "ledger_regions": [
+        "Donetsk region",
+        "Zaporizhia region"
+      ],
+      "ledger_district_values": [
+        "Zaporizhia district"
+      ],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Біленьке",
+          "settlement_en": "Bilenke",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120090020044386",
+          "coordinates_lon_lat": [
+            37.6177633,
+            48.7592059
+          ],
+          "osm_id": "256613893"
+        },
+        {
+          "settlement_uk": "Біленьке",
+          "settlement_en": "Bilenke",
+          "oblast_en": "Zaporizhia Oblast",
+          "raion_en": "Zaporizhia Raion",
+          "katotth_id": "UA23060010010065997",
+          "coordinates_lon_lat": [
+            35.030251,
+            47.621609
+          ],
+          "osm_id": "337673444"
+        }
+      ]
+    },
+    {
+      "settlement": "Borova",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [
+        "Izium district"
+      ],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Борова",
+          "settlement_en": "Borova",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Izium Raion",
+          "katotth_id": "UA63040050010023832",
+          "coordinates_lon_lat": [
+            37.6330137,
+            49.3838133
+          ],
+          "osm_id": "1750895528"
+        },
+        {
+          "settlement_uk": "Борова",
+          "settlement_en": "Borova",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Chuhuiv Raion",
+          "katotth_id": "UA63140030080065945",
+          "coordinates_lon_lat": [
+            36.3151843,
+            49.7938743
+          ],
+          "osm_id": "337544841"
+        }
+      ]
+    },
+    {
+      "settlement": "Bylbasivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Sloviansk community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Билбасівка",
+          "settlement_en": "Bylbasivka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120210030090722",
+          "coordinates_lon_lat": [
+            37.5075495,
+            48.8402826
+          ],
+          "osm_id": "256617993"
+        }
+      ]
+    },
+    {
+      "settlement": "Chernihiv",
+      "incident_records": 4,
+      "documented_civilian_deaths": 7,
+      "ledger_regions": [
+        "Chernihiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Чернігів",
+          "settlement_en": "Chernihiv",
+          "oblast_en": "Chernihiv Oblast",
+          "raion_en": "Chernihiv Raion",
+          "katotth_id": "UA74100390010054825",
+          "coordinates_lon_lat": [
+            31.294332,
+            51.494099
+          ],
+          "osm_id": "26150436"
+        }
+      ]
+    },
+    {
+      "settlement": "Chervona Khvylia",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [
+        "Kupiansk district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Червона Хвиля",
+          "settlement_en": "Chervona Khvylia",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Kupiansk Raion",
+          "katotth_id": "UA63080010500023770",
+          "coordinates_lon_lat": [
+            37.3273546,
+            49.973156
+          ],
+          "osm_id": "2462427534"
+        }
+      ]
+    },
+    {
+      "settlement": "Chornomorsk",
+      "incident_records": 1,
+      "documented_civilian_deaths": 4,
+      "ledger_regions": [
+        "Odesa region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Чорноморськ",
+          "settlement_en": "Chornomorsk",
+          "oblast_en": "Odesa Oblast",
+          "raion_en": "Odesa Raion",
+          "katotth_id": "UA51100370010020298",
+          "coordinates_lon_lat": [
+            30.653466,
+            46.3020943
+          ],
+          "osm_id": "337690843"
+        }
+      ]
+    },
+    {
+      "settlement": "Chuhuiv",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Чугуїв",
+          "settlement_en": "Chuhuiv",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Chuhuiv Raion",
+          "katotth_id": "UA63140170010036104",
+          "coordinates_lon_lat": [
+            36.6899391,
+            49.836626
+          ],
+          "osm_id": "264282090"
+        }
+      ]
+    },
+    {
+      "settlement": "Dnipro",
+      "incident_records": 10,
+      "documented_civilian_deaths": 27,
+      "ledger_regions": [
+        "Dnipropetrovsk region"
+      ],
+      "ledger_district_values": [
+        "Railway station",
+        "Central Dnipro"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Дніпро",
+          "settlement_en": "Dnipro",
+          "oblast_en": "Dnipropetrovsk Oblast",
+          "raion_en": "Dnipro Raion",
+          "katotth_id": "UA12020010010037010",
+          "coordinates_lon_lat": [
+            35.0417711,
+            48.4680221
+          ],
+          "osm_id": "337597818"
+        }
+      ]
+    },
+    {
+      "settlement": "Druzhkivka",
+      "incident_records": 4,
+      "documented_civilian_deaths": 6,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Kramatorsk district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Дружківка",
+          "settlement_en": "Druzhkivka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120030010055241",
+          "coordinates_lon_lat": [
+            37.524945,
+            48.6198614
+          ],
+          "osm_id": "256613834"
+        }
+      ]
+    },
+    {
+      "settlement": "Dymer",
+      "incident_records": 1,
+      "documented_civilian_deaths": 12,
+      "ledger_regions": [
+        "Kyiv region"
+      ],
+      "ledger_district_values": [
+        "Vyshhorod district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Димер",
+          "settlement_en": "Dymer",
+          "oblast_en": "Kyiv Oblast",
+          "raion_en": "Vyshhorod Raion",
+          "katotth_id": "UA32100030010047254",
+          "coordinates_lon_lat": [
+            30.3036843,
+            50.7863705
+          ],
+          "osm_id": "1585808480"
+        }
+      ]
+    },
+    {
+      "settlement": "Fedorivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [
+        "Chuhuiv district"
+      ],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Izium Raion",
+          "katotth_id": "UA63040030520011900",
+          "coordinates_lon_lat": [
+            36.9667512,
+            48.7994197
+          ],
+          "osm_id": "337585374"
+        },
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Izium Raion",
+          "katotth_id": "UA63040030530053595",
+          "coordinates_lon_lat": [
+            36.68541,
+            49.078331
+          ],
+          "osm_id": "337573157"
+        },
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Izium Raion",
+          "katotth_id": "UA63040090160021781",
+          "coordinates_lon_lat": [
+            37.298241,
+            49.286041
+          ],
+          "osm_id": "337564144"
+        },
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Kupiansk Raion",
+          "katotth_id": "UA63080030300089245",
+          "coordinates_lon_lat": [
+            37.4315276,
+            50.1330179
+          ],
+          "osm_id": "337533367"
+        },
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Kupiansk Raion",
+          "katotth_id": "UA63080150560020331",
+          "coordinates_lon_lat": [
+            37.4647702,
+            49.5094895
+          ],
+          "osm_id": "337556853"
+        },
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Lozova Raion",
+          "katotth_id": "UA63100030900031427",
+          "coordinates_lon_lat": [
+            36.607357,
+            48.673374
+          ],
+          "osm_id": "337590148"
+        },
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Lozova Raion",
+          "katotth_id": "UA63100050760065544",
+          "coordinates_lon_lat": [
+            36.1409,
+            48.999371
+          ],
+          "osm_id": "337576840"
+        },
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Lozova Raion",
+          "katotth_id": "UA63100050770027351",
+          "coordinates_lon_lat": [
+            36.587219,
+            49.178242
+          ],
+          "osm_id": "337568691"
+        },
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Kharkiv Raion",
+          "katotth_id": "UA63120170350021638",
+          "coordinates_lon_lat": [
+            35.7639148,
+            49.8019798
+          ],
+          "osm_id": "337544675"
+        },
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Chuhuiv Raion",
+          "katotth_id": "UA63140030540076510",
+          "coordinates_lon_lat": [
+            36.0428673,
+            49.7327346
+          ],
+          "osm_id": "337547129"
+        },
+        {
+          "settlement_uk": "Федорівка",
+          "settlement_en": "Fedorivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Chuhuiv Raion",
+          "katotth_id": "UA63140130170064563",
+          "coordinates_lon_lat": [
+            36.692856,
+            50.071369
+          ],
+          "osm_id": "1749575752"
+        }
+      ]
+    },
+    {
+      "settlement": "Horenychi",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kyiv region"
+      ],
+      "ledger_district_values": [
+        "Bucha district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Гореничі",
+          "settlement_en": "Horenychi",
+          "oblast_en": "Kyiv Oblast",
+          "raion_en": "Bucha district",
+          "katotth_id": "UA32080010040086332",
+          "coordinates_lon_lat": [
+            30.211489,
+            50.419331
+          ],
+          "osm_id": "337522233"
+        }
+      ]
+    },
+    {
+      "settlement": "Horodnia",
+      "incident_records": 2,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Chernihiv region"
+      ],
+      "ledger_district_values": [
+        "Chernihiv district"
+      ],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Городня",
+          "settlement_en": "Horodnia",
+          "oblast_en": "Chernihiv Oblast",
+          "raion_en": "Pryluky Raion",
+          "katotth_id": "UA74080030170010649",
+          "coordinates_lon_lat": [
+            32.530861,
+            50.756149
+          ],
+          "osm_id": "337516638"
+        },
+        {
+          "settlement_uk": "Городня",
+          "settlement_en": "Horodnia",
+          "oblast_en": "Chernihiv Oblast",
+          "raion_en": "Chernihiv Raion",
+          "katotth_id": "UA74100050010035827",
+          "coordinates_lon_lat": [
+            31.595545,
+            51.8915393
+          ],
+          "osm_id": "337504066"
+        }
+      ]
+    },
+    {
+      "settlement": "Hotiv",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kyiv region"
+      ],
+      "ledger_district_values": [
+        "Obukhiv district"
+      ],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Iverske",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Kramatorsk district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Іверське",
+          "settlement_en": "Iverske",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120150030072034",
+          "coordinates_lon_lat": [
+            36.9531698,
+            48.6384179
+          ],
+          "osm_id": "256614180"
+        }
+      ]
+    },
+    {
+      "settlement": "Izium",
+      "incident_records": 4,
+      "documented_civilian_deaths": 8,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Ізюм",
+          "settlement_en": "Izium",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Izium Raion",
+          "katotth_id": "UA63040090010029555",
+          "coordinates_lon_lat": [
+            37.2784125,
+            49.1913721
+          ],
+          "osm_id": "337568004"
+        }
+      ]
+    },
+    {
+      "settlement": "Kharkiv",
+      "incident_records": 8,
+      "documented_civilian_deaths": 19,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [
+        "Kholodnohirsky district",
+        "Osnoviansky, Shevchenkivsky and Industrial districts",
+        "Novobavarsky district",
+        "Osnoviansky district",
+        "Saltivsky district",
+        "Kyivskyi district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Харків",
+          "settlement_en": "Kharkiv",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Kharkiv Raion",
+          "katotth_id": "UA63120270010096107",
+          "coordinates_lon_lat": [
+            36.2310146,
+            49.9923181
+          ],
+          "osm_id": "1685829423"
+        }
+      ]
+    },
+    {
+      "settlement": "Kherson",
+      "incident_records": 4,
+      "documented_civilian_deaths": 4,
+      "ledger_regions": [
+        "Kherson region"
+      ],
+      "ledger_district_values": [
+        "Tsentralnyi district",
+        "Korabelny district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Херсон",
+          "settlement_en": "Kherson",
+          "oblast_en": "Kherson Oblast",
+          "raion_en": "Kherson Raion",
+          "katotth_id": "UA65100150010064384",
+          "coordinates_lon_lat": [
+            32.6143922,
+            46.6401295
+          ],
+          "osm_id": "255466573"
+        }
+      ]
+    },
+    {
+      "settlement": "Komyshany",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kherson region"
+      ],
+      "ledger_district_values": [
+        "Kherson community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Комишани",
+          "settlement_en": "Komyshany",
+          "oblast_en": "Kherson Oblast",
+          "raion_en": "Kherson Raion",
+          "katotth_id": "UA65100150040069463",
+          "coordinates_lon_lat": [
+            32.51,
+            46.64
+          ],
+          "osm_id": null
+        }
+      ]
+    },
+    {
+      "settlement": "Korosten",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Zhytomyr region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Коростень",
+          "settlement_en": "Korosten",
+          "oblast_en": "Zhytomyr Oblast",
+          "raion_en": "Korosten Raion",
+          "katotth_id": "UA18060090010074365",
+          "coordinates_lon_lat": [
+            28.6417552,
+            50.9491068
+          ],
+          "osm_id": "337513583"
+        }
+      ]
+    },
+    {
+      "settlement": "Korotych",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [
+        "Kharkiv district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Коротич",
+          "settlement_en": "Korotych",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Kharkiv Raion",
+          "katotth_id": "UA63120210030027845",
+          "coordinates_lon_lat": [
+            36.0395802,
+            49.9517307
+          ],
+          "osm_id": "337539078"
+        }
+      ]
+    },
+    {
+      "settlement": "Kramatorsk",
+      "incident_records": 20,
+      "documented_civilian_deaths": 59,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Central Kramatorsk",
+        "Kramatorsk district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Краматорськ",
+          "settlement_en": "Kramatorsk",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120090010038661",
+          "coordinates_lon_lat": [
+            37.5843812,
+            48.7389415
+          ],
+          "osm_id": "274929523"
+        }
+      ]
+    },
+    {
+      "settlement": "Krasnopillia community",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Sumy region"
+      ],
+      "ledger_district_values": [],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Krasnotorka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 3,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Kramatorsk community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Красноторка",
+          "settlement_en": "Krasnotorka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120090040069534",
+          "coordinates_lon_lat": [
+            37.5210322,
+            48.6799109
+          ],
+          "osm_id": "256613909"
+        }
+      ]
+    },
+    {
+      "settlement": "Kremenchuk",
+      "incident_records": 2,
+      "documented_civilian_deaths": 5,
+      "ledger_regions": [
+        "Poltava region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Кременчук",
+          "settlement_en": "Kremenchuk",
+          "oblast_en": "Poltava Oblast",
+          "raion_en": "Kremenchuk Raion",
+          "katotth_id": "UA53020110010031694",
+          "coordinates_lon_lat": [
+            33.403516,
+            49.0629553
+          ],
+          "osm_id": "265058149"
+        }
+      ]
+    },
+    {
+      "settlement": "Kropyvnytskyi",
+      "incident_records": 1,
+      "documented_civilian_deaths": 3,
+      "ledger_regions": [
+        "Kirovohrad region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Кропивницький",
+          "settlement_en": "Kropyvnytskyi",
+          "oblast_en": "Kirovohrad Oblast",
+          "raion_en": "Kropyvnytskyi Raion",
+          "katotth_id": "UA35040210010019355",
+          "coordinates_lon_lat": [
+            32.2656283,
+            48.5105805
+          ],
+          "osm_id": "4126283179"
+        }
+      ]
+    },
+    {
+      "settlement": "Kryvyi Rih",
+      "incident_records": 2,
+      "documented_civilian_deaths": 3,
+      "ledger_regions": [
+        "Dnipropetrovsk region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Кривий Ріг",
+          "settlement_en": "Kryvyi Rih",
+          "oblast_en": "Dnipropetrovsk Oblast",
+          "raion_en": "Kryvyi Rih Raion",
+          "katotth_id": "UA12060170010065850",
+          "coordinates_lon_lat": [
+            33.3917703,
+            47.9102734
+          ],
+          "osm_id": "1532708613"
+        }
+      ]
+    },
+    {
+      "settlement": "Kushuhum",
+      "incident_records": 3,
+      "documented_civilian_deaths": 3,
+      "ledger_regions": [
+        "Zaporizhia region"
+      ],
+      "ledger_district_values": [
+        "Zaporizhia district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Кушугум",
+          "settlement_en": "Kushuhum",
+          "oblast_en": "Zaporizhia Oblast",
+          "raion_en": "Zaporizhia Raion",
+          "katotth_id": "UA23060110010013081",
+          "coordinates_lon_lat": [
+            35.20981,
+            47.71671
+          ],
+          "osm_id": "337671219"
+        }
+      ]
+    },
+    {
+      "settlement": "Kvasyliv",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Rivne region"
+      ],
+      "ledger_district_values": [
+        "Rivne district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Квасилів",
+          "settlement_en": "Kvasyliv",
+          "oblast_en": "Rivne Oblast",
+          "raion_en": "Rivne Raion",
+          "katotth_id": "UA56060470020082951",
+          "coordinates_lon_lat": [
+            26.2623998,
+            50.5582459
+          ],
+          "osm_id": "337519781"
+        }
+      ]
+    },
+    {
+      "settlement": "Kyiv",
+      "incident_records": 29,
+      "documented_civilian_deaths": 56,
+      "ledger_regions": [
+        "Kyiv city",
+        "Kyiv City",
+        "Kyiv"
+      ],
+      "ledger_district_values": [
+        "Darnytsky district",
+        "Desniansky district",
+        "Solomiansky district",
+        "Holosiivsky district",
+        "Dniprovsky district",
+        "Sviatoshynsky district",
+        "Dniprovskyi district",
+        "Obolonsky district",
+        "Podilsky district",
+        "Shevchenkivsky district",
+        "Obolon district"
+      ],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Ladyzhyn",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Vinnytsia region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Ладижин",
+          "settlement_en": "Ladyzhyn",
+          "oblast_en": "Vinnytsia Oblast",
+          "raion_en": "Haisyn Raion",
+          "katotth_id": "UA05040130010040578",
+          "coordinates_lon_lat": [
+            29.2567642,
+            48.6810505
+          ],
+          "osm_id": "337589660"
+        }
+      ]
+    },
+    {
+      "settlement": "Lozova",
+      "incident_records": 2,
+      "documented_civilian_deaths": 6,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Лозова",
+          "settlement_en": "Lozova",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Bohodukhiv Raion",
+          "katotth_id": "UA63020010320041082",
+          "coordinates_lon_lat": [
+            35.571331,
+            50.146061
+          ],
+          "osm_id": "337528257"
+        },
+        {
+          "settlement_uk": "Лозова",
+          "settlement_en": "Lozova",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Izium Raion",
+          "katotth_id": "UA63040050190091981",
+          "coordinates_lon_lat": [
+            37.80357,
+            49.466785
+          ],
+          "osm_id": "337558271"
+        },
+        {
+          "settlement_uk": "Лозова",
+          "settlement_en": "Lozova",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Berestyn Raion",
+          "katotth_id": "UA63060030230097414",
+          "coordinates_lon_lat": [
+            35.914989,
+            49.464218
+          ],
+          "osm_id": "337558213"
+        },
+        {
+          "settlement_uk": "Лозова",
+          "settlement_en": "Lozova",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Lozova Raion",
+          "katotth_id": "UA63100050010081626",
+          "coordinates_lon_lat": [
+            36.3160254,
+            48.8842428
+          ],
+          "osm_id": "337581295"
+        },
+        {
+          "settlement_uk": "Лозова",
+          "settlement_en": "Lozova",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Chuhuiv Raion",
+          "katotth_id": "UA63140010390030850",
+          "coordinates_lon_lat": [
+            37.29261,
+            50.179272
+          ],
+          "osm_id": "337527331"
+        }
+      ]
+    },
+    {
+      "settlement": "Lutsk",
+      "incident_records": 1,
+      "documented_civilian_deaths": 6,
+      "ledger_regions": [
+        "Volyn region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Луцьк",
+          "settlement_en": "Lutsk",
+          "oblast_en": "Volyn Oblast",
+          "raion_en": "Lutsk Raion",
+          "katotth_id": "UA07080170010083384",
+          "coordinates_lon_lat": [
+            25.320078,
+            50.7450733
+          ],
+          "osm_id": "146570870"
+        }
+      ]
+    },
+    {
+      "settlement": "Lviv",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Lviv region"
+      ],
+      "ledger_district_values": [
+        "Sknyliv railway station"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Львів",
+          "settlement_en": "Lviv",
+          "oblast_en": "Lviv Oblast",
+          "raion_en": "Lviv Raion",
+          "katotth_id": "UA46060250010015970",
+          "coordinates_lon_lat": [
+            24.0315921,
+            49.841952
+          ],
+          "osm_id": "26150791"
+        }
+      ]
+    },
+    {
+      "settlement": "Lvivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Kramatorsk district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Львівка",
+          "settlement_en": "Lvivka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120170180077003",
+          "coordinates_lon_lat": [
+            37.30854,
+            48.76007
+          ],
+          "osm_id": "256614141"
+        }
+      ]
+    },
+    {
+      "settlement": "Lymanivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [
+        "Lozova community"
+      ],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Лиманівка",
+          "settlement_en": "Lymanivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Berestyn Raion",
+          "katotth_id": "UA63060010140045661",
+          "coordinates_lon_lat": [
+            35.2173819,
+            49.110382
+          ],
+          "osm_id": "337571586"
+        },
+        {
+          "settlement_uk": "Лиманівка",
+          "settlement_en": "Lymanivka",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Lozova Raion",
+          "katotth_id": "UA63100050040061549",
+          "coordinates_lon_lat": [
+            36.2778585,
+            48.9356897
+          ],
+          "osm_id": "337579677"
+        }
+      ]
+    },
+    {
+      "settlement": "Lypova Dolyna",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Sumy region"
+      ],
+      "ledger_district_values": [
+        "Lypova Dolyna community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Липова Долина",
+          "settlement_en": "Lypova Dolyna",
+          "oblast_en": "Sumy Oblast",
+          "raion_en": "Romny Raion",
+          "katotth_id": "UA59060070010030190",
+          "coordinates_lon_lat": [
+            33.7990004,
+            50.5637857
+          ],
+          "osm_id": "337519813"
+        }
+      ]
+    },
+    {
+      "settlement": "Malyn",
+      "incident_records": 2,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Zhytomyr region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Малин",
+          "settlement_en": "Malyn",
+          "oblast_en": "Zhytomyr Oblast",
+          "raion_en": "Korosten Raion",
+          "katotth_id": "UA18060130010010134",
+          "coordinates_lon_lat": [
+            29.2414346,
+            50.7677902
+          ],
+          "osm_id": "337516475"
+        }
+      ]
+    },
+    {
+      "settlement": "Mazivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Sumy region"
+      ],
+      "ledger_district_values": [
+        "Novoslobidska community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Мазівка",
+          "settlement_en": "Mazivka",
+          "oblast_en": "Sumy Oblast",
+          "raion_en": "Konotop Raion",
+          "katotth_id": "UA59020110170053914",
+          "coordinates_lon_lat": [
+            33.995468,
+            51.37619
+          ],
+          "osm_id": "337508901"
+        }
+      ]
+    },
+    {
+      "settlement": "Mena",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Chernihiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Мена",
+          "settlement_en": "Mena",
+          "oblast_en": "Chernihiv Oblast",
+          "raion_en": "Koriukivka Raion",
+          "katotth_id": "UA74020030010065172",
+          "coordinates_lon_lat": [
+            32.21638,
+            51.52279
+          ],
+          "osm_id": "337507351"
+        }
+      ]
+    },
+    {
+      "settlement": "Merefa",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Мерефа",
+          "settlement_en": "Merefa",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Kharkiv Raion",
+          "katotth_id": "UA63120150010020962",
+          "coordinates_lon_lat": [
+            36.0628675,
+            49.8183386
+          ],
+          "osm_id": "1685829433"
+        }
+      ]
+    },
+    {
+      "settlement": "Mykolaiv",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Mykolaiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Миколаїв",
+          "settlement_en": "Mykolaiv",
+          "oblast_en": "Mykolaiv Oblast",
+          "raion_en": "Mykolaiv Raion",
+          "katotth_id": "UA48060150010035747",
+          "coordinates_lon_lat": [
+            31.9939666,
+            46.9758615
+          ],
+          "osm_id": "60410873"
+        }
+      ]
+    },
+    {
+      "settlement": "Near Bezruky",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [
+        "Derhachi community"
+      ],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Near Dovzhyk",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [
+        "Bohodukhiv district"
+      ],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Near Maslii",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [
+        "Kharkiv district"
+      ],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Near Sadove",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kherson region"
+      ],
+      "ledger_district_values": [
+        "Kherson community"
+      ],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Nikopol",
+      "incident_records": 2,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Dnipropetrovsk region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Нікополь",
+          "settlement_en": "Nikopol",
+          "oblast_en": "Dnipropetrovsk Oblast",
+          "raion_en": "Nikopol Raion",
+          "katotth_id": "UA12080050010010114",
+          "coordinates_lon_lat": [
+            34.3917272,
+            47.5692061
+          ],
+          "osm_id": "265058407"
+        }
+      ]
+    },
+    {
+      "settlement": "Nizhyn",
+      "incident_records": 1,
+      "documented_civilian_deaths": 7,
+      "ledger_regions": [
+        "Chernihiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Ніжин",
+          "settlement_en": "Nizhyn",
+          "oblast_en": "Chernihiv Oblast",
+          "raion_en": "Nizhyn Raion",
+          "katotth_id": "UA74040250010023991",
+          "coordinates_lon_lat": [
+            31.8806289,
+            51.0464747
+          ],
+          "osm_id": "337512379"
+        }
+      ]
+    },
+    {
+      "settlement": "Nova Vodolaha",
+      "incident_records": 1,
+      "documented_civilian_deaths": 6,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Нова Водолага",
+          "settlement_en": "Nova Vodolaha",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Kharkiv Raion",
+          "katotth_id": "UA63120170010054489",
+          "coordinates_lon_lat": [
+            35.8601594,
+            49.7181212
+          ],
+          "osm_id": "337548059"
+        }
+      ]
+    },
+    {
+      "settlement": "Novodonetske",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Kramatorsk district"
+      ],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Новодонецьке",
+          "settlement_en": "Novodonetske",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Volnovakha Raion",
+          "katotth_id": "UA14040130140015785",
+          "coordinates_lon_lat": [
+            36.9606117,
+            47.7555461
+          ],
+          "osm_id": "256614833"
+        },
+        {
+          "settlement_uk": "Новодонецьке",
+          "settlement_en": "Novodonetske",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120150010028915",
+          "coordinates_lon_lat": [
+            36.9819183,
+            48.6342604
+          ],
+          "osm_id": "256613821"
+        }
+      ]
+    },
+    {
+      "settlement": "Novooleksandrivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Zaporizhia region"
+      ],
+      "ledger_district_values": [
+        "Zaporizhia district"
+      ],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Новоолександрівка",
+          "settlement_en": "Novooleksandrivka",
+          "oblast_en": "Zaporizhia Oblast",
+          "raion_en": "Zaporizhia Raion",
+          "katotth_id": "UA23060210010059808",
+          "coordinates_lon_lat": [
+            35.36739,
+            47.751041
+          ],
+          "osm_id": "337670456"
+        },
+        {
+          "settlement_uk": "Новоолександрівка",
+          "settlement_en": "Novooleksandrivka",
+          "oblast_en": "Zaporizhia Oblast",
+          "raion_en": "Melitopol Raion",
+          "katotth_id": "UA23080010070047320",
+          "coordinates_lon_lat": [
+            34.910431,
+            47.107311
+          ],
+          "osm_id": "337682768"
+        },
+        {
+          "settlement_uk": "Новоолександрівка",
+          "settlement_en": "Novooleksandrivka",
+          "oblast_en": "Zaporizhia Oblast",
+          "raion_en": "Melitopol Raion",
+          "katotth_id": "UA23080150130062749",
+          "coordinates_lon_lat": [
+            35.780895,
+            46.817677
+          ],
+          "osm_id": "337686459"
+        }
+      ]
+    },
+    {
+      "settlement": "Odesa",
+      "incident_records": 5,
+      "documented_civilian_deaths": 11,
+      "ledger_regions": [
+        "Odesa region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Одеса",
+          "settlement_en": "Odesa",
+          "oblast_en": "Odesa Oblast",
+          "raion_en": "Odesa Raion",
+          "katotth_id": "UA51100270010076757",
+          "coordinates_lon_lat": [
+            30.7322878,
+            46.4843023
+          ],
+          "osm_id": "26150437"
+        }
+      ]
+    },
+    {
+      "settlement": "Orikhiv",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Zaporizhia region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Оріхів",
+          "settlement_en": "Orikhiv",
+          "oblast_en": "Zaporizhia Oblast",
+          "raion_en": "Polohy Raion",
+          "katotth_id": "UA23100170010023304",
+          "coordinates_lon_lat": [
+            35.7855471,
+            47.5754426
+          ],
+          "osm_id": "337674434"
+        }
+      ]
+    },
+    {
+      "settlement": "Pavlohrad",
+      "incident_records": 2,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Dnipropetrovsk region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Павлоград",
+          "settlement_en": "Pavlohrad",
+          "oblast_en": "Dnipropetrovsk Oblast",
+          "raion_en": "Pavlohrad Raion",
+          "katotth_id": "UA12120070010055676",
+          "coordinates_lon_lat": [
+            35.8703695,
+            48.5316759
+          ],
+          "osm_id": "265059962"
+        }
+      ]
+    },
+    {
+      "settlement": "Ploske",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kharkiv region"
+      ],
+      "ledger_district_values": [
+        "Velykyi Burluk community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Плоске",
+          "settlement_en": "Ploske",
+          "oblast_en": "Kharkiv Oblast",
+          "raion_en": "Kupiansk Raion",
+          "katotth_id": "UA63080010260079310",
+          "coordinates_lon_lat": [
+            37.3495833,
+            50.0410255
+          ],
+          "osm_id": "337536887"
+        }
+      ]
+    },
+    {
+      "settlement": "Podilsk",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Odesa region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Подільськ",
+          "settlement_en": "Podilsk",
+          "oblast_en": "Odesa Oblast",
+          "raion_en": "Podilsk Raion",
+          "katotth_id": "UA51120190010049331",
+          "coordinates_lon_lat": [
+            29.5304957,
+            47.7497422
+          ],
+          "osm_id": "337670266"
+        }
+      ]
+    },
+    {
+      "settlement": "Pokrovske",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Dnipropetrovsk region"
+      ],
+      "ledger_district_values": [
+        "Pokrovske community, Nikopol district"
+      ],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Покровське",
+          "settlement_en": "Pokrovske",
+          "oblast_en": "Dnipropetrovsk Oblast",
+          "raion_en": "Nikopol Raion",
+          "katotth_id": "UA12080110010027403",
+          "coordinates_lon_lat": [
+            34.15443,
+            47.546421
+          ],
+          "osm_id": "337674757"
+        },
+        {
+          "settlement_uk": "Покровське",
+          "settlement_en": "Pokrovske",
+          "oblast_en": "Dnipropetrovsk Oblast",
+          "raion_en": "Synelnykove Raion",
+          "katotth_id": "UA12140250010057863",
+          "coordinates_lon_lat": [
+            36.2333808,
+            47.9808528
+          ],
+          "osm_id": "337663715"
+        }
+      ]
+    },
+    {
+      "settlement": "Pryluky",
+      "incident_records": 1,
+      "documented_civilian_deaths": 22,
+      "ledger_regions": [
+        "Chernihiv region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Прилуки",
+          "settlement_en": "Pryluky",
+          "oblast_en": "Chernihiv Oblast",
+          "raion_en": "Pryluky Raion",
+          "katotth_id": "UA74080130010045104",
+          "coordinates_lon_lat": [
+            32.3866658,
+            50.5950864
+          ],
+          "osm_id": "1105432954"
+        }
+      ]
+    },
+    {
+      "settlement": "Putyvl",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Sumy region"
+      ],
+      "ledger_district_values": [
+        "Putyvl community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Путивль",
+          "settlement_en": "Putyvl",
+          "oblast_en": "Sumy Oblast",
+          "raion_en": "Konotop Raion",
+          "katotth_id": "UA59020150010023159",
+          "coordinates_lon_lat": [
+            33.8715451,
+            51.3359821
+          ],
+          "osm_id": "337509379"
+        }
+      ]
+    },
+    {
+      "settlement": "Rivne",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Rivne region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Рівне",
+          "settlement_en": "Rivne",
+          "oblast_en": "Rivne Oblast",
+          "raion_en": "Rivne Raion",
+          "katotth_id": "UA56060470010041018",
+          "coordinates_lon_lat": [
+            26.2513165,
+            50.6196175
+          ],
+          "osm_id": "146541158"
+        }
+      ]
+    },
+    {
+      "settlement": "Seredyno-Budska community",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Sumy region"
+      ],
+      "ledger_district_values": [],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Serhiivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Kramatorsk district"
+      ],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Сергіївка",
+          "settlement_en": "Serhiivka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120010050096041",
+          "coordinates_lon_lat": [
+            37.37583,
+            48.67321
+          ],
+          "osm_id": "256618317"
+        },
+        {
+          "settlement_uk": "Сергіївка",
+          "settlement_en": "Serhiivka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Mariupol Raion",
+          "katotth_id": "UA14140070200046499",
+          "coordinates_lon_lat": [
+            37.2112702,
+            47.2724349
+          ],
+          "osm_id": "256615226"
+        },
+        {
+          "settlement_uk": "Сергіївка",
+          "settlement_en": "Serhiivka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Pokrovskii Raion",
+          "katotth_id": "UA14160050280071451",
+          "coordinates_lon_lat": [
+            37.41085,
+            48.22208
+          ],
+          "osm_id": "256615843"
+        },
+        {
+          "settlement_uk": "Сергіївка",
+          "settlement_en": "Serhiivka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Pokrovskii Raion",
+          "katotth_id": "UA14160250070081774",
+          "coordinates_lon_lat": [
+            36.92539,
+            48.31272
+          ],
+          "osm_id": "256616489"
+        }
+      ]
+    },
+    {
+      "settlement": "Shabelkivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Kramatorsk community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Шабельківка",
+          "settlement_en": "Shabelkivka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120090080054106",
+          "coordinates_lon_lat": [
+            37.4907836,
+            48.7506398
+          ],
+          "osm_id": "256613905"
+        }
+      ]
+    },
+    {
+      "settlement": "Shalyhyne",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Sumy region"
+      ],
+      "ledger_district_values": [
+        "Shostka district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Шалигине",
+          "settlement_en": "Shalyhyne",
+          "oblast_en": "Sumy Oblast",
+          "raion_en": "Shostka Raion",
+          "katotth_id": "UA59100150010020034",
+          "coordinates_lon_lat": [
+            34.099838,
+            51.575661
+          ],
+          "osm_id": "337506764"
+        }
+      ]
+    },
+    {
+      "settlement": "Shostka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Sumy region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Шостка",
+          "settlement_en": "Shostka",
+          "oblast_en": "Sumy Oblast",
+          "raion_en": "Shostka Raion",
+          "katotth_id": "UA59100170010017917",
+          "coordinates_lon_lat": [
+            33.4728542,
+            51.864355
+          ],
+          "osm_id": "337504305"
+        }
+      ]
+    },
+    {
+      "settlement": "Sloviansk",
+      "incident_records": 14,
+      "documented_civilian_deaths": 35,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Private residential sector",
+        "Central Sloviansk",
+        "Residential neighbourhoods"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Слов’янськ",
+          "settlement_en": "Sloviansk",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120210010032554",
+          "coordinates_lon_lat": [
+            37.6058241,
+            48.8522691
+          ],
+          "osm_id": "256613986"
+        }
+      ]
+    },
+    {
+      "settlement": "Stepaniivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Sukhanivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Суханівка",
+          "settlement_en": "Sukhanivka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120210020038041",
+          "coordinates_lon_lat": [
+            37.5540955,
+            48.8182073
+          ],
+          "osm_id": "256617990"
+        }
+      ]
+    },
+    {
+      "settlement": "Sumy",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Sumy region"
+      ],
+      "ledger_district_values": [
+        "Kovpakivsky district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Суми",
+          "settlement_en": "Sumy",
+          "oblast_en": "Sumy Oblast",
+          "raion_en": "Sumy Raion",
+          "katotth_id": "UA59080270010036634",
+          "coordinates_lon_lat": [
+            34.8027723,
+            50.9119775
+          ],
+          "osm_id": "265057614"
+        }
+      ]
+    },
+    {
+      "settlement": "Synelnykove",
+      "incident_records": 1,
+      "documented_civilian_deaths": 4,
+      "ledger_regions": [
+        "Dnipropetrovsk region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Синельникове",
+          "settlement_en": "Synelnykove",
+          "oblast_en": "Dnipropetrovsk Oblast",
+          "raion_en": "Synelnykove Raion",
+          "katotth_id": "UA12140310010049426",
+          "coordinates_lon_lat": [
+            35.5246984,
+            48.3269304
+          ],
+          "osm_id": "337602652"
+        }
+      ]
+    },
+    {
+      "settlement": "Uman",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Cherkasy region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Умань",
+          "settlement_en": "Uman",
+          "oblast_en": "Cherkasy Oblast",
+          "raion_en": "Uman Raion",
+          "katotth_id": "UA71060210010010251",
+          "coordinates_lon_lat": [
+            30.2203052,
+            48.7497621
+          ],
+          "osm_id": "248777764"
+        }
+      ]
+    },
+    {
+      "settlement": "Vilniansk",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Zaporizhia region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Вільнянськ",
+          "settlement_en": "Vilniansk",
+          "oblast_en": "Zaporizhia Oblast",
+          "raion_en": "Zaporizhia Raion",
+          "katotth_id": "UA23060030010056906",
+          "coordinates_lon_lat": [
+            35.43159,
+            47.9433
+          ],
+          "osm_id": "337665263"
+        }
+      ]
+    },
+    {
+      "settlement": "Vinnytsia",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Vinnytsia region"
+      ],
+      "ledger_district_values": [],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Вінниця",
+          "settlement_en": "Vinnytsia",
+          "oblast_en": "Vinnytsia Oblast",
+          "raion_en": "Vinnytsia Raion",
+          "katotth_id": "UA05020030010063857",
+          "coordinates_lon_lat": [
+            28.467975,
+            49.2320162
+          ],
+          "osm_id": "249748477"
+        }
+      ]
+    },
+    {
+      "settlement": "Vlasivka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Kirovohrad region"
+      ],
+      "ledger_district_values": [
+        "Svitlovodsk community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Власівка",
+          "settlement_en": "Vlasivka",
+          "oblast_en": "Kirovohrad Oblast",
+          "raion_en": "Oleksandriia Raion",
+          "katotth_id": "UA35080170020058306",
+          "coordinates_lon_lat": [
+            33.2791833,
+            49.1161177
+          ],
+          "osm_id": "337571638"
+        }
+      ]
+    },
+    {
+      "settlement": "Vyshneve",
+      "incident_records": 1,
+      "documented_civilian_deaths": 3,
+      "ledger_regions": [
+        "Kyiv region"
+      ],
+      "ledger_district_values": [
+        "Bucha district"
+      ],
+      "status": "ambiguous",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Вишневе",
+          "settlement_en": "Vyshneve",
+          "oblast_en": "Kyiv Oblast",
+          "raion_en": "Brovary Raion",
+          "katotth_id": "UA32060110050036225",
+          "coordinates_lon_lat": [
+            31.971701,
+            50.385822
+          ],
+          "osm_id": "337522929"
+        },
+        {
+          "settlement_uk": "Вишневе",
+          "settlement_en": "Vyshneve",
+          "oblast_en": "Kyiv Oblast",
+          "raion_en": "Bucha district",
+          "katotth_id": "UA32080090010037585",
+          "coordinates_lon_lat": [
+            30.3678999,
+            50.3917497
+          ],
+          "osm_id": "36507630"
+        }
+      ]
+    },
+    {
+      "settlement": "Yahotyn",
+      "incident_records": 2,
+      "documented_civilian_deaths": 3,
+      "ledger_regions": [
+        "Kyiv region"
+      ],
+      "ledger_district_values": [
+        "Boryspil district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Яготин",
+          "settlement_en": "Yahotyn",
+          "oblast_en": "Kyiv Oblast",
+          "raion_en": "Boryspil Raion",
+          "katotth_id": "UA32040210010094429",
+          "coordinates_lon_lat": [
+            31.7634861,
+            50.2758913
+          ],
+          "osm_id": "337525267"
+        }
+      ]
+    },
+    {
+      "settlement": "Yarova",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Lyman community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Ярова",
+          "settlement_en": "Yarova",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120110060045900",
+          "coordinates_lon_lat": [
+            37.6395032,
+            49.0600325
+          ],
+          "osm_id": "256616096"
+        }
+      ]
+    },
+    {
+      "settlement": "Yasna Polyana",
+      "incident_records": 1,
+      "documented_civilian_deaths": 1,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Yasnohirka",
+      "incident_records": 4,
+      "documented_civilian_deaths": 5,
+      "ledger_regions": [
+        "Donetsk region"
+      ],
+      "ledger_district_values": [
+        "Kramatorsk community"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Ясногірка",
+          "settlement_en": "Yasnohirka",
+          "oblast_en": "Donetsk Oblast",
+          "raion_en": "Kramatorsk Raion",
+          "katotth_id": "UA14120090100059300",
+          "coordinates_lon_lat": [
+            37.5536569,
+            48.7786606
+          ],
+          "osm_id": "256613903"
+        }
+      ]
+    },
+    {
+      "settlement": "Zaporizhia",
+      "incident_records": 17,
+      "documented_civilian_deaths": 52,
+      "ledger_regions": [
+        "Zaporizhia region"
+      ],
+      "ledger_district_values": [
+        "Kosmichny district",
+        "Khortytsky district",
+        "Zavodskyi district",
+        "Voznesenivsky district",
+        "Dnipro district",
+        "Dniprovsky district",
+        "Oleksandrivsky district",
+        "Shevchenkivsky district"
+      ],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Zaporizhia city and district",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Zaporizhia region"
+      ],
+      "ledger_district_values": [],
+      "status": "unmatched",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": []
+    },
+    {
+      "settlement": "Zolota Balka",
+      "incident_records": 1,
+      "documented_civilian_deaths": 2,
+      "ledger_regions": [
+        "Kherson region"
+      ],
+      "ledger_district_values": [
+        "Berislav district"
+      ],
+      "status": "unique_candidate",
+      "match_rule": "Exact normalized English or Ukrainian settlement name plus oblast-level match",
+      "candidates": [
+        {
+          "settlement_uk": "Золота Балка",
+          "settlement_en": "Zolota Balka",
+          "oblast_en": "Kherson Oblast",
+          "raion_en": "Beryslav Raion",
+          "katotth_id": "UA65020170040073651",
+          "coordinates_lon_lat": [
+            33.965092,
+            47.375996
+          ],
+          "osm_id": "337677786"
+        }
+      ]
+    }
+  ]
+}
