@@ -66,14 +66,14 @@
     "provisional_settlement_candidates_from_null_rows": 1,
     "district_missing_records": 124,
     "deaths_in_records_without_district": 273,
-    "records_missing_district_with_unique_geography_candidate": 96,
-    "deaths_in_those_records": 203
+    "records_missing_district_with_unique_geography_candidate": 102,
+    "deaths_in_those_records": 213
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
     "date_review": "235 records carry at least one source metadata tag for incident_date. Three do not, although the attached source narratives identify the attack date. All 238 date fields still require a source-level pass. Eight identifiers embed a date that differs from the incident_date field. Four are the Donetsk event-date corrections already documented in the project's Dec. 5 methodology note; the remaining four also appear to have stale identifiers rather than incorrect incident_date fields. Identifier dates are not source evidence.",
     "totals": "The 563 figure is the raw sum across all ledger scope classifications, not the public civilian running minimum. Scope totals are retained separately.",
-    "location_review": "The 21 settlement-null records cover 23 deaths. One is source-resolved to Nikopol (Dec. 1). The Nov. 22 Bila Tserkva district death has Salyvinky as a provisional candidate pending primary-source confirmation. Among the other records, 153 settlement names have unique geography candidates after record-level filtering, including eight manual resolutions that corrected crosswalk omissions or false ambiguities. One Fedorivka remains genuinely ambiguous. Seven named or approximate places still need a better geography match, and one label is absent from the crosswalk. Forty-seven Kyiv and Zaporizhia city records need the city geography layer. Separately, 96 records lacking a district field have a unique candidate raion in the crosswalk, covering 203 deaths. Those are proposed administrative geography values in this audit, not canonical edits."
+    "location_review": "The 21 settlement-null records cover 23 deaths. One is source-resolved to Nikopol (Dec. 1). The Nov. 22 Bila Tserkva district death has Salyvinky as a provisional candidate pending primary-source confirmation. Among the other records, 153 settlement names have unique geography candidates after record-level filtering, including eight manual resolutions that corrected crosswalk omissions or false ambiguities. One Fedorivka remains genuinely ambiguous. Seven named or approximate places still need a better geography match, and one label is absent from the crosswalk. Forty-seven Kyiv and Zaporizhia city records need the city geography layer. Separately, 101 records lacking a district field now have a candidate raion after crosswalk and manual place resolution, covering 213 deaths. Those are proposed administrative geography values in this audit, not canonical edits."
   },
   "records": [
     {
@@ -879,7 +879,14 @@
           "basis": "Ukrinform, Ukrainska Pravda and Hromadske all identify the fatal debris strike in Ivano-Frankivsk city.",
           "status": "high confidence; city name is unambiguous"
         },
-        "review_note": "The city is explicitly identified by multiple sources. The settlement crosswalk's omission is a geography-layer coverage gap, not an incident-location ambiguity."
+        "review_note": "The city is explicitly identified by multiple sources. The settlement crosswalk's omission is a geography-layer coverage gap, not an incident-location ambiguity.",
+        "administrative_geography_candidate": {
+          "settlement": "Ivano-Frankivsk",
+          "district": "Ivano-Frankivsk Raion",
+          "region": "Ivano-Frankivsk region",
+          "status": "manual_candidate_supported_by_named_place_and_administrative_source",
+          "note": "City explicitly named by three reports; administrative parent is Ivano-Frankivsk Raion. Canonical location remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -3714,7 +3721,14 @@
           "basis": "Sources explicitly identify the central market and warehouse strike as being in the city of Lozova. The five crosswalk candidates are same-name rural settlements, not the city.",
           "status": "high confidence city-level resolution; city point still needs a dedicated city-geography source"
         },
-        "review_note": "Do not leave these as five-way ambiguous settlement matches. The fatal sites are in Lozova city. The current crosswalk's candidates are rural namesakes and should be excluded."
+        "review_note": "Do not leave these as five-way ambiguous settlement matches. The fatal sites are in Lozova city. The current crosswalk's candidates are rural namesakes and should be excluded.",
+        "administrative_geography_candidate": {
+          "settlement": "Lozova",
+          "district": "Lozova Raion",
+          "region": "Kharkiv region",
+          "status": "manual_candidate_supported_by_named_place_and_administrative_source",
+          "note": "The central market is in Lozova city, the administrative centre of Lozova Raion. Canonical location remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -4642,7 +4656,14 @@
           "basis": "Sources explicitly identify the central market and warehouse strike as being in the city of Lozova. The five crosswalk candidates are same-name rural settlements, not the city.",
           "status": "high confidence city-level resolution; city point still needs a dedicated city-geography source"
         },
-        "review_note": "Do not leave these as five-way ambiguous settlement matches. The fatal sites are in Lozova city. The current crosswalk's candidates are rural namesakes and should be excluded."
+        "review_note": "Do not leave these as five-way ambiguous settlement matches. The fatal sites are in Lozova city. The current crosswalk's candidates are rural namesakes and should be excluded.",
+        "administrative_geography_candidate": {
+          "settlement": "Lozova",
+          "district": "Lozova Raion",
+          "region": "Kharkiv region",
+          "status": "manual_candidate_supported_by_named_place_and_administrative_source",
+          "note": "The warehouse strike is in Lozova city, the administrative centre of Lozova Raion. Canonical location remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -8052,7 +8073,15 @@
           "basis": "Kherson City Military Administration and regional administration report the fatal attack in Antonivka. Suspilne describes it as a suburb of Kherson. The KATOTTH community register places Antonivka within Kherson urban community and Kherson Raion.",
           "status": "high confidence"
         },
-        "review_note": "The three candidate Antonivkas in the raw crosswalk are disambiguated by the source's Kherson-city context and the official community register."
+        "review_note": "The three candidate Antonivkas in the raw crosswalk are disambiguated by the source's Kherson-city context and the official community register.",
+        "administrative_geography_candidate": {
+          "settlement": "Antonivka",
+          "district": "Kherson Raion",
+          "region": "Kherson region",
+          "katottg_id": "UA65100150020050619",
+          "status": "manual_candidate_supported_by_named_place_and_administrative_source",
+          "note": "Antonivka is listed in Kherson urban territorial community, Kherson Raion. Canonical location remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -10346,7 +10375,15 @@
           "basis": "Donetsk Regional Military Administration and police reporting identify the death in Yasna Polyana. Free Radio identifies it as Yasna Polyana in Kramatorsk community. The state KATOTTH listing confirms the settlement and code in Kramatorsk Raion.",
           "status": "high confidence"
         },
-        "review_note": "The crosswalk miss is a data-layer omission. Do not confuse this Donetsk Yasna Polyana with a different Yasna Polyana in Zaporizhia region."
+        "review_note": "The crosswalk miss is a data-layer omission. Do not confuse this Donetsk Yasna Polyana with a different Yasna Polyana in Zaporizhia region.",
+        "administrative_geography_candidate": {
+          "settlement": "Yasna Polyana",
+          "district": "Kramatorsk Raion",
+          "region": "Donetsk region",
+          "katottg_id": "UA14120090090054475",
+          "status": "manual_candidate_supported_by_named_place_and_administrative_source",
+          "note": "The state KATOTTH list identifies Yasna Polyana in Kramatorsk urban territorial community, Kramatorsk Raion. Canonical location remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
@@ -14682,7 +14719,14 @@
           "basis": "The cited regional administration and police sources identify the fatal strike at a woodworking enterprise in Horodnia. The same town is independently represented in the ledger's Nov. 25 sawmill record with Chernihiv district attribution; the two records are distinct incidents.",
           "status": "high confidence city/town resolution; confirm against current KATOTTH city record before coordinate assignment"
         },
-        "review_note": "The crosswalk's two candidates are same-name settlement records; the incident source describes the town of Horodnia. The Nov. 25 sawmill death is a separate incident, not a duplicate."
+        "review_note": "The crosswalk's two candidates are same-name settlement records; the incident source describes the town of Horodnia. The Nov. 25 sawmill death is a separate incident, not a duplicate.",
+        "administrative_geography_candidate": {
+          "settlement": "Horodnia",
+          "district": "Chernihiv Raion",
+          "region": "Chernihiv region",
+          "status": "manual_candidate_supported_by_named_place_and_administrative_source",
+          "note": "The named town of Horodnia is in Chernihiv Raion. The separate Nov. 25 sawmill record in Horodnia also carries Chernihiv district. Canonical location remains unchanged pending editorial review."
+        }
       },
       "overlap_note": null,
       "review_flags": [
