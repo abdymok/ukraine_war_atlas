@@ -192,7 +192,7 @@
       "communitySeparated": 20,
       "urbanDistrictSeparated": 41,
       "venueSeparated": 8,
-      "settlementUnconfirmed": 3
+      "settlementUnconfirmed": 4
     },
     "records_with_unresolved_date_boundary": 5,
     "records_with_provisional_community_to_settlement_assignment": 3,
@@ -201,7 +201,8 @@
     "external_gap_incidents": 10,
     "external_gap_deaths": 21,
     "external_gap_incident_leads_with_date_boundary": 2,
-    "confirmed_incident_date_field_errors_identified": 1
+    "confirmed_incident_date_field_errors_identified": 1,
+    "records_with_probable_settlement_candidate_due_identity_conflict": 1
   },
   "interpretation": {
     "settlement_crosswalk": "153 records have a single candidate after record-level oblast/raion narrowing. Five remain ambiguous. Nine have no candidate in the current geography layer. Three settlement labels are not represented in that layer. Forty-seven records refer to Kyiv or Zaporizhia city and require a separate city geography layer. Twenty-one records have no settlement assigned in the canonical ledger.",
@@ -10165,27 +10166,62 @@
         "review_note": "Tkachenko's Nov. 7 update says the 66-year-old man died in hospital after being wounded in the previous evening's Nov. 6 attack. The incident date is Nov. 6, not the hospital-death date."
       },
       "location_audit": {
-        "status": "settlement_not_assigned",
+        "status": "probable_settlement_candidate_age_conflict",
         "candidate": null,
         "candidates": [],
-        "review_note": "The victim was a 66-year-old man who died in hospital on Nov. 7 from injuries sustained in the Nov. 6 attack. A separate report mentions two injured people at a house in Bohdanivka, including a 26-year-old man and a woman with acute stress. Those details do not identify the 66-year-old fatality as a Bohdanivka resident or as one of those two people. Do not assign Bohdanivka.",
+        "review_note": "Bohdanivka is now a probable settlement candidate. Kyiv Post links the fatality to the Bohdanivka house strike, but the DSNS account gives the rescued man as 75 while the regional death update gives 66. Keep the canonical settlement null until the identity discrepancy is resolved.",
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
-          "settlement": null,
+          "settlement": "Bohdanivka",
           "region": "Kyiv region",
-          "administrative_raion": "Brovary district",
+          "administrative_raion": "Brovary Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "probable_not_confirmed_due_age_conflict"
+        },
+        "source_supported_candidate": {
+          "settlement": "Bohdanivka",
+          "district": "Brovary Raion",
+          "basis": "Kyiv Post reports the drone strike on a private house in Bohdanivka and says the injured man later died after Tkachenko's update. DSNS reporting identifies the rescued man as born in 1951 (75), while Kyiv OVA/Ukrainska Pravda report a 66-year-old man died. The sources likely refer to the same incident, but the age discrepancy prevents full identity confirmation.",
+          "status": "probable location; requires victim-age/identity reconciliation"
         }
       },
       "overlap_note": null,
       "review_flags": [
         "settlement_not_assigned"
       ],
-      "reconciliation_status": "not_independently_reconciled"
+      "reconciliation_status": "not_independently_reconciled",
+      "external_validation": [
+        {
+          "publisher": "Kyiv Post, citing DSNS and Kyiv Regional Military Administration head Tymur Tkachenko",
+          "url": "https://www.kyivpost.com/post/89410",
+          "supports": [
+            "settlement_candidate",
+            "death_link",
+            "age_discrepancy"
+          ]
+        },
+        {
+          "publisher": "Ukrainska Pravda, citing National Police and Kyiv Regional Military Administration",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/07/8061690/index.amp",
+          "supports": [
+            "death_count",
+            "age_66",
+            "district"
+          ]
+        },
+        {
+          "publisher": "DSNS official post reproduced by RFE/RL",
+          "url": "https://docs.rferl.org/ru-ru-tv/2026/11/07/pdf/33892808/df8b38a21cc04eb39c2750414a498e46.pdf#page=4",
+          "supports": [
+            "Bohdanivka",
+            "man_birth_1951",
+            "rescue_site"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "UA-RIV-SARNY-DISTRICT-2026-11-06-DRONE-ATTACK",
@@ -16656,7 +16692,7 @@
         "status": "manual_settlement_and_raion_resolved",
         "candidate": null,
         "candidates": [],
-        "review_note": "Resolved. Kyiv Regional Prosecutor's Office states that the Nov. 22 drone strike destroyed a house in Salyvinky, Hrebinka community, killing a 42-year-old man and severely injuring his wife. This is the same one-death record currently stored only at Bila Tserkva district level. It is not the separate drone-debris injuries in Bila Tserkva city.",
+        "review_note": "Primary prosecutor and official KATOTTH confirm Salyvinky, Hrebinka community, Bila Tserkva Raion. Canonical settlement remains null pending deliberate ledger update.",
         "source_supported_candidate": {
           "settlement": "Salyvinky",
           "district": "Bila Tserkva Raion",
@@ -16675,14 +16711,14 @@
         },
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
-          "settlement": null,
+          "settlement": "Salyvinky",
           "region": "Kyiv region",
           "administrative_raion": "Bila Tserkva Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "source_confirmed_candidate_pending_canonical_update"
         }
       },
       "overlap_note": null,
@@ -20966,7 +21002,7 @@
         "status": "manual_settlement_confirmed",
         "candidate": null,
         "candidates": [],
-        "review_note": "The National Police source explicitly identifies Nikopol and a garage cooperative there, with the attack after 21:00 on Dec. 1. Add Nikopol as a source-supported settlement candidate in this audit. Canonical location remains unchanged pending a deliberate update.",
+        "review_note": "National Police explicitly identifies the garage cooperative in Nikopol; attack after 21:00 on Dec. 1. Canonical settlement remains null pending deliberate ledger update.",
         "source_supported_candidate": {
           "settlement": "Nikopol",
           "district": "Nikopol Raion",
@@ -20975,14 +21011,14 @@
         },
         "district_field_semantics": "administrative_raion_or_district",
         "normalized_location_candidate": {
-          "settlement": null,
+          "settlement": "Nikopol",
           "region": "Dnipropetrovsk region",
-          "administrative_raion": "Nikopol district",
+          "administrative_raion": "Nikopol Raion",
           "territorial_community": null,
           "urban_district": null,
           "venue_or_local_area": null,
           "composite_urban_districts": null,
-          "settlement_status": "as_recorded"
+          "settlement_status": "source_confirmed_candidate_pending_canonical_update"
         }
       },
       "overlap_note": null,
