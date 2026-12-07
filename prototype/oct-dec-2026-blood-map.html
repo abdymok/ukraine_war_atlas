@@ -130,15 +130,6 @@ a{color:#f0c66b}
 <script>
 (function(){
 "use strict";
-const REG="https://raw.githubusercontent.com/abdymok/ukraine-war-register/6a65f10d35716a5308e6cc6c68a1477f30c4c96a/";
-const ATLAS="https://raw.githubusercontent.com/abdymok/ukraine_war_atlast/e18d304b6b34e921df1a2a1b634a09c96b747ab1/";
-const urls={
- oct:REG+"data/observations/sector-asset-observations-2026-10.jsonl",
- nov:REG+"data/observations/sector-asset-observations-2026-11.jsonl",
- dec:REG+"data/observations/sector-asset-observations-2026-12.jsonl",
- geo:REG+"data/geography/observation-geography-2026-10-11.jsonl",
- decGeo:ATLAS+"prototype/data/december-geography-preview-2026-12-07.jsonl"
-};
 const OCHA="https://gis.unocha.org/server/rest/services/Hosted/archive_cod_ab_ukr_v05/FeatureServer/4/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&f=geojson";
 const EXPECTED_OCHA_SHA="b4a53532cdf82b334ac0447d1fcb4a80014d04dfa61ea9479cb29a6f868eb7f0";
 const start=Date.UTC(2026,9,1), end=Date.UTC(2026,11,29), dayMs=86400000;
