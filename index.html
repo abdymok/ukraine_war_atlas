@@ -1,0 +1,1681 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kyiv evidence atlas — first spatial layer</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{color-scheme:light;--ink:#171717;--muted:#686868;--line:#d7d7d7;--paper:#fff;--wash:#f4f4f2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 Georgia,"Times New Roman",serif}
+header{padding:24px clamp(18px,4vw,52px) 16px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(25px,4vw,38px);font-weight:400;margin:0 0 8px}p{margin:6px 0}.dek{color:var(--muted);max-width:900px}
+.warning{margin:16px clamp(18px,4vw,52px);padding:10px 12px;border-left:3px solid #777;background:var(--wash);font-size:14px}
+main{display:grid;grid-template-columns:minmax(300px,0.8fr) minmax(380px,1.2fr);gap:18px;padding:0 clamp(18px,4vw,52px) 36px}
+h2{font-size:20px;font-weight:400;margin:18px 0 10px}
+#map{height:520px;border:1px solid var(--line);background:#eee}
+.panel{min-width:0}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+select,input{font:inherit;border:1px solid var(--line);background:white;padding:7px;max-width:100%}
+#sites{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:10px 0}
+.site{background:white;border:1px solid var(--line);padding:8px;text-align:left;font:14px/1.3 Georgia,serif;cursor:pointer}
+.site[aria-pressed=true]{background:#ececea;border-color:#555}
+#detail{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}
+.meta{font:12px/1.4 Arial,sans-serif;color:var(--muted);letter-spacing:.02em}
+article{border-top:1px solid var(--line);padding:12px 0}
+article h3{font-size:17px;font-weight:400;margin:3px 0}
+.tag{display:inline-block;border:1px solid #aaa;padding:2px 6px;margin:3px 4px 3px 0;font:11px Arial,sans-serif}
+a{color:#8d1c1c;text-decoration:underline;overflow-wrap:anywhere}
+.evidence{font-size:14px;white-space:pre-wrap}
+.small{font:12px/1.4 Arial,sans-serif;color:var(--muted)}
+footer{padding:14px clamp(18px,4vw,52px);border-top:1px solid var(--line);color:var(--muted);font:12px Arial,sans-serif}
+@media(max-width:850px){main{grid-template-columns:1fr}#map{height:420px}}
+</style>
+</head>
+<body>
+<header><h1>Kyiv evidence atlas</h1><p class="dek">First spatial layer · 11 registered sites · 37 linked observations · source-linked place and observation records</p></header>
+<div class="warning"><strong>Geographic caution.</strong> Map points identify registered sites. They are not incident coordinates, strike points or damage locations. A “reported target” is an attributed claim, not proof of a hit.</div>
+<main>
+<section class="panel"><h2>Registered sites</h2><div id="map" aria-label="Map of registered Kyiv sites"></div><div id="sites"></div><div class="small" id="precision-note">Point precision varies by site. Select a marker or site name to inspect its record.</div></section>
+<section class="panel"><h2 id="detail-title">Select a site</h2><div id="detail"><p class="dek">The evidence panel will show observations linked to the selected place through the reviewed crosswalk.</p></div>
+<h2>Evidence records</h2><div class="controls"><select id="role"><option value="">All observation roles</option><option>physically_damaged</option><option>reported_target</option><option>operationally_affected</option><option>service_affected</option><option>context_only</option></select><input id="search" type="search" placeholder="Filter evidence text"></div><div id="records"><p class="small">Choose a site to display its linked observations.</p></div></section>
+</main>
+<footer>Data snapshot: 7 December 2026. Place, asset, crosswalk and observation records are drawn from the research register. The map is an index to evidence, not a map of impacts.</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script id="atlas-data" type="application/json">{
+  "generated_on": "2026-12-07",
+  "title": "Kyiv evidence atlas — first spatial layer",
+  "disclaimer": "Site-reference points only. These are not incident coordinates, strike points or damage locations. A reported_target observation is a claim, not proof of a hit.",
+  "places": [
+    {
+      "id": "place-kyiv-northern-bridge",
+      "name": "Northern Bridge",
+      "aliases": [
+        "North Bridge",
+        "Pivnichny Bridge"
+      ],
+      "type": "road_bridge",
+      "precision": "representative_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.536,
+          50.491
+        ]
+      },
+      "coordinate_source": "https://consafe.sit.edu.cn/_upload/article/files/79/15/1bd3ce9b4181a4e504f713b5b706/f5375de9-117f-4da1-aff3-e8b2db4e9ec2.pdf#page=71",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/04/8056383/",
+        "https://www.ukrinform.net/amp/rubric-ato/4170930-two-people-injured-in-russian-strike-on-northern-bridge-in-kyiv.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/03/8056256/index.amp",
+        "https://mvs.gov.ua/news/ivan-vigivskii-vze-zavtra-u-kijevi-budut-zaprovadzeni-rezervni-sxemi-transportnogo-spolucennia-miz-livim-ta-pravim-beregom",
+        "https://www.pravda.com.ua/news/2026/11/08/8061838/",
+        "https://en.interfax.com.ua/news/general/1232773-amp.html",
+        "https://www.pravda.com.ua/eng/news/2026/11/07/8061693/",
+        "https://t.me/vitaliy_klitschko/8079",
+        "https://t.me/vitaliy_klitschko/8080",
+        "https://t.me/vitaliy_klitschko/8081",
+        "https://t.me/vitaliy_klitschko/8082",
+        "https://t.me/vitaliy_klitschko/8083",
+        "https://interfax.com.ua/news/general/1232731-amp.html",
+        "https://t.me/KyivCityOfficial/22147",
+        "https://www.ukrinform.ua/rubric-regions/4187982-u-kievi-mozut-vidkriti-ruh-avto-pivdennim-mostom-na-livij-bereg.html"
+      ],
+      "links": [
+        "obs-2026-10-04-north-bridge-road-01",
+        "obs-2026-10-03-north-bridge-road-01",
+        "obs-2026-11-09-kyiv-traffic-schemes-three-bridges-northern-bridge",
+        "obs-2026-11-07-kyiv-ballistic-attack-residential-buildings-northern-bridge",
+        "obs-2026-10-03-north-bridge-trolleybus-network-01",
+        "obs-2026-11-25-kyiv-north-bridge-restrictions-01",
+        "obs-2026-11-09-kyiv-traffic-schemes-three-bridges-northern-bridge-truck-diversion"
+      ]
+    },
+    {
+      "id": "place-kyiv-southern-bridge",
+      "name": "Southern Bridge",
+      "aliases": [
+        "South Bridge"
+      ],
+      "type": "road_bridge",
+      "precision": "representative_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.589,
+          50.395
+        ]
+      },
+      "coordinate_source": "https://consafe.sit.edu.cn/_upload/article/files/79/15/1bd3ce9b4181a4e504f713b5b706/f5375de9-117f-4da1-aff3-e8b2db4e9ec2.pdf#page=71",
+      "source_urls": [
+        "https://t.me/KyivCityOfficial/22157",
+        "https://t.me/vitaliy_klitschko/7984",
+        "https://t.me/vitaliy_klitschko/7985",
+        "https://t.me/VA_Kyiv/22158",
+        "https://www.pravda.com.ua/eng/news/2026/10/27/8059848/",
+        "https://t.me/kyivpatrol/25716",
+        "https://t.me/KyivCityOfficial/22017",
+        "https://en.interfax.com.ua/news/general/1213703.html",
+        "https://en.interfax.com.ua/news/general/1212833.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/01/8056045/",
+        "https://www.ukrinform.ua/rubric-regions/4170198-rosiani-vdruge-atakuvali-pivdennij-mist-klicko.html",
+        "https://unn.ua/en/news/russian-strike-on-the-southern-bridge-a-support-pillar-and-the-concrete-barrier-of-the-metro-were-damaged-and-traffic-was-halted",
+        "https://t.me/KyivCityOfficial/21977",
+        "https://t.me/KyivCityOfficial/21979",
+        "https://t.me/KyivCityOfficial/22147",
+        "https://www.ukrinform.ua/rubric-regions/4187982-u-kievi-mozut-vidkriti-ruh-avto-pivdennim-mostom-na-livij-bereg.html",
+        "https://t.me/kyivmetroalerts/2363",
+        "https://t.me/kyivmetroalerts/2365",
+        "https://t.me/kyivmetroalerts/2366",
+        "https://t.me/kyivpasstrans/22462",
+        "https://en.interfax.com.ua/news/general/1224366.html",
+        "https://t.me/vitaliy_klitschko/7956",
+        "https://en.interfax.com.ua/news/general/1224309.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/22/8059161/",
+        "https://t.me/kyivmetroalerts/2395",
+        "https://t.me/kyivmetroalerts/2399"
+      ],
+      "links": [
+        "obs-2026-10-28-south-bridge-damage-assessment-01",
+        "obs-2026-10-27-kyiv-ballistic-missile-attack-03",
+        "obs-2026-10-27-kyiv-ballistic-missile-attack-05",
+        "obs-2026-10-23-southern-bridge-01",
+        "obs-2026-10-02-south-bridge-target-01",
+        "obs-2026-10-02-south-bridge-closure-01",
+        "obs-2026-10-01-south-bridge-physical-damage-01",
+        "obs-2026-10-01-south-bridge-metro-fence-01",
+        "obs-2026-11-27-kyiv-southern-bridge-road-closure-01",
+        "obs-2026-11-25-kyiv-south-bridge-restrictions-01",
+        "obs-2026-11-02-kyiv-metro-bridge-status-southern-bridge-metro",
+        "obs-2026-10-22-south-bridge-metro-damage-01",
+        "obs-2026-10-22-kyiv-ballistic-metro-damage-01",
+        "obs-2026-10-27-kyiv-ballistic-missile-attack-04",
+        "obs-2026-10-28-south-bridge-damage-assessment-02",
+        "obs-2026-11-27-kyiv-southern-bridge-metro-damage-01"
+      ]
+    },
+    {
+      "id": "place-kyiv-chp-4",
+      "name": "Darnytsia CHP (Kyiv CHP-4)",
+      "aliases": [
+        "CHP-4",
+        "Kyiv combined heat and power plant No. 4",
+        "Darnytsia CHP",
+        "Darnytsia CHPP",
+        "Darnytska power station",
+        "Kyiv-4 power station"
+      ],
+      "type": "combined_heat_power_plant",
+      "precision": "facility_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.642949,
+          50.447771
+        ]
+      },
+      "coordinate_source": "https://www.gem.wiki/Darnytska_power_station",
+      "source_urls": [
+        "https://t.me/kyiv_informue/74228",
+        "https://t.me/vitaliy_klitschko/7864",
+        "https://t.me/vitaliy_klitschko/7871",
+        "https://lb.ua/society/2026/10/14/773206_rosiyani_vdarili_kiievu.html",
+        "https://dsns.gov.ua/",
+        "https://x.com/AMK_Mapping_/status/2113073825567085006",
+        "https://www.intellinews.com/missile-war-monitor-russian-ballistic-missiles-kill-one-in-kyiv-damage-ambulance-station-south-bridge-metro-477974/",
+        "https://www.pravda.com.ua/eng/news/2026/10/15/8058111/",
+        "https://www.gem.wiki/Darnytska_power_station"
+      ],
+      "links": [
+        "obs-2026-10-14-kyiv-chp4-target-01",
+        "obs-2026-10-13-kyiv-chp4-target-01",
+        "obs-2026-10-22-kyiv-chp4-target-01",
+        "obs-2026-10-16-darnytsia-chp-hot-water-01"
+      ]
+    },
+    {
+      "id": "place-kyiv-entry-mother-of-god-monastery",
+      "name": "Kyiv Entry of the Mother of God Monastery",
+      "aliases": [
+        "Sviato-Vvedensky Monastery",
+        "Holy Presentation Monastery",
+        "Kyiv Entry of the Mother of God Monastery"
+      ],
+      "type": "religious_building",
+      "precision": "address_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.5447238014626,
+          50.43365996469325
+        ]
+      },
+      "coordinate_source": "https://maps.visicom.ua/c/30.54354%2C50.4339%2C17/f/ADR3K0MXUANA4EXM9D?lang=uk",
+      "source_urls": [
+        "https://glavcom.ua/kyiv/news/nichnij-udar-po-pechersku-poshkodzheno-monastir-ta-18-budinkiv-je-postrazhdali-1150753.html",
+        "https://live.church.ua/articles/news/2866/?lang=en",
+        "https://www.facebook.com/share/p/1FH1GsGjN3/?mibextid=wwXIfr",
+        "https://live.church.ua/monasteries/211/?lang=en",
+        "https://minio.kyivcity.gov.ua/kyivcity/sites/21/uploaded-files/Perelik%20pereimenovanykh%20u%202014-2025%20rokakh%20vulyts%20mista%20Kyieva.pdf#page=18"
+      ],
+      "links": [
+        "obs-2026-10-22-pechersk-monastery-01",
+        "obs-2026-10-22-pechersk-monastery-debris-account-01"
+      ]
+    },
+    {
+      "id": "place-kyiv-chp-5",
+      "name": "Kyiv CHP-5",
+      "aliases": [
+        "CHP-5",
+        "Kyiv combined heat and power plant No. 5"
+      ],
+      "type": "combined_heat_power_plant",
+      "precision": "facility_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.569477,
+          50.39317
+        ]
+      },
+      "coordinate_source": "https://www.gem.wiki/Kyiv_CHP-5_power_station",
+      "source_urls": [
+        "https://x.com/AMK_Mapping_/status/2113073825567085006",
+        "https://www.intellinews.com/missile-war-monitor-russian-ballistic-missiles-kill-one-in-kyiv-damage-ambulance-station-south-bridge-metro-477974/",
+        "https://www.gem.wiki/Kyiv_CHP-5_power_station"
+      ],
+      "links": [
+        "obs-2026-10-22-kyiv-chp5-target-01"
+      ]
+    },
+    {
+      "id": "place-kyiv-chernihivska-metro-station",
+      "name": "Chernihivska metro station",
+      "aliases": [
+        "Chernihivska station",
+        "Metro station Chernihivska"
+      ],
+      "type": "metro_station",
+      "precision": "station_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.63031,
+          50.45989
+        ]
+      },
+      "coordinate_source": "https://mapcarta.com/35334562",
+      "source_urls": [
+        "https://www.pravda.com.ua/news/2026/10/19/8058737/"
+      ],
+      "links": [
+        "obs-2026-10-19-kyiv-chernihivska-metro-station-01",
+        "obs-2026-10-19-kyiv-metro-tracks-cables-01"
+      ]
+    },
+    {
+      "id": "place-kyiv-cosmo-multimall",
+      "name": "Cosmo Multimall",
+      "aliases": [
+        "Cosmo Multimall",
+        "Cosmo shopping and entertainment complex"
+      ],
+      "type": "shopping_mall",
+      "precision": "address_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.442373,
+          50.450598
+        ]
+      },
+      "coordinate_source": "https://novobudovy.com/torhovi-tsentry-kyieva/torgovo-rozvazhalnij-centr",
+      "source_urls": [
+        "https://interfax.com.ua/news/economic/1222319.html",
+        "https://novobudovy.com/torhovi-tsentry-kyieva/torgovo-rozvazhalnij-centr"
+      ],
+      "links": [
+        "obs-2026-10-19-cosmo-multimall-01"
+      ]
+    },
+    {
+      "id": "place-kyiv-mercure-kyiv-congress",
+      "name": "Mercure Kyiv Congress",
+      "aliases": [
+        "Mercure Kyiv Congress hotel"
+      ],
+      "type": "hotel",
+      "precision": "facility_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.443112,
+          50.45012
+        ]
+      },
+      "coordinate_source": "https://all.accor.com/hotel/B0I0/index.en.shtml",
+      "source_urls": [
+        "https://interfax.com.ua/news/economic/1222319.html",
+        "https://www.mercurekyiv.ua/en/main-hotel/contacts",
+        "https://all.accor.com/hotel/B0I0/index.en.shtml"
+      ],
+      "links": [
+        "obs-2026-10-19-mercure-hotel-01"
+      ]
+    },
+    {
+      "id": "place-kyiv-lukianivska-metro-station",
+      "name": "Lukianivska metro station",
+      "aliases": [
+        "Lukianivska station",
+        "Metro station Lukianivska"
+      ],
+      "type": "metro_station",
+      "precision": "station_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.48181,
+          50.46236
+        ]
+      },
+      "coordinate_source": "https://mapcarta.com/N10726245822",
+      "source_urls": [
+        "https://t.me/vitaliy_klitschko/4031",
+        "https://t.me/vitaliy_klitschko/4032",
+        "https://guide.kyivcity.gov.ua/en/places/stantsiya-metropolitenu-lukyanivska"
+      ],
+      "links": [
+        "obs-2026-10-08-lukianivska-metro-entrance-01",
+        "obs-2026-10-08-lukianivska-metro-service-01"
+      ]
+    },
+    {
+      "id": "place-kyiv-paton-bridge",
+      "name": "Paton Bridge",
+      "aliases": [
+        "Paton Bridge",
+        "Mist Patona"
+      ],
+      "type": "road_bridge",
+      "precision": "representative_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.58203,
+          50.42728
+        ]
+      },
+      "coordinate_source": "https://mapcarta.com/W696376853",
+      "source_urls": [
+        "https://mvs.gov.ua/news/ivan-vigivskii-vze-zavtra-u-kijevi-budut-zaprovadzeni-rezervni-sxemi-transportnogo-spolucennia-miz-livim-ta-pravim-beregom",
+        "https://www.pravda.com.ua/news/2026/11/08/8061838/"
+      ],
+      "links": [
+        "obs-2026-11-09-kyiv-traffic-schemes-three-bridges-paton-bridge-traffic"
+      ]
+    },
+    {
+      "id": "place-kyiv-podilskyi-bridge-crossing",
+      "name": "Podilskyi Bridge Crossing",
+      "aliases": [
+        "Podilskyi bridge crossing",
+        "Podilsko-Voskresensky bridge crossing"
+      ],
+      "type": "road_bridge",
+      "precision": "representative_point",
+      "coordinates": {
+        "type": "Point",
+        "coordinates": [
+          30.53473,
+          50.47287
+        ]
+      },
+      "coordinate_source": "https://mapcarta.com/38610518",
+      "source_urls": [
+        "https://mvs.gov.ua/news/ivan-vigivskii-vze-zavtra-u-kijevi-budut-zaprovadzeni-rezervni-sxemi-transportnogo-spolucennia-miz-livim-ta-pravim-beregom",
+        "https://www.pravda.com.ua/news/2026/11/08/8061838/",
+        "https://kyivcity.gov.ua/news/podilskiy_mostoviy_perekhid_stane_klyuchovim_u_rozvitku_transportno_infrastrukturi_stolitsi_nastupniy_etap__budivnitstvo_zzdu_na_podil_ta_metro_na_troyeschinu/"
+      ],
+      "links": [
+        "obs-2026-11-09-kyiv-traffic-schemes-three-bridges-northern-bridge-truck-diversion"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset-kyiv-southern-bridge-metro-infrastructure",
+      "name": "Metro infrastructure on Southern Bridge",
+      "kind": "component",
+      "parent_place_id": "place-kyiv-southern-bridge",
+      "geometry_type": "line",
+      "location_precision": "bridge_metro_segment_unspecified",
+      "coordinates": null,
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/22/8059161/",
+        "https://www.pravda.com.ua/eng/news/2026/10/27/8059848/",
+        "https://www.kyiv1.com/en/pivdennyj-mist-tryvayut-roboty-ta-obstezhennya-pislya-obstrilu/"
+      ]
+    },
+    {
+      "id": "asset-kyiv-chernihivska-metro-tracks",
+      "name": "Track infrastructure at Chernihivska metro station",
+      "kind": "component",
+      "parent_place_id": "place-kyiv-chernihivska-metro-station",
+      "geometry_type": "line",
+      "location_precision": "station_track_section_unspecified",
+      "coordinates": null,
+      "source_urls": [
+        "https://www.pravda.com.ua/news/2026/10/19/8058737/"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "obs-2026-10-01-south-bridge-physical-damage-01",
+      "entry_id": "2026-10-01-south-bridge",
+      "source_order": 592,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "physically_damaged",
+      "geography_text": "South (Pivdenny) Bridge, Kyiv; support structure, crash barrier and roadway",
+      "evidence_text": "The Kyiv City Military Administration reported damage to a bridge support, crash barrier, roadway and metro fence.",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1212833.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/01/8056045/",
+        "https://www.ukrinform.ua/rubric-regions/4170198-rosiani-vdruge-atakuvali-pivdennij-mist-klicko.html",
+        "https://unn.ua/en/news/russian-strike-on-the-southern-bridge-a-support-pillar-and-the-concrete-barrier-of-the-metro-were-damaged-and-traffic-was-halted"
+      ],
+      "attribution": "Kyiv City Military Administration, via Interfax-Ukraine",
+      "notes": "Bridge-support, barrier and roadway damage are recorded as one bridge-asset observation. The entry describes repeated impacts but does not establish an individual asset count. Independent QC: the exact evidence phrase and separate road-bridge / metro-protective-structure classifications were rechecked against the pinned 1 Oct entry and contemporaneous Interfax-Ukraine, Ukrainska Pravda, Ukrinform and UNN reports. The bridge components remain one bridge observation; metro protective-structure damage remains a separate transport observation.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://en.interfax.com.ua/news/general/1212833.html",
+            "https://www.pravda.com.ua/eng/news/2026/10/01/8056045/",
+            "https://www.ukrinform.ua/rubric-regions/4170198-rosiani-vdruge-atakuvali-pivdennij-mist-klicko.html",
+            "https://unn.ua/en/news/russian-strike-on-the-southern-bridge-a-support-pillar-and-the-concrete-barrier-of-the-metro-were-damaged-and-traffic-was-halted"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-01-south-bridge-metro-fence-01",
+      "entry_id": "2026-10-01-south-bridge",
+      "source_order": 592,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "transport_asset_unspecified",
+      "observation_role": "physically_damaged",
+      "geography_text": "South (Pivdenny) Bridge, Kyiv; metro fence",
+      "evidence_text": "The Kyiv City Military Administration reported damage to a bridge support, crash barrier, roadway and metro fence.",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1212833.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/01/8056045/",
+        "https://www.ukrinform.ua/rubric-regions/4170198-rosiani-vdruge-atakuvali-pivdennij-mist-klicko.html",
+        "https://unn.ua/en/news/russian-strike-on-the-southern-bridge-a-support-pillar-and-the-concrete-barrier-of-the-metro-were-damaged-and-traffic-was-halted"
+      ],
+      "attribution": "Kyiv City Military Administration, via Interfax-Ukraine",
+      "notes": "Metro fence damage is recorded separately from the road bridge. The source does not identify the exact fence section or any resulting metro-service interruption. Independent QC: the exact evidence phrase and separate road-bridge / metro-protective-structure classifications were rechecked against the pinned 1 Oct entry and contemporaneous Interfax-Ukraine, Ukrainska Pravda, Ukrinform and UNN reports. The bridge components remain one bridge observation; metro protective-structure damage remains a separate transport observation.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://en.interfax.com.ua/news/general/1212833.html",
+            "https://www.pravda.com.ua/eng/news/2026/10/01/8056045/",
+            "https://www.ukrinform.ua/rubric-regions/4170198-rosiani-vdruge-atakuvali-pivdennij-mist-klicko.html",
+            "https://unn.ua/en/news/russian-strike-on-the-southern-bridge-a-support-pillar-and-the-concrete-barrier-of-the-metro-were-damaged-and-traffic-was-halted"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-02-south-bridge-target-01",
+      "entry_id": "2026-10-02-south-bridge",
+      "source_order": 589,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "reported_target",
+      "geography_text": "South (Pivdenny) Bridge, Kyiv",
+      "evidence_text": "a Russian UAV struck the South (Pivdenny) Bridge again",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1213703.html"
+      ],
+      "attribution": "Vitali Klitschko, Mayor of Kyiv, via Interfax-Ukraine",
+      "notes": "Reported bridge strike. The entry does not establish the extent of physical damage in this specific update.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://en.interfax.com.ua/news/general/1213703.html"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-02-south-bridge-closure-01",
+      "entry_id": "2026-10-02-south-bridge",
+      "source_order": 589,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "operationally_affected",
+      "geography_text": "South (Pivdenny) Bridge, Kyiv; both directions closed",
+      "evidence_text": "the Southern Bridge was fully closed to traffic in both directions.",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1213703.html"
+      ],
+      "attribution": "Kyiv City Military Administration, via Interfax-Ukraine",
+      "notes": "Traffic closure is recorded separately from the reported strike. Duration and reopening time are not established in this entry.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://en.interfax.com.ua/news/general/1213703.html"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-03-north-bridge-road-01",
+      "entry_id": "2026-10-03-north-bridge",
+      "source_order": 587,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "physically_damaged",
+      "geography_text": "North (Pivnichny) Bridge, Kyiv",
+      "evidence_text": "The road surface and trolleybus overhead contact network were damaged.",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/03/8056256/index.amp"
+      ],
+      "attribution": "Vitali Klitschko, Mayor of Kyiv, via Ukrainska Pravda",
+      "notes": "Road-surface damage is recorded separately from the overhead contact network. Routine record approved.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-northern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://www.pravda.com.ua/eng/news/2026/10/03/8056256/index.amp"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-03-north-bridge-trolleybus-network-01",
+      "entry_id": "2026-10-03-north-bridge",
+      "source_order": 587,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "transport_asset_unspecified",
+      "observation_role": "physically_damaged",
+      "geography_text": "North (Pivnichny) Bridge, Kyiv; trolleybus overhead contact network",
+      "evidence_text": "The road surface and trolleybus overhead contact network were damaged.",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/03/8056256/index.amp"
+      ],
+      "attribution": "Vitali Klitschko, Mayor of Kyiv, via Ukrainska Pravda",
+      "notes": "Trolleybus overhead contact network is a transport asset, separate from the bridge road surface. The taxonomy has no dedicated contact-wire subtype. Routine record approved.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-northern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://www.pravda.com.ua/eng/news/2026/10/03/8056256/index.amp"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-04-north-bridge-road-01",
+      "entry_id": "2026-10-04-north-bridge",
+      "source_order": 586,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "physically_damaged",
+      "geography_text": "North (Pivnichny) Bridge, Kyiv",
+      "evidence_text": "damaging the road surface",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/04/8056383/",
+        "https://www.ukrinform.net/amp/rubric-ato/4170930-two-people-injured-in-russian-strike-on-northern-bridge-in-kyiv.html"
+      ],
+      "attribution": "Vitali Klitschko and Kyiv City Administration, reported by Ukrainska Pravda and Ukrinform",
+      "notes": "Road-surface damage to the bridge is explicit. No specific span or coordinates are stated. Routine record approved.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-northern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://www.pravda.com.ua/eng/news/2026/10/04/8056383/",
+            "https://www.ukrinform.net/amp/rubric-ato/4170930-two-people-injured-in-russian-strike-on-northern-bridge-in-kyiv.html"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-08-lukianivska-metro-entrance-01",
+      "entry_id": "2026-10-08-lukianivska",
+      "source_order": 565,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "public_transport_facility",
+      "observation_role": "physically_damaged",
+      "geography_text": "Lukianivska metro station entrance, Shevchenkivsky district, Kyiv",
+      "evidence_text": "glass elements at the entrance to Lukianivska metro station had been damaged.",
+      "source_urls": [
+        "https://t.me/vitaliy_klitschko/4031",
+        "https://t.me/vitaliy_klitschko/4032"
+      ],
+      "attribution": "Vitali Klitschko, Mayor of Kyiv, via Kyiv City Administration",
+      "notes": "Damage to entrance glazing is distinct from the temporary station-service restriction. Independent QC (6 Dec 2026): PASS. Klitschko's direct post confirms glass damage at the Lukianivska metro entrance. Transport sector, `public_transport_facility` and `physically_damaged` are supported.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-lukianivska-metro-station",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://t.me/vitaliy_klitschko/4031",
+            "https://t.me/vitaliy_klitschko/4032"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-08-lukianivska-metro-service-01",
+      "entry_id": "2026-10-08-lukianivska",
+      "source_order": 565,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": null,
+      "observation_role": "service_affected",
+      "geography_text": "Lukianivska metro station, Kyiv; trains passed without stopping while station access was closed",
+      "evidence_text": "The station was temporarily closed to entry and exit, with trains passing without stopping.",
+      "source_urls": [
+        "https://t.me/vitaliy_klitschko/4031",
+        "https://t.me/vitaliy_klitschko/4032"
+      ],
+      "attribution": "Kyiv City Administration",
+      "notes": "Service restriction is recorded separately from the damaged station entrance. The entry does not state the duration of the closure. Independent QC (6 Dec 2026): PASS. Kyiv City Official confirms temporary Green Line service interruption while the metro entrance was closed. This is a service effect, separate from glass damage.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-lukianivska-metro-station",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://t.me/vitaliy_klitschko/4031",
+            "https://t.me/vitaliy_klitschko/4032"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-13-kyiv-chp4-target-01",
+      "entry_id": "2026-10-13-kyiv-ballistic-strike",
+      "source_order": 507,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "energy",
+        "heating"
+      ],
+      "asset_type_id": "combined_heat_power_plant",
+      "observation_role": "reported_target",
+      "geography_text": "Kyiv; CHP-4, exact address not stated",
+      "evidence_text": "Klitschko also reported a strike on Kyiv’s CHP-4 combined heat and power plant.",
+      "source_urls": [
+        "https://t.me/vitaliy_klitschko/7864",
+        "https://t.me/vitaliy_klitschko/7871",
+        "https://lb.ua/society/2026/10/14/773206_rosiyani_vdarili_kiievu.html",
+        "https://dsns.gov.ua/"
+      ],
+      "attribution": "Vitali Klitschko, Mayor of Kyiv",
+      "notes": "The plant is identified as a reported target. The entry says the extent of damage requires separate confirmation. This observation does not duplicate the Desniansky residential-building record already entered from the follow-up digest. This is the same CHP-4 and 13–14 Oct attack sequence represented in `obs-2026-10-14-kyiv-chp4-target-01` and the 16 Oct three-plant aggregate `obs-2026-10-16-kyiv-chp-aggregate-01`. Preserve the repeated source reports; do not count another plant or a second CHP-4 attack. Independent QC (6 Dec 2026): PASS. Klitschko's 13 Oct 20:56 post and LB.ua support a reported strike on CHP-4. `reported_target` is retained because the source does not establish damage extent. This is the same plant and attack sequence as the later reports; no second CHP-4 or new plant is counted.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-chp-4",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://t.me/vitaliy_klitschko/7864",
+            "https://t.me/vitaliy_klitschko/7871",
+            "https://lb.ua/society/2026/10/14/773206_rosiyani_vdarili_kiievu.html",
+            "https://dsns.gov.ua/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-14-kyiv-chp4-target-01",
+      "entry_id": "2026-10-14-kyiv-energy-strike-0611",
+      "source_order": 491,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "energy",
+        "heating"
+      ],
+      "asset_type_id": "combined_heat_power_plant",
+      "observation_role": "reported_target",
+      "geography_text": "Kyiv; CHP-4, exact address not stated",
+      "evidence_text": "including Trypilska thermal power plant, Kyivska and Novokyivska substations, and Kyiv’s CHP-4.",
+      "source_urls": [
+        "https://t.me/kyiv_informue/74228",
+        "https://t.me/vitaliy_klitschko/7864",
+        "https://t.me/vitaliy_klitschko/7871",
+        "https://lb.ua/society/2026/10/14/773206_rosiyani_vdarili_kiievu.html"
+      ],
+      "attribution": "Kyiv Informue, preliminary site-specific claim",
+      "notes": "The Kyiv Informue report's CHP-4 claim is corroborated by the mayor's contemporaneous 13 Oct report and the 14 Oct follow-up, reported by LB.ua. This is the same CHP-4 and 13–14 Oct attack sequence already represented by `obs-2026-10-13-kyiv-chp4-target-01`; preserve the repeated source observation but do not count another plant or a second CHP-4 attack. The other three Kyiv Informue site-specific claims in this entry remain unresolved and are not covered by this approval. Independent QC (7 Dec 2026): PASS. The evidence phrase, energy/heating sectors, `combined_heat_power_plant` asset type and `reported_target` role are supported. The source does not establish damage extent, so the role is not upgraded to `physically_damaged`.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-chp-4",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://t.me/kyiv_informue/74228",
+            "https://t.me/vitaliy_klitschko/7864",
+            "https://t.me/vitaliy_klitschko/7871",
+            "https://lb.ua/society/2026/10/14/773206_rosiyani_vdarili_kiievu.html"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-16-darnytsia-chp-hot-water-01",
+      "entry_id": "2026-10-16-energy-grid-under-pressure",
+      "source_order": 475,
+      "primary_entry_class": "follow_up",
+      "sector_ids": [
+        "heating"
+      ],
+      "asset_type_id": "combined_heat_power_plant",
+      "observation_role": "service_affected",
+      "geography_text": "Darnytsia combined heat and power plant, Kyiv; customer area not defined",
+      "evidence_text": "Kyiv’s Darnytsia combined heat and power plant halted hot-water supply to its customers.",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/15/8058111/"
+      ],
+      "attribution": "Ukrainska Pravda, reporting the hot-water suspension",
+      "notes": "Hot-water service interruption is recorded separately from plant damage. No customer geography or building count is inferred. Darnytsia CHP hot-water interruption is a service follow-up to the Oct. 13–14 CHP-4 attack reporting, not additional physical damage. Independent QC (6 Dec 2026): PASS. Ukrainska Pravda confirms Darnytsia CHP halted hot-water supply to customers after the 13–14 Oct attacks. Heating `service_affected` is distinct from plant damage.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-chp-4",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://www.pravda.com.ua/eng/news/2026/10/15/8058111/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-19-kyiv-chernihivska-metro-station-01",
+      "entry_id": "2026-10-19-kyiv-ballistic-attack",
+      "source_order": 463,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "public_transport_facility",
+      "observation_role": "physically_damaged",
+      "geography_text": "Chernihivska metro station, Kyiv",
+      "evidence_text": "Chernihivska metro station on Kyiv’s left bank had been damaged.",
+      "source_urls": [
+        "https://www.pravda.com.ua/news/2026/10/19/8058737/"
+      ],
+      "attribution": "Kyiv Mayor Vitali Klitschko and Kyiv City State Administration, reported by Ukrainska Pravda",
+      "notes": "Station damage is distinct from the damaged tracks and cable network and from the service closure. Independent QC (6 Dec 2026): PASS. Ukrainska Pravda confirms damage to Chernihivska metro station. Transport sector, `public_transport_facility` and `physically_damaged` are supported.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-chernihivska-metro-station",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://www.pravda.com.ua/news/2026/10/19/8058737/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-19-kyiv-metro-tracks-cables-01",
+      "entry_id": "2026-10-19-kyiv-ballistic-attack",
+      "source_order": 463,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "railway_infrastructure_unspecified",
+      "observation_role": "physically_damaged",
+      "geography_text": "Near Chernihivska metro station, Kyiv; track and cable sections not specified",
+      "evidence_text": "the above-ground metro station, tracks and cable network had been damaged.",
+      "source_urls": [
+        "https://www.pravda.com.ua/news/2026/10/19/8058737/"
+      ],
+      "attribution": "Kyiv City State Administration, reported by Ukrainska Pravda",
+      "notes": "Tracks and cable network are recorded as one metro-infrastructure observation. The entry does not specify exact track sections or cable type. Independent QC (6 Dec 2026): PASS. Ukrainska Pravda confirms damage to the above-ground station, running rail, contact rail and cable network. `railway_infrastructure_unspecified` is appropriately broad; exact track sections and cable types are not inferred.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-chernihivska-metro-station",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://www.pravda.com.ua/news/2026/10/19/8058737/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-19-cosmo-multimall-01",
+      "entry_id": "2026-10-19-kyiv-ballistic-attack",
+      "source_order": 463,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "commercial"
+      ],
+      "asset_type_id": "shop_or_market",
+      "observation_role": "physically_damaged",
+      "geography_text": "Cosmo Multimall, 6 Vadyma Hetmana Street, Kyiv",
+      "evidence_text": "the roof and building structures were damaged and part of the floors had collapsed.",
+      "source_urls": [
+        "https://interfax.com.ua/news/economic/1222319.html"
+      ],
+      "attribution": "Interfax-Ukraine, citing the Ukrainian Council of Shopping Centers",
+      "notes": "The entry gives a named site and street address. Damage is explicitly reported. The site is recorded separately from the adjacent Mercure hotel. Independent QC (6 Dec 2026): PASS. Interfax-Ukraine, citing the Ukrainian Council of Shopping Centers, confirms roof and structural damage and partial floor collapse at Cosmo Multimall. Commercial sector, `shop_or_market` and `physically_damaged` are supported.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-cosmo-multimall",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://interfax.com.ua/news/economic/1222319.html"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-19-mercure-hotel-01",
+      "entry_id": "2026-10-19-kyiv-ballistic-attack",
+      "source_order": 463,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "commercial"
+      ],
+      "asset_type_id": "commercial_building",
+      "observation_role": "physically_damaged",
+      "geography_text": "Mercure Kyiv Congress hotel, adjacent to Cosmo Multimall, Kyiv",
+      "evidence_text": "The adjacent Mercure Kyiv Congress hotel sustained minor glazing damage",
+      "source_urls": [
+        "https://interfax.com.ua/news/economic/1222319.html"
+      ],
+      "attribution": "Interfax-Ukraine, citing the Ukrainian Council of Shopping Centers",
+      "notes": "The hotel is recorded separately from Cosmo Multimall. The source says it remained operational. Independent QC (6 Dec 2026): PASS. Interfax-Ukraine confirms minor glazing damage to the adjacent Mercure Kyiv Congress hotel and says it remained operational. Commercial sector, `commercial_building` and `physically_damaged` are supported; the hotel remains distinct from Cosmo Multimall.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-mercure-kyiv-congress",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://interfax.com.ua/news/economic/1222319.html"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-22-kyiv-ballistic-metro-damage-01",
+      "entry_id": "2026-10-22-kyiv-ballistic-missile-attack",
+      "source_order": 439,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "transport_asset_unspecified",
+      "observation_role": "physically_damaged",
+      "geography_text": "Southern Bridge, Kyiv; part of metro infrastructure, exact structure not identified",
+      "evidence_text": "Part of the metro infrastructure on the Southern Bridge was also damaged",
+      "source_urls": [
+        "https://t.me/vitaliy_klitschko/7956",
+        "https://en.interfax.com.ua/news/general/1224309.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/22/8059161/"
+      ],
+      "attribution": "Kyiv Mayor Vitali Klitschko and Kyiv City Military Administration, reported by Interfax-Ukraine",
+      "notes": "Physical damage to metro infrastructure, separate from the limited-route service consequence. Do not infer a specific station, track or bridge component. Independent QC (6 Dec 2026): PASS. Ukrainska Pravda and Interfax confirm physical damage to part of the metro infrastructure on Southern Bridge. Transport sector and broad `transport_asset_unspecified` are supported; no specific station, track or component is inferred.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source explicitly identifies the Southern Bridge and reports metro infrastructure associated with the bridge.",
+          "source_urls": [
+            "https://t.me/vitaliy_klitschko/7956",
+            "https://en.interfax.com.ua/news/general/1224309.html",
+            "https://www.pravda.com.ua/eng/news/2026/10/22/8059161/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-22-kyiv-chp4-target-01",
+      "entry_id": "2026-10-22-kyiv-ballistic-missile-attack",
+      "source_order": 439,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "energy"
+      ],
+      "asset_type_id": "thermal_power_plant",
+      "observation_role": "reported_target",
+      "geography_text": "Kyiv; CHP-4, exact address not included in the entry",
+      "evidence_text": "CHP-4 and CHP-5 were among the targets hit",
+      "source_urls": [
+        "https://x.com/AMK_Mapping_/status/2113073825567085006",
+        "https://www.intellinews.com/missile-war-monitor-russian-ballistic-missiles-kill-one-in-kyiv-damage-ambulance-station-south-bridge-metro-477974/"
+      ],
+      "attribution": "AMK_Mapping, attributed attack account",
+      "notes": "Closeout 7 Dec 2026: approved as an attributed reported_target claim. AMK_Mapping is the origin of the specific CHP-4 claim. IntelliNews' contemporaneous Missile War Monitor account attributes the claim to AMK_Mapping and notes that no official, Kyiv city or DTEK statement confirmed a CHP hit. This record documents the attributed claim only. It is not evidence of physical damage and must be excluded from confirmed site-hit/damage counts. No exact address or coordinates inferred.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-chp-4",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://x.com/AMK_Mapping_/status/2113073825567085006",
+            "https://www.intellinews.com/missile-war-monitor-russian-ballistic-missiles-kill-one-in-kyiv-damage-ambulance-station-south-bridge-metro-477974/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-22-kyiv-chp5-target-01",
+      "entry_id": "2026-10-22-kyiv-ballistic-missile-attack",
+      "source_order": 439,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "energy"
+      ],
+      "asset_type_id": "thermal_power_plant",
+      "observation_role": "reported_target",
+      "geography_text": "Kyiv; CHP-5, exact address not included in the entry",
+      "evidence_text": "CHP-4 and CHP-5 were among the targets hit",
+      "source_urls": [
+        "https://x.com/AMK_Mapping_/status/2113073825567085006",
+        "https://www.intellinews.com/missile-war-monitor-russian-ballistic-missiles-kill-one-in-kyiv-damage-ambulance-station-south-bridge-metro-477974/"
+      ],
+      "attribution": "AMK_Mapping, attributed attack account",
+      "notes": "Closeout 7 Dec 2026: approved as an attributed reported_target claim. AMK_Mapping is the origin of the specific CHP-5 claim. IntelliNews' contemporaneous Missile War Monitor account attributes the claim to AMK_Mapping and notes that no official, Kyiv city or DTEK statement confirmed a CHP hit. This record documents the attributed claim only. It is not evidence of physical damage and must be excluded from confirmed site-hit/damage counts. No exact address or coordinates inferred.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-chp-5",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://x.com/AMK_Mapping_/status/2113073825567085006",
+            "https://www.intellinews.com/missile-war-monitor-russian-ballistic-missiles-kill-one-in-kyiv-damage-ambulance-station-south-bridge-metro-477974/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-22-pechersk-monastery-01",
+      "entry_id": "2026-10-22-pechersk-cluster-warhead-strike",
+      "source_order": 438,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "cultural"
+      ],
+      "asset_type_id": "religious_building",
+      "observation_role": "physically_damaged",
+      "geography_text": "Sviato-Vvedensky Monastery, Pechersk, Kyiv",
+      "evidence_text": "the Sviato-Vvedensky Monastery",
+      "source_urls": [
+        "https://glavcom.ua/kyiv/news/nichnij-udar-po-pechersku-poshkodzheno-monastir-ta-18-budinkiv-je-postrazhdali-1150753.html",
+        "https://live.church.ua/articles/news/2866/?lang=en"
+      ],
+      "attribution": "Glavcom, citing Pechersk District State Administration",
+      "notes": "Monastery damage is reported in the district-administration account. A separate later debris account is retained as a distinct, potentially overlapping observation. The separate Union of Orthodox Journalists account in `obs-2026-10-22-pechersk-monastery-debris-account-01` concerns the same monastery; do not count a second monastery or assume a second impact. Independent QC (6 Dec 2026): PASS. Glavcom confirms facade and window damage at Sviato-Vvedensky Monastery. Cultural sector, `religious_building` and `physically_damaged` are supported. The separate UOC debris account remains held and is not counted as a second monastery or incident. The UOC Information and Education Department independently corroborates damage to this same monastery during the same overnight attack; see `obs-2026-10-22-pechersk-monastery-debris-account-01`. No second monastery or separate impact is inferred.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-entry-mother-of-god-monastery",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://glavcom.ua/kyiv/news/nichnij-udar-po-pechersku-poshkodzheno-monastir-ta-18-budinkiv-je-postrazhdali-1150753.html",
+            "https://live.church.ua/articles/news/2866/?lang=en"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-22-pechersk-monastery-debris-account-01",
+      "entry_id": "2026-10-22-pechersk-cluster-warhead-strike",
+      "source_order": 438,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "cultural"
+      ],
+      "asset_type_id": "religious_building",
+      "observation_role": "physically_damaged",
+      "geography_text": "Sviato-Vvedensky Monastery grounds, Pechersk, Kyiv",
+      "evidence_text": "damaging the roof and walls and breaking windows.",
+      "source_urls": [
+        "https://www.facebook.com/share/p/1FH1GsGjN3/?mibextid=wwXIfr",
+        "https://live.church.ua/articles/news/2866/?lang=en"
+      ],
+      "attribution": "Union of Orthodox Journalists; independently corroborated by the UOC Information and Education Department",
+      "notes": "The original Union of Orthodox Journalists Facebook post was not retrievable, but the UOC Information and Education Department independently reports that the same Sviato-Vvedensky Monastery was damaged during the overnight 22 Oct attack, describing shrapnel damage to the roof and walls and broken windows. This corroborates the same monastery and incident already represented by `obs-2026-10-22-pechersk-monastery-01`; it does not establish a second monastery or separate impact. Independent QC (7 Dec 2026): PASS. Cultural sector, `religious_building` and `physically_damaged` are supported.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-entry-mother-of-god-monastery",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://www.facebook.com/share/p/1FH1GsGjN3/?mibextid=wwXIfr",
+            "https://live.church.ua/articles/news/2866/?lang=en"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-22-south-bridge-metro-damage-01",
+      "entry_id": "2026-10-22-pivdenny-bridge-traffic-closure",
+      "source_order": 435,
+      "primary_entry_class": "follow_up",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "transport_asset_unspecified",
+      "observation_role": "physically_damaged",
+      "geography_text": "Metro infrastructure on Pivdenny (South) Bridge, Kyiv; specific structure not identified",
+      "evidence_text": "The overnight attack damaged part of the metro infrastructure on the Southern Bridge",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1224366.html"
+      ],
+      "attribution": "Interfax-Ukraine, citing Kyiv police",
+      "notes": "Metro infrastructure damage is distinct from the road-traffic closure and reopening. The specific metro asset is not identified.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source explicitly identifies the Southern Bridge and reports metro infrastructure associated with the bridge.",
+          "source_urls": [
+            "https://en.interfax.com.ua/news/general/1224366.html"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-23-southern-bridge-01",
+      "entry_id": "2026-10-23-south-bridge-traffic-closure",
+      "source_order": 421,
+      "primary_entry_class": "service_impact",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "operationally_affected",
+      "geography_text": "Southern Bridge, Kyiv",
+      "evidence_text": "Traffic on Southern Bridge from Kyiv’s right bank to the left bank is scheduled to be suspended from 12:00 to 15:00 on Friday, Oct. 23",
+      "source_urls": [
+        "https://t.me/KyivCityOfficial/22017"
+      ],
+      "attribution": "Kyiv City State Administration",
+      "notes": "Scheduled closure for repair work. This is an operational/service restriction, not evidence of attack damage to the bridge.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://t.me/KyivCityOfficial/22017"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-27-kyiv-ballistic-missile-attack-03",
+      "entry_id": "2026-10-27-kyiv-ballistic-missile-attack",
+      "source_order": 399,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "reported_target",
+      "geography_text": "Southern Bridge, Kyiv",
+      "evidence_text": "At 05:04, Mayor Vitali Klitschko confirmed a hit on the Southern Bridge and damage to metro infrastructure.",
+      "source_urls": [
+        "https://t.me/vitaliy_klitschko/7984",
+        "https://t.me/vitaliy_klitschko/7985",
+        "https://t.me/VA_Kyiv/22158",
+        "https://www.pravda.com.ua/eng/news/2026/10/27/8059848/"
+      ],
+      "attribution": "Vitali Klitschko",
+      "notes": "Klitschko confirms a hit on the bridge, but this cited official phrase does not itself specify physical damage to the road bridge. Damage to metro infrastructure is recorded separately. Later attributed channel claims about bridge damage remain unverified. Independent QC (6 Dec 2026): PASS. Klitschko's 05:04 post confirms a hit on the Southern Bridge but does not itself establish physical damage to the road bridge. `reported_target` is therefore retained. The later 28 Oct engineering assessment is a follow-up to this attack, not a second bridge strike.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://t.me/vitaliy_klitschko/7984",
+            "https://t.me/vitaliy_klitschko/7985",
+            "https://t.me/VA_Kyiv/22158",
+            "https://www.pravda.com.ua/eng/news/2026/10/27/8059848/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-27-kyiv-ballistic-missile-attack-04",
+      "entry_id": "2026-10-27-kyiv-ballistic-missile-attack",
+      "source_order": 399,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "railway",
+      "observation_role": "physically_damaged",
+      "geography_text": "Southern Bridge / Green Line metro infrastructure, Kyiv",
+      "evidence_text": "At 05:04, Mayor Vitali Klitschko confirmed a hit on the Southern Bridge and damage to metro infrastructure.",
+      "source_urls": [
+        "https://t.me/vitaliy_klitschko/7984",
+        "https://t.me/vitaliy_klitschko/7985",
+        "https://t.me/VA_Kyiv/22158",
+        "https://www.pravda.com.ua/eng/news/2026/10/27/8059848/"
+      ],
+      "attribution": "Vitali Klitschko",
+      "notes": "Metro infrastructure damage is separate from the road-bridge observation. Specific structures are not itemized. Independent QC (6 Dec 2026): PASS. Klitschko and Kyiv City Military Administration reporting confirm damage to metro infrastructure on the bridge. Transport sector and the broad `railway` metro-infrastructure type are retained; no individual metro components are invented.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source explicitly identifies the Southern Bridge and reports metro infrastructure associated with the bridge.",
+          "source_urls": [
+            "https://t.me/vitaliy_klitschko/7984",
+            "https://t.me/vitaliy_klitschko/7985",
+            "https://t.me/VA_Kyiv/22158",
+            "https://www.pravda.com.ua/eng/news/2026/10/27/8059848/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-27-kyiv-ballistic-missile-attack-05",
+      "entry_id": "2026-10-27-kyiv-ballistic-missile-attack",
+      "source_order": 399,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "service_affected",
+      "geography_text": "Southern Bridge, Kyiv",
+      "evidence_text": "At 07:58, Klitschko said the Southern Bridge was closed while specialists assessed the damage.",
+      "source_urls": [
+        "https://t.me/vitaliy_klitschko/7984",
+        "https://t.me/vitaliy_klitschko/7985",
+        "https://t.me/kyivpatrol/25716",
+        "https://www.pravda.com.ua/eng/news/2026/10/27/8059848/"
+      ],
+      "attribution": "Vitali Klitschko",
+      "notes": "Bridge closure is a transport service/operational consequence, not a second damage claim. Independent QC (6 Dec 2026): PASS. Kyiv Patrol Police reporting and Ukrainska Pravda confirm the temporary Southern Bridge closure. This is a transport service consequence, separate from the bridge-hit and metro-damage observations.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://t.me/vitaliy_klitschko/7984",
+            "https://t.me/vitaliy_klitschko/7985",
+            "https://t.me/kyivpatrol/25716",
+            "https://www.pravda.com.ua/eng/news/2026/10/27/8059848/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-28-south-bridge-damage-assessment-01",
+      "entry_id": "2026-10-28-south-bridge-damage-assessment",
+      "source_order": 390,
+      "primary_entry_class": "follow_up",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "physically_damaged",
+      "geography_text": "Southern Bridge, Kyiv",
+      "evidence_text": "The Russian strike on Oct. 27 damaged the Southern Bridge’s reinforced-concrete span, roadways, metro structures and utility networks",
+      "source_urls": [
+        "https://t.me/KyivCityOfficial/22157"
+      ],
+      "attribution": "Kyiv City State Administration",
+      "notes": "Bridge structure and roadway damage. This record does not imply damage to every utility network named in the same sentence. Independent 10% sample audit: evidence phrase, sector/asset assignment and observation role rechecked against the pinned source entry.",
+      "review_status": "approved",
+      "qc_status": "audited_pass",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://t.me/KyivCityOfficial/22157"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-10-28-south-bridge-damage-assessment-02",
+      "entry_id": "2026-10-28-south-bridge-damage-assessment",
+      "source_order": 390,
+      "primary_entry_class": "follow_up",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "railway",
+      "observation_role": "physically_damaged",
+      "geography_text": "Southern Bridge / above-ground Green Line structures, Kyiv",
+      "evidence_text": "The Russian strike on Oct. 27 damaged the Southern Bridge’s reinforced-concrete span, roadways, metro structures and utility networks",
+      "source_urls": [
+        "https://t.me/KyivCityOfficial/22157"
+      ],
+      "attribution": "Kyiv City State Administration",
+      "notes": "Metro structures are a rail-transport asset. Specific structures and damage extent are not itemized.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source explicitly identifies the Southern Bridge and reports metro infrastructure associated with the bridge.",
+          "source_urls": [
+            "https://t.me/KyivCityOfficial/22157"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-11-02-kyiv-metro-bridge-status-southern-bridge-metro",
+      "entry_id": "2026-11-02-kyiv-metro-bridge-status",
+      "source_order": 366,
+      "primary_entry_class": "service_impact",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": null,
+      "observation_role": "service_affected",
+      "geography_text": "Kyiv; Southern Bridge metro crossing",
+      "evidence_text": "Train service across the Southern Bridge remained suspended",
+      "source_urls": [
+        "https://t.me/kyivmetroalerts/2363",
+        "https://t.me/kyivmetroalerts/2365",
+        "https://t.me/kyivmetroalerts/2366",
+        "https://t.me/kyivpasstrans/22462"
+      ],
+      "attribution": "Kyiv Metro, green-line service restoration; Kyiv Metro, Nov. 1, 22:50 service update; Kyiv Metro, 09:31 service update; Kyivpastrans, Borshchahivska rapid tram and Otradny Avenue service suspension",
+      "notes": "Service suspension; no physical damage to bridge inferred.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://t.me/kyivmetroalerts/2363",
+            "https://t.me/kyivmetroalerts/2365",
+            "https://t.me/kyivmetroalerts/2366",
+            "https://t.me/kyivpasstrans/22462"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-11-07-kyiv-ballistic-attack-residential-buildings-northern-bridge",
+      "entry_id": "2026-11-07-kyiv-ballistic-attack-residential-buildings",
+      "source_order": 327,
+      "primary_entry_class": "incident",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "physically_damaged",
+      "geography_text": "Northern Bridge, Kyiv",
+      "evidence_text": "damage to the Northern Bridge",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1232773-amp.html",
+        "https://www.pravda.com.ua/eng/news/2026/11/07/8061693/",
+        "https://t.me/vitaliy_klitschko/8079",
+        "https://t.me/vitaliy_klitschko/8080",
+        "https://t.me/vitaliy_klitschko/8081",
+        "https://t.me/vitaliy_klitschko/8082",
+        "https://t.me/vitaliy_klitschko/8083",
+        "https://interfax.com.ua/news/general/1232731-amp.html"
+      ],
+      "attribution": "Interfax-Ukraine, citing Zelenskyy, Nov. 7; Ukrainska Pravda, Nov. 7; Klitschko, Nov. 7, 01:10; 01:41; 06:59; 07:06; 07:09; State Emergency Service report via Interfax-Ukraine, Nov. 7, 07:35",
+      "notes": "Damage to the Northern Bridge is explicitly reported. No physical description or exact damaged component is supplied.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-northern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://en.interfax.com.ua/news/general/1232773-amp.html",
+            "https://www.pravda.com.ua/eng/news/2026/11/07/8061693/",
+            "https://t.me/vitaliy_klitschko/8079",
+            "https://t.me/vitaliy_klitschko/8080",
+            "https://t.me/vitaliy_klitschko/8081",
+            "https://t.me/vitaliy_klitschko/8082",
+            "https://t.me/vitaliy_klitschko/8083",
+            "https://interfax.com.ua/news/general/1232731-amp.html"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-11-09-kyiv-traffic-schemes-three-bridges-northern-bridge",
+      "entry_id": "2026-11-09-kyiv-traffic-schemes-three-bridges",
+      "source_order": 310,
+      "primary_entry_class": "service_impact",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "physically_damaged",
+      "geography_text": "Northern Bridge, Kyiv",
+      "evidence_text": "damage to the Northern Bridge",
+      "source_urls": [
+        "https://mvs.gov.ua/news/ivan-vigivskii-vze-zavtra-u-kijevi-budut-zaprovadzeni-rezervni-sxemi-transportnogo-spolucennia-miz-livim-ta-pravim-beregom",
+        "https://www.pravda.com.ua/news/2026/11/08/8061838/"
+      ],
+      "attribution": "Ministry of Internal Affairs of Ukraine, Nov. 8, 18:40; Ukrainska Pravda, Nov. 8, 18:57",
+      "notes": "The source reports damage but gives no physical description. Traffic arrangements are separately recorded.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-northern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://mvs.gov.ua/news/ivan-vigivskii-vze-zavtra-u-kijevi-budut-zaprovadzeni-rezervni-sxemi-transportnogo-spolucennia-miz-livim-ta-pravim-beregom",
+            "https://www.pravda.com.ua/news/2026/11/08/8061838/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-11-09-kyiv-traffic-schemes-three-bridges-paton-bridge-traffic",
+      "entry_id": "2026-11-09-kyiv-traffic-schemes-three-bridges",
+      "source_order": 310,
+      "primary_entry_class": "service_impact",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "operationally_affected",
+      "geography_text": "Paton Bridge, Kyiv",
+      "evidence_text": "three of five lanes carry traffic toward the right bank from 07:00 to 10:00 and toward the left bank from 16:00 to 20:00",
+      "source_urls": [
+        "https://mvs.gov.ua/news/ivan-vigivskii-vze-zavtra-u-kijevi-budut-zaprovadzeni-rezervni-sxemi-transportnogo-spolucennia-miz-livim-ta-pravim-beregom",
+        "https://www.pravda.com.ua/news/2026/11/08/8061838/"
+      ],
+      "attribution": "Ministry of Internal Affairs of Ukraine, Nov. 8, 18:40; Ukrainska Pravda, Nov. 8, 18:57",
+      "notes": "Reversible lane operation is a traffic arrangement, not damage evidence.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-paton-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source identifies the named site. Place identity is separate from the observation's damage, target or service-effect role.",
+          "source_urls": [
+            "https://mvs.gov.ua/news/ivan-vigivskii-vze-zavtra-u-kijevi-budut-zaprovadzeni-rezervni-sxemi-transportnogo-spolucennia-miz-livim-ta-pravim-beregom",
+            "https://www.pravda.com.ua/news/2026/11/08/8061838/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-11-09-kyiv-traffic-schemes-three-bridges-northern-bridge-truck-diversion",
+      "entry_id": "2026-11-09-kyiv-traffic-schemes-three-bridges",
+      "source_order": 310,
+      "primary_entry_class": "service_impact",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "operationally_affected",
+      "geography_text": "Northern Bridge and Podilsky bridge crossing, Kyiv",
+      "evidence_text": "Trucks approaching the Northern Bridge are diverted via the Podilsky bridge crossing",
+      "source_urls": [
+        "https://mvs.gov.ua/news/ivan-vigivskii-vze-zavtra-u-kijevi-budut-zaprovadzeni-rezervni-sxemi-transportnogo-spolucennia-miz-livim-ta-pravim-beregom",
+        "https://www.pravda.com.ua/news/2026/11/08/8061838/"
+      ],
+      "attribution": "Ministry of Internal Affairs of Ukraine, Nov. 8, 18:40; Ukrainska Pravda, Nov. 8, 18:57",
+      "notes": "Truck-specific diversion; passenger/public transport arrangements separately described.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-podilskyi-bridge-crossing",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source names the Podilskyi Bridge Crossing as the alternative route.",
+          "source_urls": [
+            "https://mvs.gov.ua/news/ivan-vigivskii-vze-zavtra-u-kijevi-budut-zaprovadzeni-rezervni-sxemi-transportnogo-spolucennia-miz-livim-ta-pravim-beregom",
+            "https://www.pravda.com.ua/news/2026/11/08/8061838/"
+          ]
+        },
+        {
+          "place_id": "place-kyiv-northern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The same traffic observation also names Northern Bridge as the crossing being bypassed.",
+          "source_urls": [
+            "https://mvs.gov.ua/news/ivan-vigivskii-vze-zavtra-u-kijevi-budut-zaprovadzeni-rezervni-sxemi-transportnogo-spolucennia-miz-livim-ta-pravim-beregom",
+            "https://www.pravda.com.ua/news/2026/11/08/8061838/"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-11-25-kyiv-north-bridge-restrictions-01",
+      "entry_id": "2026-11-25-kyiv-metro-bridges",
+      "source_order": 145,
+      "primary_entry_class": "follow_up",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "operationally_affected",
+      "geography_text": "North (Pivnichny) Bridge, Kyiv; access limited to public and special-purpose vehicles",
+      "evidence_text": "the Northern Bridge was open only to public and special-purpose vehicles",
+      "source_urls": [
+        "https://t.me/KyivCityOfficial/22147",
+        "https://www.ukrinform.ua/rubric-regions/4187982-u-kievi-mozut-vidkriti-ruh-avto-pivdennim-mostom-na-livij-bereg.html"
+      ],
+      "attribution": "Kyiv City Administration and Kyiv City Military Administration",
+      "notes": "Road access restriction is recorded separately from metro operations. Routine operational-status observation approved.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-northern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://t.me/KyivCityOfficial/22147",
+            "https://www.ukrinform.ua/rubric-regions/4187982-u-kievi-mozut-vidkriti-ruh-avto-pivdennim-mostom-na-livij-bereg.html"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-11-25-kyiv-south-bridge-restrictions-01",
+      "entry_id": "2026-11-25-kyiv-metro-bridges",
+      "source_order": 145,
+      "primary_entry_class": "follow_up",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "operationally_affected",
+      "geography_text": "South (Pivdenny) Bridge, Kyiv; private vehicles permitted left-to-right, opposite direction limited to public transport",
+      "evidence_text": "private vehicles could travel from the left bank to the right bank, while traffic in the opposite direction remained limited to public transport.",
+      "source_urls": [
+        "https://t.me/KyivCityOfficial/22147",
+        "https://www.ukrinform.ua/rubric-regions/4187982-u-kievi-mozut-vidkriti-ruh-avto-pivdennim-mostom-na-livij-bereg.html"
+      ],
+      "attribution": "Kyiv City Administration and Kyiv City Military Administration",
+      "notes": "Directional traffic restriction is recorded separately from the North Bridge and metro status. Routine operational-status observation approved.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://t.me/KyivCityOfficial/22147",
+            "https://www.ukrinform.ua/rubric-regions/4187982-u-kievi-mozut-vidkriti-ruh-avto-pivdennim-mostom-na-livij-bereg.html"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-11-27-kyiv-southern-bridge-metro-damage-01",
+      "entry_id": "2026-11-27-kyiv-metro-southern-bridge-restrictions",
+      "source_order": 91,
+      "primary_entry_class": "service_impact",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "transport_asset_unspecified",
+      "observation_role": "physically_damaged",
+      "geography_text": "Above-ground metro infrastructure on Southern Bridge, Kyiv; specific structure not identified",
+      "evidence_text": "damaged above-ground infrastructure on the Southern Bridge.",
+      "source_urls": [
+        "https://t.me/kyivmetroalerts/2395",
+        "https://t.me/KyivCityOfficial/21977",
+        "https://t.me/kyivmetroalerts/2399"
+      ],
+      "attribution": "Kyiv Metro and Kyiv City Administration",
+      "notes": "Physical damage to above-ground metro infrastructure is distinct from the train-service interruption and bridge traffic closure. Routine observation approved.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "The source explicitly identifies the Southern Bridge and reports metro infrastructure associated with the bridge.",
+          "source_urls": [
+            "https://t.me/kyivmetroalerts/2395",
+            "https://t.me/KyivCityOfficial/21977",
+            "https://t.me/kyivmetroalerts/2399"
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-2026-11-27-kyiv-southern-bridge-road-closure-01",
+      "entry_id": "2026-11-27-kyiv-metro-southern-bridge-restrictions",
+      "source_order": 91,
+      "primary_entry_class": "service_impact",
+      "sector_ids": [
+        "transport"
+      ],
+      "asset_type_id": "road_bridge",
+      "observation_role": "operationally_affected",
+      "geography_text": "Southern Bridge, Kyiv; both directions closed before reopening",
+      "evidence_text": "The bridge closed in both directions",
+      "source_urls": [
+        "https://t.me/KyivCityOfficial/21977",
+        "https://t.me/KyivCityOfficial/21979"
+      ],
+      "attribution": "Kyiv City Administration",
+      "notes": "Road-traffic closure is separate from the damaged above-ground metro infrastructure. Routine observation approved.",
+      "review_status": "approved",
+      "qc_status": "not_sampled",
+      "place_links": [
+        {
+          "place_id": "place-kyiv-southern-bridge",
+          "relationship_type": "direct_site",
+          "evidence_basis": "Migrated from the reviewed seed register. The place identity basis is retained in places-v1.jsonl.",
+          "source_urls": [
+            "https://t.me/KyivCityOfficial/21977",
+            "https://t.me/KyivCityOfficial/21979"
+          ]
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>
+(()=>{
+const data=JSON.parse(document.getElementById("atlas-data").textContent);
+const map=L.map('map').setView([50.445,30.545],11);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; OpenStreetMap contributors',maxZoom:19}).addTo(map);
+const markers=new Map();let selected=null;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const byId=new Map(data.observations.map(o=>[o.observation_id,o]));
+const sites=document.getElementById('sites');
+function selectSite(id){selected=id;const p=data.places.find(x=>x.id===id);if(!p)return;
+document.getElementById('detail-title').textContent=p.name;
+document.getElementById('detail').innerHTML='<p class="meta">PLACE ID · '+esc(p.id)+'</p><p><strong>Point precision:</strong> '+esc(p.precision||'not specified')+'</p><p><strong>Coordinates:</strong> '+p.coordinates.coordinates[1]+', '+p.coordinates.coordinates[0]+'</p><p><strong>Linked observations:</strong> '+p.links.length+'</p><p><strong>Coordinate source:</strong> '+(p.coordinate_source?'<a href="'+esc(p.coordinate_source)+'" target="_blank" rel="noopener">Open source</a>':'Not recorded')+'</p><p class="small">The point is a site reference only. It does not locate an incident or damage.</p>';
+document.querySelectorAll('.site').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
+renderRecords();
+}
+function renderRecords(){const p=data.places.find(x=>x.id===selected);const box=document.getElementById('records');if(!p){box.innerHTML='<p class="small">Choose a site to display its linked observations.</p>';return}
+const role=document.getElementById('role').value,term=document.getElementById('search').value.toLowerCase();
+const rows=p.links.map(id=>byId.get(id)).filter(Boolean).filter(o=>(!role||o.observation_role===role)&&(!term||(o.evidence_text+' '+o.geography_text+' '+o.notes).toLowerCase().includes(term))).sort((a,b)=>a.entry_id.localeCompare(b.entry_id)||a.source_order-b.source_order);
+if(!rows.length){box.innerHTML='<p class="small">No observations match these filters for this site.</p>';return}
+box.innerHTML=rows.map(o=>'<article><div class="meta">'+esc(o.entry_id)+' · source order '+o.source_order+'</div><h3>'+esc(o.geography_text||o.asset_type_id||'Observation')+'</h3><span class="tag">'+esc(o.observation_role)+'</span><span class="tag">'+esc(o.primary_entry_class)+'</span>'+o.sector_ids.map(s=>'<span class="tag">'+esc(s)+'</span>').join('')+'<p class="evidence">'+esc(o.evidence_text)+'</p>'+(o.attribution?'<p class="small">Attribution: '+esc(o.attribution)+'</p>':'')+(o.notes?'<p class="small">'+esc(o.notes)+'</p>':'')+'<p class="small">Review: '+esc(o.review_status)+' · QC: '+esc(o.qc_status)+'</p><p>'+o.source_urls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">Source '+(i+1)+'</a>').join(' · ')+'</p></article>').join('');
+}
+data.places.forEach(p=>{const c=p.coordinates.coordinates;const marker=L.marker([c[1],c[0]]).addTo(map).bindTooltip(p.name);marker.on('click',()=>selectSite(p.id));markers.set(p.id,marker);const b=document.createElement('button');b.className='site';b.dataset.id=p.id;b.textContent=p.name;b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>{selectSite(p.id);map.panTo([c[1],c[0]])});sites.appendChild(b)});
+document.getElementById('role').addEventListener('change',renderRecords);document.getElementById('search').addEventListener('input',renderRecords);
+const bounds=L.latLngBounds(data.places.map(p=>[p.coordinates.coordinates[1],p.coordinates.coordinates[0]]));map.fitBounds(bounds.pad(.12));
+const params=new URLSearchParams(location.search);const initial=params.get('place');if(initial&&data.places.some(p=>p.id===initial))selectSite(initial);
+})()
+</script>
+</body></html>
