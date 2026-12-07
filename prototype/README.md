@@ -71,7 +71,7 @@ The expected 27-feature GeoJSON response is pinned to SHA-256:
 
 `b4a53532cdf82b334ac0447d1fcb4a80014d04dfa61ea9479cb29a6f868eb7f0`
 
-The browser checks the feature count and, where Web Crypto is available, the checksum before drawing boundaries.
+The browser requests this layer from OCHA at runtime, then checks the feature count and, where Web Crypto is available, the checksum before drawing boundaries. If that service is unavailable or blocks the request, the observation marks still load over the basemap but administrative boundaries are omitted.
 
 ## Coverage at the latest date in this snapshot
 
@@ -85,7 +85,7 @@ The 99 unplotted observations comprise 96 October–November records without a d
 
 ## Validation performed
 
-The source files were parsed as JSON Lines. The join audit found:
+The source files were parsed as JSON Lines, then embedded in the HTML as a single data payload so the preview does not need five cross-origin GitHub fetches. The join audit found:
 - 321 October, 770 November and 114 December observations.
 - 1,091 unique October–November geography rows, all matching an observation ID.
 - 995 October–November coordinates, with the expected precision breakdown of 820 / 136 / 38 / 1.
@@ -94,5 +94,5 @@ The source files were parsed as JSON Lines. The join audit found:
 - No duplicate observation IDs in the combined 1,205-record set.
 - Every preview coordinate is copied from an existing reviewed OCHA reference point.
 
-The register's own validators are separate from this prototype join audit. GitHub Actions run 47839482461 on the merged register commit `6a65f10d35716a5308e6cc6c68a1477f30c4c96a` passed both the observation-record validator and the stable-place validator. The prototype's inline JavaScript passed a syntax check. The prototype does not change the register. A full interactive browser smoke test remains to be performed in a desktop browser and Safari on iPhone because the page depends on live Leaflet, Carto and OCHA services.
+The register's own validators are separate from this prototype join audit. GitHub Actions run 47839482461 on the merged register commit `6a65f10d35716a5308e6cc6c68a1477f30c4c96a` passed both the observation-record validator and the stable-place validator. The prototype's inline JavaScript passed a syntax check. The prototype does not change the register. The page still depends on live Leaflet assets, Carto map tiles and the OCHA boundary service. A full interactive browser smoke test remains to be performed in a desktop browser and Safari on iPhone.
 
