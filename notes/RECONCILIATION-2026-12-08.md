@@ -121,3 +121,28 @@ The three 7 December civilian incident records previously identified as absent f
 The map's 489 fatality pin events already include these four deaths. Until PR #197 is merged with approval, the map PR's pin set and `40/main` remain intentionally out of sync at canonical-record level. Do not remove the pins or merge the map PR to conceal that state.
 
 No map HTML, live map, or `40/main` file was changed by this follow-through. The next map task remains real-browser testing with actual OCHA boundaries, followed by Safari and phone testing. Do not claim a verified interactive preview until one has actually been served and checked.
+
+
+Publication approval and canonical merge — 8 December 2026
+
+The user approved proceeding with the revised map and publication workflow.
+
+- Chronology PR #197 (https://github.com/abdymok/40/pull/197) was marked ready for review and merged by squash after both required validation workflows passed.
+- Merge commit on 40/main: 504bd158781d0749b582c4fd15e859adf8d61bb5.
+- The three 7 December civilian incident records are now canonical: Kryvyi Rih (1), Izium (2), Naftogaz facility, Kharkiv region (1).
+- The two unresolved CSV-only records remain unresolved and excluded from the civilian fatality pin layer.
+- Map PR #2 remains open and draft. Its head at this checkpoint is 600be3803c8e2df42908adb93d17c33b0c654752.
+- The live map has not been changed or deployed.
+
+Remaining release gates for map PR #2:
+1. Run the branch HTML in a real browser with working network access. Confirm OCHA boundary GeoJSON loads and renders.
+2. Test one fatality pin click and verify its evidence panel, incident identity and source link.
+3. Test one infrastructure mark click and its evidence panel.
+4. Move the timeline slider through at least two dates and confirm both layers and regional chronology details respect the selected date.
+5. Test desktop and phone-sized viewports, then Safari on an actual iPhone if available. The CSS mobile panel was adjusted to 55% map height but is not physically verified.
+6. Re-run the fatality reconciliation against the now-updated 40/main data and record the exact resulting counts. Do not silently alter or drop any incident to force agreement.
+7. If all gates pass, update this note with browser/test evidence, mark map PR #2 ready for review, then merge only the approved map revision. Verify GitHub Pages deployment and live page after the merge.
+
+Environment limitation during this session: Chromium and Playwright are installed in the working container, but outbound DNS/network access is unavailable. GitHub source retrieval works through the repository connector, but the HTML could not be fetched into the browser runtime. Therefore no real-browser or OCHA network test is claimed. Do not treat the CDN HTML link as proof of rendering.
+
+Next action: run the browser/OCHA tests from a network-enabled environment. Do not repeat the already-completed incident-ID or Kyiv-entry reconciliation unless source data changes.
