@@ -10,25 +10,25 @@ h1{font-size:clamp(28px,3.5vw,38px);line-height:1.12;font-weight:400;margin:0 0 
 .layer-switch{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:12px;font:13px/1.4 Arial,sans-serif}
 .layer-switch label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}.layer-switch input{width:auto;margin:0;accent-color:#666}
 main{max-width:1500px;margin:0 auto;padding:10px 20px 18px}.map-stage{position:relative}
-#mapbox{height:min(66vh,650px);min-height:440px;max-height:650px;position:relative;background:#fff}
+#mapbox{width:100%;max-width:900px;height:min(66vh,650px);min-height:440px;max-height:650px;margin:0 auto;position:relative;background:#fff}
 svg{display:block;width:100%;height:100%;min-height:0;background:#fff}
-.timeline{max-width:1120px;margin:8px auto 0;padding:0}.timeline-head{display:flex;align-items:baseline;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.timeline{max-width:900px;margin:8px auto 0;padding:0}.timeline-head{display:flex;align-items:baseline;justify-content:space-between;gap:18px;flex-wrap:wrap}
 #date{font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}.timeline-note{margin:0;color:var(--muted);font:12px/1.4 Arial,sans-serif}
 #slider{display:block;width:100%;margin:9px 0 4px;accent-color:#666}.ticks{display:flex;justify-content:space-between;color:var(--muted);font:11px Arial,sans-serif}
-.layer-description{max-width:1120px;margin:13px auto 0;color:#444;font-size:15px;line-height:1.5}
+.layer-description{max-width:900px;margin:13px auto 0;color:#444;font-size:15px;line-height:1.5}
 .detail-panel{position:absolute;z-index:3;left:12px;bottom:12px;width:min(430px,calc(100% - 24px));max-height:42%;overflow:auto;background:#fff;border:1px solid var(--line);padding:11px 13px}
 .detail-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px}.detail-head h2{font-size:16px;font-weight:400;margin:0}
 #detailClose{border:0;background:transparent;color:var(--muted);padding:2px 0;font:12px Arial,sans-serif;text-decoration:underline;cursor:pointer}
 #detail{font:14px/1.5 Georgia,serif;color:#333;overflow-wrap:anywhere}#detail p{margin:6px 0}#detail ol{margin:6px 0;padding-left:22px}#detail li{margin:3px 0}
-#detail a{color:#7c1029;text-decoration:underline;text-underline-offset:2px}
+#detail a,footer a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 footer{max-width:1500px;margin:12px auto 0;padding:12px 20px 18px;border-top:1px solid var(--line);font:12px/1.55 Georgia,serif;color:var(--muted)}
 circle{cursor:pointer}.mark{opacity:.88}.mark:hover{opacity:1;stroke:#111;stroke-width:1}
 .fatality-stain{fill:var(--crimson);fill-opacity:.48;stroke:#760b25;stroke-opacity:.58;stroke-width:1.1;vector-effect:non-scaling-stroke;cursor:pointer}
 .fatality-stain-core{fill:#a20e32;fill-opacity:.22;stroke:none;pointer-events:none}
 .fatality-pin{fill:var(--crimson);fill-opacity:.94;stroke:#fff;stroke-width:.35;vector-effect:non-scaling-stroke;cursor:pointer}
 [hidden]{display:none!important}
-@media(max-width:700px){header{padding:15px 14px 11px}main{padding:8px 10px 14px}#mapbox{height:70vw;min-height:410px;max-height:570px}.detail-panel{left:8px;bottom:8px;width:calc(100% - 16px);max-height:38%;padding:9px 11px}#detail{font-size:13px}footer{padding:10px 14px 16px}}
-@media(max-width:420px){#mapbox{height:76vw;min-height:390px;max-height:500px}.layer-switch{gap:14px}#date{font-size:19px}}
+@media(max-width:700px){header{padding:15px 14px 11px}main{padding:8px 10px 14px}#mapbox{height:78vw;min-height:0;max-height:400px}.detail-panel{left:8px;bottom:8px;width:calc(100% - 16px);max-height:38%;padding:9px 11px}#detail{font-size:13px}footer{padding:10px 14px 16px}}
+@media(max-width:420px){#mapbox{height:78vw;min-height:0;max-height:340px}.layer-switch{gap:14px}#date{font-size:19px}}
 </style>
 <header>
 <p class="eyebrow">Ukraine · 1 October — 29 December 2026</p>
