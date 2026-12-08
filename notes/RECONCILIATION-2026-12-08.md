@@ -65,3 +65,32 @@ Reproduction method
 - Extract FATALITY_PIN_EVENTS from the branch HTML and compare unique incident_id values against incidents.json.
 - Parse the CSV by its quoted-field rules and compare its incident_id values against incidents.json.
 - For Kyiv, combine the branch HTML D.geo and D.decGeo geography records. Select observations with direct UA80 references, add explicit "Kyiv city" geography-text matches, then deduplicate by entry_id. Keep the observation-level audit trail so a multi-observation chronology item is counted once.
+
+
+Design implementation checkpoint — 8 December 2026
+
+After the data findings above were saved, a presentation-only pass was committed to the same PR branch.
+
+- The map is now the central page element. The timeline slider follows it directly.
+- The nine boxed metrics were removed. The selected layer now has one explanatory sentence.
+- Pin and infrastructure-mark clicks open a compact evidence panel over the map. The panel has a close control and a polite live region.
+- Reading text uses larger Georgia type. The detail text is larger than before.
+- Layer controls and the slider use neutral grey. Crimson, red and yellow remain data colours.
+- The map is centred and constrained to a readable width. Phone-width CSS uses a proportional map height.
+
+Implementation commits after the original branch head:
+- d7553ae28ba92f2d6f234f8d88cc9fceb84e4046 — add this reconciliation checkpoint.
+- b3c41eeddf942fbf754c6139ed80d6a52b231a09 — bring map and pin evidence forward.
+- f0340aeb68eec409b234637c3a3c489991c41801 — refine map viewport and neutral controls.
+
+Checks completed against the latest HTML:
+- Embedded JavaScript compiled successfully with the JavaScript parser.
+- Structural checks confirm the map precedes the slider, the selected-reference panel exists, and the old metric elements and their DOM references have been removed.
+- Layer-description text exists for both infrastructure and fatalities.
+- No real-browser execution has been completed. OCHA GeoJSON feature requests, pin-click behaviour against real boundaries, Safari and actual phone layouts remain untested. The external HTML preview services could not be verified from this environment, so no interactive preview URL is claimed.
+
+Next session start here:
+1. Fetch the latest branch head before editing. Expected head at this checkpoint: f0340aeb68eec409b234637c3a3c489991c41801.
+2. Do not repeat the fatality-ID or Kyiv entry-count comparison unless one of the source blobs changes.
+3. Arrange a real browser test of the branch HTML. First test boundary loading, then a fatality pin click, an infrastructure mark click, slider movement and both mobile breakpoints.
+4. Compare the rendered result with Claude's review before further styling. Do not merge or deploy without explicit approval.
