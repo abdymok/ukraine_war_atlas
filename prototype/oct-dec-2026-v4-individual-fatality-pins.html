@@ -123,7 +123,7 @@ function render(){
   const isFatalities=selectedLayer==='fatalities';
   document.getElementById('layerLegend').innerHTML=isFatalities?'🩸 Crimson pins · one per documented death':'🔴 Red dots · physically damaged, as recorded<br>🟡 Yellow dots · reported target, service or operational effect, or context';
   document.getElementById('layerNote').textContent=isFatalities?'One crimson pin equals one recorded death. Pins use OCHA ADM1 representative points, not impact locations. The timeline uses incident date, not publication date. Individual death dates are not separately supplied in the source export.':'Each pinprick is one observation. Shared reference points are spread for legibility. A mark is not proof of a hit.';
-  let fatalityPlotted=0;
+  let fatalityPlotted=fatalityVisible.filter(p=>FATALITY_REGION_FALLBACKS[p.admin1_pcode]||REGION_CENTERS[p.admin1_pcode]).length;
   if(isFatalities){
     const pins=el('g',{class:'fatality-stains','aria-label':'One crimson pin per documented fatality'});
     svg.insertBefore(pins,boundaryLayer.nextSibling);
@@ -146,7 +146,7 @@ function render(){
         dot.addEventListener('click',()=>{
           document.getElementById('detail').textContent=p.region+'\nIncident date: '+p.incident_date+'\nFatality record: '+p.fatality_number+' of '+p.incident_deaths+' in this incident\nIncident: '+p.incident_id+'\nScope: '+p.scope_classification+'\nEvidence: '+p.evidence_classification+'\nSources: '+p.source_count+'\nFirst source: '+p.first_source_url+'\n\nThis is one anonymous pin derived from the incident-level documented toll, not an individually named victim.\nPlacement: OCHA ADM1 representative point, not an impact coordinate.\nThe timeline uses the incident date. An individual date of death is not separately supplied in the incident export.';
         });
-        fatalityPlotted++;
+
       });
     }
   }
