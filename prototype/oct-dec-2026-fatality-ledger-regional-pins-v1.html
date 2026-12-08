@@ -60,7 +60,7 @@ const W=900,H=650,lon0=21.5,lon1=40.2,lat0=43.5,lat1=53.0;
 const xy=([lon,lat])=>[35+(lon-lon0)/(lon1-lon0)*820,30+(lat1-lat)/(lat1-lat0)*580];
 const svg=document.getElementById('map'),ns='http://www.w3.org/2000/svg';
 function el(tag,attrs,parent=svg){const n=document.createElementNS(ns,tag);Object.entries(attrs||{}).forEach(([k,v])=>n.setAttribute(k,v));parent.appendChild(n);return n}
-const boundaryLayer=el('g',{'aria-label':'OCHA administrative boundaries'});
+const boundaryLayer=el('g',{'aria-label':'OCHA administrative boundaries','pointer-events':'none'});
 const boundaryStatus=el('text',{x:450,y:625,fill:'#555555','font-size':12,'font-family':'Arial','text-anchor':'middle'},svg);
 boundaryStatus.textContent='Loading archived OCHA administrative boundaries…';
 function ringPath(ring){return ring.map((p,i)=>{const q=xy(p);return (i?'L':'M')+q[0].toFixed(2)+','+q[1].toFixed(2)}).join(' ')+' Z'}
