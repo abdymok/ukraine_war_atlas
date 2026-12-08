@@ -46,3 +46,7 @@ The CSV should contain exactly 566 data rows, with scope totals of 489, 72, 4, a
 ## Existing map parity check
 
 The current prototype `prototype/oct-dec-2026-fatality-ledger-regional-pins-v1.html` (blob SHA `587c81f2d96d662657df478ea491bb9fe2cf4e`) contains 489 pins across 236 incidents. A comparison against the 236 civilian incidents in the canonical JSON found exact parity: all incident IDs present, no extra IDs, exact death counts per incident, and matching incident dates, settlements, and first source URLs. The existing civilian-only map layer therefore already matches the canonical civilian subset. No map change is required for this dataset PR.
+
+## Civilian location-precision audit
+
+The 489 civilian death records have region-level attribution throughout. Settlement is recorded for 465 deaths; 24 deaths across 22 incident records lack a settlement. District is recorded for 214 deaths; 275 lack a district. The separate `civilian-settlement-gaps-2026-12-08.csv` file lists the 22 incidents with missing settlement, their existing district/region detail, descriptions and source references. It is a review queue, not a set of inferred corrections. Six of those 24 deaths also lack district-level attribution. Do not manufacture settlement or district values where the sources do not establish them.
