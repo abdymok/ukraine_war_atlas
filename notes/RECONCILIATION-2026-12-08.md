@@ -175,3 +175,8 @@ The workflow is .github/workflows/map-browser-smoke.yml. The same workflow defin
 First automated browser run — 8 December 2026
 
 The first Playwright Chromium run loaded the OCHA boundary geometry and rendered the expected 489 fatality pins, then failed at the click assertion. The test selected the first pin in DOM order, but that point was overlapped by a later pin and Playwright correctly reported that the later circle intercepted the pointer. The test now selects the topmost visible pin in each layer. This was a test-target selection failure, not evidence that the visible topmost pin's handler is broken. A fresh run is in progress against the current branch. Do not mark click behaviour passed until that run completes successfully.
+
+
+WebKit click-interception finding and fix — 8 December 2026
+
+Chromium smoke test passed, including OCHA boundary loading, 489/485 date-slider counts, fatality and infrastructure click details, and the 390px phone-width panel. The WebKit mobile pass then exposed a cross-engine hit-testing issue: decorative OCHA boundary polygons intercepted pointer events intended for fatality pins. The boundary layer is not interactive, so the HTML now sets pointer-events:none on the entire OCHA boundary group. Map HTML commit: 30554c910b539e33b5bbe899d64a9f09307eab0d. A fresh Chromium + WebKit run is in progress. Do not claim Safari-engine pass until that run completes.
