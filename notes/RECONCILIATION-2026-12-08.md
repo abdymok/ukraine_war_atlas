@@ -146,3 +146,20 @@ Remaining release gates for map PR #2:
 Environment limitation during this session: Chromium and Playwright are installed in the working container, but outbound DNS/network access is unavailable. GitHub source retrieval works through the repository connector, but the HTML could not be fetched into the browser runtime. Therefore no real-browser or OCHA network test is claimed. Do not treat the CDN HTML link as proof of rendering.
 
 Next action: run the browser/OCHA tests from a network-enabled environment. Do not repeat the already-completed incident-ID or Kyiv-entry reconciliation unless source data changes.
+
+
+Post-merge canonical parity check — 8 December 2026
+
+After chronology PR #197 merged to 40/main, the map fatality pin events were compared directly with the updated canonical fatality-ledger/incidents.json.
+
+- Map: 489 fatality pin events across 236 distinct incident IDs.
+- Canonical register: 241 incident records total, including 236 records classified civilian.
+- Canonical civilian total: 489 documented deaths.
+- Pin incident IDs absent from canonical civilian records: 0.
+- Canonical civilian incident IDs absent from map pins: 0.
+- Per-incident death-count mismatches: 0.
+- Source snapshots: map HTML blob ebd2b3552b8a2998d31f29b7ef2a9da7e7c44693; 40/main fatality-ledger/incidents.json blob 715e1f35f0242189d96cd1e224a5d551231237ab.
+
+This closes the previously open four-pin / three-record canonical mismatch. It does not resolve or reclassify the two unresolved CSV-only records, which remain outside the civilian pin layer.
+
+Still outstanding: real-browser rendering and OCHA GeoJSON requests, pin-click evidence checks, slider behaviour, Safari and physical phone checks. The live map has not been changed. Do not merge map PR #2 until those tests pass and the PR mergeability state is understood.
