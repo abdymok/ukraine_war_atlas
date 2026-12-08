@@ -90,7 +90,7 @@ Checks completed against the latest HTML:
 - No real-browser execution has been completed. OCHA GeoJSON feature requests, pin-click behaviour against real boundaries, Safari and actual phone layouts remain untested. The external HTML preview services could not be verified from this environment, so no interactive preview URL is claimed.
 
 Next session start here:
-1. Fetch the latest branch head before editing. Expected head at this checkpoint: f0340aeb68eec409b234637c3a3c489991c41801.
+1. Fetch the latest branch head before editing. The last map implementation commit before this note update was f0340aeb68eec409b234637c3a3c489991c41801. Do not assume it is still the branch head.
 2. Do not repeat the fatality-ID or Kyiv entry-count comparison unless one of the source blobs changes.
 3. Arrange a real browser test of the branch HTML. First test boundary loading, then a fatality pin click, an infrastructure mark click, slider movement and both mobile breakpoints.
 4. Compare the rendered result with Claude's review before further styling. Do not merge or deploy without explicit approval.
