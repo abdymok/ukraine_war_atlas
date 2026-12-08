@@ -42,3 +42,7 @@ The Method page reports a public running minimum of 517 through Dec. 7 and 567 d
 ## Validation target
 
 The CSV should contain exactly 566 data rows, with scope totals of 489, 72, 4, and 1 as shown above. The canonical incident ledger and the separate source register remain unchanged.
+
+## Existing map parity check
+
+The current prototype `prototype/oct-dec-2026-fatality-ledger-regional-pins-v1.html` (blob SHA `587c81f2d96d662657df478ea491bb9fe2cf4e`) contains 489 pins across 236 incidents. A comparison against the 236 civilian incidents in the canonical JSON found exact parity: all incident IDs present, no extra IDs, exact death counts per incident, and matching incident dates, settlements, and first source URLs. The existing civilian-only map layer therefore already matches the canonical civilian subset. No map change is required for this dataset PR.
