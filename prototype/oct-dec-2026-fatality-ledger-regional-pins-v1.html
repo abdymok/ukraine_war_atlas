@@ -101,9 +101,9 @@ function showRegionChronology(pin){
   detail.replaceChildren();
   const heading=document.createElement('div');
   heading.textContent=pin.region+' · '+pin.date;
-  heading.style.font='bold 13px Arial';
+  heading.style.font='13px Arial';
   detail.appendChild(heading);
-  const matches=records.filter(o=>o.refs&&o.refs.some(r=>r.admin1_pcode===pin.code));
+  const matches=records.filter(o=>(o.refs&&o.refs.some(r=>r.admin1_pcode===pin.code))||(o.geography_text||'').toLowerCase().includes(pin.region.toLowerCase()));
   const byEntry=new Map();
   matches.forEach(o=>{if(o.entry_id&&!byEntry.has(o.entry_id))byEntry.set(o.entry_id,o);});
   const items=[...byEntry.values()].sort((a,b)=>(a.date||'').localeCompare(b.date||'')||a.entry_id.localeCompare(b.entry_id));
