@@ -185,3 +185,18 @@ Chromium smoke test passed, including OCHA boundary loading, 489/485 date-slider
 WebKit second pass and touch-target refinement — 8 December 2026
 
 Setting pointer-events:none on the OCHA boundary group alone did not resolve WebKit hit testing. The WebKit click was still landing on the root SVG rather than the tiny marker. The map now gives each marker a transparent 12px-class hit area, keeps the visible crimson/red/yellow dot unchanged, and places keyboard activation on the hit target. The decorative boundary group remains pointer-events:none. The Playwright smoke test now clicks the hit-target circles rather than the visual dots. HTML commit: 21d75f497964f98b62125fb7e175ed06ae13e834. Test script commit: 864f51f23bb628af86ed5dff06d2faff3db076a6. Fresh Chromium + WebKit verification is required before merging.
+
+
+Final map release — 8 December 2026
+
+- Clean release PR #3: https://github.com/abdymok/ukraine_war_atlast/pull/3.
+- Merged to main by squash at d11e0935ba985d604acf542d034a6d32340ac5db.
+- Superseded working PR #2 was closed without deleting its branch or history.
+- Final release branch browser run #48005201199 passed on the exact release branch before merge.
+- Final checks: 28 OCHA boundary paths; 489 fatality pins at 7 December and 485 at 6 December; fatality pin click and source link; infrastructure mark click; slider filtering; Chromium phone-width panel; WebKit phone-width panel; zero JavaScript errors in either engine.
+- The map now uses transparent, enlarged hit targets for each pin and infrastructure mark. Visible marks retain their previous size and colour. Keyboard Enter/Space activation is also supported. The OCHA boundary layer is non-interactive.
+- Exact fatality parity against 40/main remains 489 pins / 236 incidents = 236 civilian records / 489 deaths, with no missing IDs, extra IDs or per-incident count mismatches.
+- A physical iPhone Safari check has not been performed. WebKit mobile emulation passed. Check the published page on the iPhone 11 when practical, particularly the evidence panel scroll and tap targets.
+- GitHub Pages deployment for the map merge started as run 48005415686. Record its final result and verify the live URL before calling publication complete.
+
+Live map target: https://abdymok.github.io/ukraine_war_atlast/prototype/oct-dec-2026-fatality-ledger-regional-pins-v1.html
