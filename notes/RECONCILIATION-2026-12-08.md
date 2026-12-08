@@ -170,3 +170,8 @@ Automated browser test setup — 8 December 2026
 A Playwright Chromium smoke test has been added at .github/scripts/map-browser-smoke.cjs. It checks OCHA FeatureServer HTTP responses and boundary paths, the 489/485 fatality pin counts at 7/6 December, a fatality pin click with source link, an infrastructure mark click, date-slider filtering and the phone-width evidence panel. It saves desktop and mobile screenshots as a short-lived Actions artifact.
 
 The workflow is .github/workflows/map-browser-smoke.yml. The same workflow definition has been added to main so pull_request events can run it, and the PR branch carries the matching workflow plus the test script. This is test infrastructure only. It does not alter the live map or deploy anything. Await the Actions result before considering the map PR ready to merge.
+
+
+First automated browser run — 8 December 2026
+
+The first Playwright Chromium run loaded the OCHA boundary geometry and rendered the expected 489 fatality pins, then failed at the click assertion. The test selected the first pin in DOM order, but that point was overlapped by a later pin and Playwright correctly reported that the later circle intercepted the pointer. The test now selects the topmost visible pin in each layer. This was a test-target selection failure, not evidence that the visible topmost pin's handler is broken. A fresh run is in progress against the current branch. Do not mark click behaviour passed until that run completes successfully.
