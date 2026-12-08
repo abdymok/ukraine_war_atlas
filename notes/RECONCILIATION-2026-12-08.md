@@ -180,3 +180,8 @@ The first Playwright Chromium run loaded the OCHA boundary geometry and rendered
 WebKit click-interception finding and fix — 8 December 2026
 
 Chromium smoke test passed, including OCHA boundary loading, 489/485 date-slider counts, fatality and infrastructure click details, and the 390px phone-width panel. The WebKit mobile pass then exposed a cross-engine hit-testing issue: decorative OCHA boundary polygons intercepted pointer events intended for fatality pins. The boundary layer is not interactive, so the HTML now sets pointer-events:none on the entire OCHA boundary group. Map HTML commit: 30554c910b539e33b5bbe899d64a9f09307eab0d. A fresh Chromium + WebKit run is in progress. Do not claim Safari-engine pass until that run completes.
+
+
+WebKit second pass and touch-target refinement — 8 December 2026
+
+Setting pointer-events:none on the OCHA boundary group alone did not resolve WebKit hit testing. The WebKit click was still landing on the root SVG rather than the tiny marker. The map now gives each marker a transparent 12px-class hit area, keeps the visible crimson/red/yellow dot unchanged, and places keyboard activation on the hit target. The decorative boundary group remains pointer-events:none. The Playwright smoke test now clicks the hit-target circles rather than the visual dots. HTML commit: 21d75f497964f98b62125fb7e175ed06ae13e834. Test script commit: 864f51f23bb628af86ed5dff06d2faff3db076a6. Fresh Chromium + WebKit verification is required before merging.
