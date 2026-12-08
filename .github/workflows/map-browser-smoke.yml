@@ -2,7 +2,7 @@ name: Map browser smoke test
 
 on:
   pull_request:
-    types: [opened, synchronize, reopened, edited]
+    types: [opened, synchronize, reopened, edited, ready_for_review]
     branches: [main]
     paths:
       - 'prototype/oct-dec-2026-fatality-ledger-regional-pins-v1.html'
