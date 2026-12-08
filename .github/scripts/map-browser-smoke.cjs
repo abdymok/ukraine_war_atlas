@@ -75,8 +75,6 @@ const { chromium, webkit } = require('playwright');
     await page.screenshot({ path: 'map-browser-smoke-desktop.png', fullPage: true });
 
     if (pageErrors.length) throw new Error('Browser JavaScript errors: ' + pageErrors.join(' | '));
-    await browser.close();
-
     const webkitBrowser = await webkit.launch({ headless: true });
     const webkitPage = await webkitBrowser.newPage({
       viewport: { width: 414, height: 896 },
