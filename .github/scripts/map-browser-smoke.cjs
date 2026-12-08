@@ -32,7 +32,7 @@ const { chromium, webkit } = require('playwright');
 
     await page.locator('input[name="mapLayer"][value="fatalities"]').check();
     await page.waitForFunction(() => document.querySelectorAll('.fatality-pin').length === 489);
-    const pin = page.locator('.fatality-pin').last();
+    const pin = page.locator('.fatality-hit').last();
     await pin.click();
     await page.waitForFunction(() => document.getElementById('detailPanel').hidden === false);
     const fatalityDetail = await page.locator('#detail').innerText();
@@ -54,7 +54,7 @@ const { chromium, webkit } = require('playwright');
 
     await page.locator('input[name="mapLayer"][value="infrastructure"]').check();
     await page.waitForFunction(() => document.querySelectorAll('.mark').length > 0);
-    await page.locator('.mark').last().click();
+    await page.locator('.mark-hit').last().click();
     await page.waitForFunction(() => document.getElementById('detailPanel').hidden === false);
     const infrastructureDetail = await page.locator('#detail').innerText();
     if (!infrastructureDetail.includes('obs-')) {
@@ -63,7 +63,7 @@ const { chromium, webkit } = require('playwright');
 
     await page.setViewportSize({ width: 390, height: 844 });
     await page.locator('input[name="mapLayer"][value="fatalities"]').check();
-    await page.locator('.fatality-pin').last().click();
+    await page.locator('.fatality-hit').last().click();
     const panelBox = await page.locator('#detailPanel').boundingBox();
     const mapBox = await page.locator('#mapbox').boundingBox();
     if (!panelBox || !mapBox || panelBox.width > 390 || panelBox.height < 80) {
@@ -95,7 +95,7 @@ const { chromium, webkit } = require('playwright');
     );
     await webkitPage.locator('input[name="mapLayer"][value="fatalities"]').check();
     await webkitPage.waitForFunction(() => document.querySelectorAll('.fatality-pin').length === 489);
-    await webkitPage.locator('.fatality-pin').last().click();
+    await webkitPage.locator('.fatality-hit').last().click();
     await webkitPage.waitForFunction(() => document.getElementById('detailPanel').hidden === false);
     const webkitPanel = await webkitPage.locator('#detailPanel').boundingBox();
     if (!webkitPanel || webkitPanel.width > 414 || webkitPanel.height < 80) {
