@@ -5,13 +5,13 @@ Status: working derived dataset. This is not a civil registry or a person-identi
 
 ## Source
 
-Derived from the current `abdymok/40` main-branch source file `fatality-ledger/incidents.json`, blob SHA `715e1f35f0242189d96cd1e224a5d551231237ab`. At that snapshot it contains 241 incident records and 567 documented deaths.
+Derived from the current `abdymok/40` main-branch canonical incident ledger, `fatality-ledger/incidents.json`, blob SHA `715e1f35f0242189d96cd1e224a5d551231237ab`. At that snapshot it contains 241 incident records and 567 documented deaths.
 
-The separately exported `fatalities-incident-register-2026-12-08.csv` did not match this JSON snapshot when checked: it contained 243 rows and 572 deaths, including six unresolved deaths. The current JSON and the Method page agree on 241 records and 567 deaths, including one unresolved death. This derived dataset therefore uses the JSON source, not the inconsistent CSV export. The CSV discrepancy remains an upstream issue to resolve separately. Neither source file has been modified.
+The separate `fatality-ledger/fatalities-incident-register-2026-12-08.csv` contains 243 rows and 572 deaths. This is a broader source register, not a deterministic export of the canonical incident ledger. It retains two additional unresolved leads that are deliberately absent from `incidents.json`: the Dec. 1 Kyiv morning-attack lead (four deaths) and the Dec. 3 Fastiv-district apartment-building lead (one death). Those five deaths remain outside this derived dataset. The canonical JSON and Method page agree on 241 records and 567 deaths. The separate source register remains unchanged.
 
 ## Expansion method
 
-Each incident's `documented_deaths` count is expanded into that many numbered rows. Every row retains the original incident ID, event date, location, description, scope and evidence classifications, source IDs and URLs, verification date, and revision IDs.
+Each canonical incident's `documented_deaths` count is expanded into that many numbered rows. Every row retains the original incident ID, event date, location, description, scope and evidence classifications, source IDs and URLs, verification date, and revision IDs.
 
 A row is one documented death-count unit associated with an incident. It does not mean that the victim has been individually identified. No names, ages, or personal circumstances are invented.
 
@@ -25,11 +25,11 @@ A row is one documented death-count unit associated with an incident. It does no
 | non_combatant_security_personnel | 1 | Kept separately classified |
 | **Total included** | **566** | Broader documented-death dataset |
 
-One unresolved death is excluded from this expanded dataset and remains in the source register for separate review.
+One unresolved death remains in the canonical incident ledger and is excluded from this expanded dataset. The two additional unresolved leads in the separate source register, totalling five deaths, are also excluded.
 
 ## Reconciliation context
 
-The Method page reports a public running minimum of 517 through Dec. 7 and 567 documented deaths in the incident ledger. The raw arithmetic difference is 50, comprising a 49-death historical bridge plus one scope-unresolved death. The 517 public minimum and the 566 included records are different accounting measures and should not be forced into parity.
+The Method page reports a public running minimum of 517 through Dec. 7 and 567 documented deaths in the canonical incident ledger. The raw arithmetic difference is 50, comprising a 49-death historical bridge plus one scope-unresolved death. The 517 public minimum and the 566 included records are different accounting measures and should not be forced into parity.
 
 ## Mapping guidance
 
@@ -41,4 +41,4 @@ The Method page reports a public running minimum of 517 through Dec. 7 and 567 d
 
 ## Validation target
 
-The CSV should contain exactly 566 data rows, with scope totals of 489, 72, 4, and 1 as shown above. The source incident register remains unchanged.
+The CSV should contain exactly 566 data rows, with scope totals of 489, 72, 4, and 1 as shown above. The canonical incident ledger and the separate source register remain unchanged.
