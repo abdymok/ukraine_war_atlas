@@ -101,3 +101,23 @@ Mobile evidence-panel adjustment — 8 December 2026
 The phone-width selected-reference panel was increased from 38% to 55% of the map height so that a pin click exposes more of the chronology list without sending the reader below the map. This is a CSS-only refinement. It has not yet been checked on a physical phone.
 
 Latest map HTML blob after this adjustment: ebd2b3552b8a2998d31f29b7ef2a9da7e7c44693.
+
+
+
+Canonical source-record follow-through — 8 December 2026
+
+The three 7 December civilian incident records previously identified as absent from `40/main` have now been prepared in a separate branch of the chronology repository.
+
+- Chronology repository PR: https://github.com/abdymok/40/pull/197
+- Branch: `reconcile-dec-7-civilian-incidents-2026-12-08`
+- Draft PR only. Not merged.
+- Adds Kryvyi Rih (1 death), Izium (2 deaths) and Naftogaz, Kharkiv region (1 death).
+- Canonical branch currently contains 241 incident records and 567 final documented deaths.
+- Fatality-ledger validator passed.
+- Incident CSV export freshness check passed.
+- Chronology validation passed.
+- The two unresolved CSV-only records remain untouched and outside the civilian pin layer.
+
+The map's 489 fatality pin events already include these four deaths. Until PR #197 is merged with approval, the map PR's pin set and `40/main` remain intentionally out of sync at canonical-record level. Do not remove the pins or merge the map PR to conceal that state.
+
+No map HTML, live map, or `40/main` file was changed by this follow-through. The next map task remains real-browser testing with actual OCHA boundaries, followed by Safari and phone testing. Do not claim a verified interactive preview until one has actually been served and checked.
