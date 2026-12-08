@@ -1,6 +1,13 @@
 name: Map browser smoke test
 
 on:
+  push:
+    branches:
+      - fix/fatality-scope-and-opening-date-2026-12-08
+    paths:
+      - 'prototype/oct-dec-2026-fatality-ledger-regional-pins-v1.html'
+      - '.github/scripts/map-browser-smoke.cjs'
+      - '.github/workflows/map-browser-smoke.yml'
   pull_request:
     types: [opened, synchronize, reopened, edited, ready_for_review]
     branches: [main]
