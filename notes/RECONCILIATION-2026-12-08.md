@@ -163,3 +163,10 @@ After chronology PR #197 merged to 40/main, the map fatality pin events were com
 This closes the previously open four-pin / three-record canonical mismatch. It does not resolve or reclassify the two unresolved CSV-only records, which remain outside the civilian pin layer.
 
 Still outstanding: real-browser rendering and OCHA GeoJSON requests, pin-click evidence checks, slider behaviour, Safari and physical phone checks. The live map has not been changed. Do not merge map PR #2 until those tests pass and the PR mergeability state is understood.
+
+
+Automated browser test setup — 8 December 2026
+
+A Playwright Chromium smoke test has been added at .github/scripts/map-browser-smoke.cjs. It checks OCHA FeatureServer HTTP responses and boundary paths, the 489/485 fatality pin counts at 7/6 December, a fatality pin click with source link, an infrastructure mark click, date-slider filtering and the phone-width evidence panel. It saves desktop and mobile screenshots as a short-lived Actions artifact.
+
+The workflow is .github/workflows/map-browser-smoke.yml. The same workflow definition has been added to main so pull_request events can run it, and the PR branch carries the matching workflow plus the test script. This is test infrastructure only. It does not alter the live map or deploy anything. Await the Actions result before considering the map PR ready to merge.
