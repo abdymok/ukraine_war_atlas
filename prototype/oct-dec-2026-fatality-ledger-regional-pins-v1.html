@@ -17,16 +17,16 @@ input{width:100%;accent-color:var(--red)}.ticks{display:flex;justify-content:spa
 .red{color:#b72e2e}.yellow{color:#9b7418}.legend{font:12px/1.6 Arial;color:#333333}
 .note{font:11px/1.5 Arial;color:var(--muted)}#detail{white-space:pre-wrap;font:12px/1.45 Arial;color:#333333}
 footer{padding:12px 24px 18px;border-top:1px solid var(--line);font:11px/1.5 Arial;color:var(--muted);background:#ffffff}
-circle{cursor:pointer}.mark{opacity:.88}.mark:hover{opacity:1;stroke:#111;stroke-width:1}#fatalityToggle{width:auto;accent-color:#8f102b}.fatality-stain{fill:#8f102b;fill-opacity:.48;stroke:#760b25;stroke-opacity:.58;stroke-width:1.1;vector-effect:non-scaling-stroke;cursor:pointer}.fatality-stain-core{fill:#a20e32;fill-opacity:.22;stroke:none;pointer-events:none}.fatality-pin{fill:#8f102b;fill-opacity:.94;stroke:#ffffff;stroke-width:.35;vector-effect:non-scaling-stroke;cursor:pointer}
+circle{cursor:pointer}.mark{opacity:.88}.mark:hover{opacity:1;stroke:#111;stroke-width:1}.layer-switch{display:flex;gap:8px;margin:8px 0 10px}.layer-switch label{display:flex;align-items:center;gap:6px;border:1px solid #d8d8d8;padding:8px 12px;font:12px Arial;cursor:pointer}.layer-switch input{accent-color:#8f102b}.fatality-stain{fill:#8f102b;fill-opacity:.48;stroke:#760b25;stroke-opacity:.58;stroke-width:1.1;vector-effect:non-scaling-stroke;cursor:pointer}.fatality-stain-core{fill:#a20e32;fill-opacity:.22;stroke:none;pointer-events:none}.fatality-pin{fill:#8f102b;fill-opacity:.94;stroke:#ffffff;stroke-width:.35;vector-effect:non-scaling-stroke;cursor:pointer}
 @media(max-width:850px){main{grid-template-columns:1fr;padding:8px}#mapbox{height:88vw;min-height:620px;max-height:820px}svg{min-height:0}aside{grid-template-columns:1fr 1fr}.timeline,.legendbox{grid-column:1/-1}}
 @media(max-width:520px){header{padding:15px}main{padding:7px}#mapbox{height:82vw;min-height:500px;max-height:680px}svg{min-height:0}.panel{padding:9px}#date{font-size:20px}}
 </style>
-<header><div style="font:11px Arial;letter-spacing:.14em;text-transform:uppercase;color:#c6a7a0">Ukraine · 1 October — 29 December 2026</div><h1>Ninety days, accumulating</h1><p class="dek">A self-contained preview. Move the date forward. The marks remain.</p></header>
+<header><div style="font:11px Arial;letter-spacing:.14em;text-transform:uppercase;color:#c6a7a0">Ukraine · 1 October — 29 December 2026</div><h1>Ninety days, accumulating</h1><p class="dek">A self-contained preview. Move the date forward. The selected layer accumulates.</p></header>
 <main><div id="mapbox"><svg id="map" viewBox="0 0 900 650" role="img" aria-label="Map of Ukraine with official OCHA administrative boundaries and georeferenced observation marks"></svg></div>
 <aside>
 <section class="panel timeline"><h2>Move through the record</h2><div id="date">Loading…</div><div class="note">Timeline uses the date in each observation entry ID.</div><input id="slider" type="range" min="0" max="89" value="66"><div class="ticks"><span>1 Oct</span><span>1 Nov</span><span>1 Dec</span><span>29 Dec</span></div>
 <div class="counts"><div class="count"><b id="records">—</b><span>Records to date</span></div><div class="count"><b id="mapped">—</b><span>With map reference</span></div><div class="count"><b class="red" id="red">—</b><span>Physical damage</span></div><div class="count"><b class="yellow" id="yellow">—</b><span>Other recorded roles</span></div><div class="count"><b id="marks">—</b><span>Reference marks</span></div><div class="count"><b id="unmapped">—</b><span>Not plotted observations</span></div><div class="count"><b id="fatalityDeaths">—</b><span>Civilian deaths</span></div><div class="count"><b id="fatalityPins">—</b><span>Crimson pins</span></div><div class="count"><b id="fatalityUnmapped">—</b><span>Deaths not represented by pins</span></div></div></section>
-<section class="panel legendbox"><h2>Reading the marks</h2><div class="legend">🔴 Red dots · physically damaged, as recorded<br>🟡 Yellow dots · reported target, service or operational effect, or context<br>🩸 Crimson stains · cumulative civilian fatalities</div><label class="legend" style="display:block;margin-top:8px"><input id="fatalityToggle" type="checkbox" checked> Show crimson fatality pins (1 pin = 3 deaths)</label><p class="note">Each crimson pin represents three documented civilian deaths accumulated in that region. Pins sit at OCHA ADM1 representative points, not impact locations. Regional remainders stay in the death counter but do not form a full pin. One death in Khmelnytsky region also remains unpinned because this geography batch has no ADM1 reference point for it.</p><p class="note">This is a schematic outline for orientation, not an administrative boundary map. Each pinprick is one observation. Pinpricks sharing a reference point are spread around it only for legibility. Their displayed positions are not separate impact coordinates. A mark is not proof of a hit.</p></section>
+<section class="panel legendbox"><h2>Map layer</h2><div class="layer-switch" role="group" aria-label="Choose one map layer"><label><input type="radio" name="mapLayer" value="infrastructure" checked> Infrastructure</label><label><input type="radio" name="mapLayer" value="fatalities"> Fatalities</label></div><div id="layerLegend" class="legend">🔴 Red dots · physically damaged, as recorded<br>🟡 Yellow dots · reported target, service or operational effect, or context</div><p id="layerNote" class="note">Each pinprick is one observation. Pinpricks sharing a reference point are spread around it only for legibility. Their displayed positions are not separate impact coordinates. A mark is not proof of a hit.</p><p class="note">Fatality view: each crimson pin represents three documented civilian deaths accumulated in that region. Pins sit at OCHA ADM1 representative points, not impact locations. Regional remainders remain in the death counter. One death in Khmelnytsky region has no ADM1 reference point in this geography batch.</p></section>
 <section class="panel"><h2>Selected reference</h2><div id="detail" class="note">Select a mark to inspect its observation records.</div></section>
 </aside></main>
 <footer>Observation snapshot: latest entry date 6 December 2026. Fatality layer: 8 December 2026 civilian incident register, 489 documented deaths across 236 incidents, with 156 regional pins (three deaths per pin). 1 death is not region-plotted because its region reference is unavailable. Source: 40/fatality-ledger and reviewed OCHA ADM1 geography. This preview loads the archived OCHA COD-AB v05 ADM0 and ADM1 boundaries directly from the public OCHA service. No API key is required. An internet connection is needed for the boundaries.</footer>
@@ -115,7 +115,7 @@ function render(){
   const fatalityDeaths=FATALITY_DAILY.filter(x=>x.date<=selected).reduce((a,x)=>a+x.deaths,0)
     +FATALITY_UNMAPPED_DAILY.filter(x=>x.date<=selected).reduce((a,x)=>a+x.deaths,0);
   const fatalityUnmapped=fatalityDeaths-fatalityVisible.length*3;
-  if(document.getElementById('fatalityToggle').checked){
+  const selectedLayer=document.querySelector('input[name="mapLayer"]:checked').value;\n  const isFatalities=selectedLayer==='fatalities';\n  document.getElementById('layerLegend').innerHTML=isFatalities?'🩸 Crimson pins · cumulative civilian fatalities':'🔴 Red dots · physically damaged, as recorded<br>🟡 Yellow dots · reported target, service or operational effect, or context';\n  document.getElementById('layerNote').textContent=isFatalities?'One crimson pin represents three documented civilian deaths. Pins are regional reference points, not impact locations.':'Each pinprick is one observation. Shared reference points are spread for legibility. A mark is not proof of a hit.';\n  if(isFatalities){
     const pins=el('g',{class:'fatality-stains','aria-label':'Regional cumulative civilian fatality pins'});
     svg.insertBefore(pins,boundaryLayer.nextSibling);
     const byRegion=new Map();
@@ -137,6 +137,7 @@ function render(){
   document.getElementById('fatalityDeaths').textContent=fatalityDeaths.toLocaleString('en-GB');
   document.getElementById('fatalityPins').textContent=fatalityVisible.length.toLocaleString('en-GB');
   document.getElementById('fatalityUnmapped').textContent=fatalityUnmapped.toLocaleString('en-GB');
+  if(!isFatalities){
   const layer=el('g',{class:'marks'});
   for(const [key,items] of groups){
     const [lat,lon]=key.split(',').map(Number),[x,y]=xy([lon,lat]);
@@ -156,6 +157,7 @@ function render(){
   document.getElementById('yellow').textContent=mapped.filter(o=>o.observation_role!=='physically_damaged').length.toLocaleString('en-GB');
   document.getElementById('marks').textContent=count.toLocaleString('en-GB');
   document.getElementById('unmapped').textContent=(vis.length-mapped.length).toLocaleString('en-GB');
+  }
 }
-document.getElementById('slider').addEventListener('input',render);document.getElementById('fatalityToggle').addEventListener('change',render);render();
+document.getElementById('slider').addEventListener('input',render);document.querySelectorAll('input[name="mapLayer"]').forEach(input=>input.addEventListener('change',render));render();
 </script></html>
