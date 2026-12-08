@@ -115,7 +115,11 @@ function render(){
   const fatalityDeaths=FATALITY_DAILY.filter(x=>x.date<=selected).reduce((a,x)=>a+x.deaths,0)
     +FATALITY_UNMAPPED_DAILY.filter(x=>x.date<=selected).reduce((a,x)=>a+x.deaths,0);
   const fatalityUnmapped=fatalityDeaths-fatalityVisible.length*3;
-  const selectedLayer=document.querySelector('input[name="mapLayer"]:checked').value;\n  const isFatalities=selectedLayer==='fatalities';\n  document.getElementById('layerLegend').innerHTML=isFatalities?'🩸 Crimson pins · cumulative civilian fatalities':'🔴 Red dots · physically damaged, as recorded<br>🟡 Yellow dots · reported target, service or operational effect, or context';\n  document.getElementById('layerNote').textContent=isFatalities?'One crimson pin represents three documented civilian deaths. Pins are regional reference points, not impact locations.':'Each pinprick is one observation. Shared reference points are spread for legibility. A mark is not proof of a hit.';\n  if(isFatalities){
+  const selectedLayer=document.querySelector('input[name="mapLayer"]:checked').value;
+  const isFatalities=selectedLayer==='fatalities';
+  document.getElementById('layerLegend').innerHTML=isFatalities?'🩸 Crimson pins · cumulative civilian fatalities':'🔴 Red dots · physically damaged, as recorded<br>🟡 Yellow dots · reported target, service or operational effect, or context';
+  document.getElementById('layerNote').textContent=isFatalities?'One crimson pin represents three documented civilian deaths. Pins are regional reference points, not impact locations.':'Each pinprick is one observation. Shared reference points are spread for legibility. A mark is not proof of a hit.';
+  if(isFatalities){
     const pins=el('g',{class:'fatality-stains','aria-label':'Regional cumulative civilian fatality pins'});
     svg.insertBefore(pins,boundaryLayer.nextSibling);
     const byRegion=new Map();
