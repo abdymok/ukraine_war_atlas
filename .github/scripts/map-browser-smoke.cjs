@@ -1,4 +1,4 @@
-const { chromium } = require('playwright');
+const { chromium, webkit } = require('playwright');
 
 (async () => {
   const browser = await chromium.launch({ headless: true });
@@ -75,6 +75,37 @@ const { chromium } = require('playwright');
     await page.screenshot({ path: 'map-browser-smoke-desktop.png', fullPage: true });
 
     if (pageErrors.length) throw new Error('Browser JavaScript errors: ' + pageErrors.join(' | '));
+    await browser.close();
+
+    const webkitBrowser = await webkit.launch({ headless: true });
+    const webkitPage = await webkitBrowser.newPage({
+      viewport: { width: 414, height: 896 },
+      deviceScaleFactor: 2,
+      isMobile: true,
+      hasTouch: true
+    });
+    const webkitErrors = [];
+    webkitPage.on('pageerror', error => webkitErrors.push(error.message));
+    await webkitPage.goto('http://127.0.0.1:8765/prototype/oct-dec-2026-fatality-ledger-regional-pins-v1.html', {
+      waitUntil: 'domcontentloaded',
+      timeout: 30000
+    });
+    await webkitPage.waitForFunction(() =>
+      document.querySelectorAll('g[aria-label="OCHA administrative boundaries"] path').length >= 28,
+      null,
+      { timeout: 90000 }
+    );
+    await webkitPage.locator('input[name="mapLayer"][value="fatalities"]').check();
+    await webkitPage.waitForFunction(() => document.querySelectorAll('.fatality-pin').length === 489);
+    await webkitPage.locator('.fatality-pin').last().click();
+    await webkitPage.waitForFunction(() => document.getElementById('detailPanel').hidden === false);
+    const webkitPanel = await webkitPage.locator('#detailPanel').boundingBox();
+    if (!webkitPanel || webkitPanel.width > 414 || webkitPanel.height < 80) {
+      throw new Error('WebKit mobile evidence panel is not visible or does not fit the viewport');
+    }
+    if (webkitErrors.length) throw new Error('WebKit JavaScript errors: ' + webkitErrors.join(' | '));
+    await webkitPage.screenshot({ path: 'map-browser-smoke-webkit-mobile.png', fullPage: true });
+    await webkitBrowser.close();
 
     console.log(JSON.stringify({
       result: 'PASS',
@@ -85,8 +116,10 @@ const { chromium } = require('playwright');
       fatalityPinClick: 'passed',
       infrastructureMarkClick: 'passed',
       sliderFiltering: 'passed',
-      mobilePanel: 'passed',
-      pageErrors
+      chromiumMobilePanel: 'passed',
+      webkitMobilePanel: 'passed',
+      pageErrors,
+      webkitErrors
     }, null, 2));
   } finally {
     await browser.close();
