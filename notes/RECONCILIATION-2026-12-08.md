@@ -197,6 +197,6 @@ Final map release — 8 December 2026
 - The map now uses transparent, enlarged hit targets for each pin and infrastructure mark. Visible marks retain their previous size and colour. Keyboard Enter/Space activation is also supported. The OCHA boundary layer is non-interactive.
 - Exact fatality parity against 40/main remains 489 pins / 236 incidents = 236 civilian records / 489 deaths, with no missing IDs, extra IDs or per-incident count mismatches.
 - A physical iPhone Safari check has not been performed. WebKit mobile emulation passed. Check the published page on the iPhone 11 when practical, particularly the evidence panel scroll and tap targets.
-- GitHub Pages deployment for the map merge started as run 48005415686. Record its final result and verify the live URL before calling publication complete.
+- GitHub Pages deployment completed successfully in run 48005474034 for main commit 99cef2021514f5df3eaa94de1e05e32e026f858a. The deployed map HTML on main is blob 587c81f2d96d662657df478ea491bb9fe2cf4e40, including the enlarged hit targets and non-interactive OCHA boundary group. Live URL: https://abdymok.github.io/ukraine_war_atlast/prototype/oct-dec-2026-fatality-ledger-regional-pins-v1.html. The earlier run 48005415686 was cancelled when the final release note commit superseded it.
 
 Live map target: https://abdymok.github.io/ukraine_war_atlast/prototype/oct-dec-2026-fatality-ledger-regional-pins-v1.html
