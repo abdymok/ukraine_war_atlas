@@ -8,19 +8,22 @@ on:
       - 'prototype/oct-dec-2026-fatality-ledger-regional-pins-v1.html'
       - '.github/scripts/map-browser-smoke.cjs'
       - '.github/workflows/map-browser-smoke.yml'
+  issue_comment:
+    types: [created]
 
 permissions:
   contents: read
 
 jobs:
   browser-smoke:
+    if: github.event_name == 'pull_request' || (github.event.issue.number == 2 && contains(github.event.comment.body, '/run-map-smoke'))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Check out the pull request branch
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.ref }}
+          ref: ${{ github.event.pull_request.head.ref || 'fix/fatality-scope-and-opening-date-2026-12-08' }}
 
       - name: Set up Node
         uses: actions/setup-node@v4
