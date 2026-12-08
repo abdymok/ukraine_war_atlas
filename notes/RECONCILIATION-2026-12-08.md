@@ -94,3 +94,10 @@ Next session start here:
 2. Do not repeat the fatality-ID or Kyiv entry-count comparison unless one of the source blobs changes.
 3. Arrange a real browser test of the branch HTML. First test boundary loading, then a fatality pin click, an infrastructure mark click, slider movement and both mobile breakpoints.
 4. Compare the rendered result with Claude's review before further styling. Do not merge or deploy without explicit approval.
+
+
+Mobile evidence-panel adjustment — 8 December 2026
+
+The phone-width selected-reference panel was increased from 38% to 55% of the map height so that a pin click exposes more of the chronology list without sending the reader below the map. This is a CSS-only refinement. It has not yet been checked on a physical phone.
+
+Latest map HTML blob after this adjustment: eb d2b3552b8a2998d31f29b7ef2a9da7e7c44693 (remove the space after "eb" when using the SHA: ebd2b3552b8a2998d31f29b7ef2a9da7e7c44693).
