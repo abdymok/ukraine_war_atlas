@@ -243,8 +243,8 @@ function render(){
         addLine('Date:',o.date);
         addLine('Observation:',o.observation_id);
         addLine('Geography:',o.geography_text);
-        addLine('Evidence:',o.evidence_text);
-        addLine('Attribution:',o.attribution);
+        addLine('Evidence:',o.evidence_text||'No evidence wording recorded.');
+        addLine('Attribution:',o.attribution||'Not specified in the source entry.');
         addLine('Sector:',(o.sector_ids||[]).join(', '));
         addLine('Asset type:',o.asset_type_id);
         addLine('Review notes:',o.notes);
