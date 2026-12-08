@@ -207,10 +207,13 @@ function render(){
       items.forEach((p,i)=>{
         const angle=i*2.399963229728653,spread=2.2*Math.sqrt(i);
         const cx=x+Math.cos(angle)*spread,cy=y+Math.sin(angle)*spread;
-        const dot=el('circle',{cx,cy,r:1.9,fill:'#8f102b','fill-opacity':.94,stroke:'#ffffff','stroke-width':.35,class:'fatality-pin'},pins);
-        const tip=el('title',{},dot);
+        const hit=el('circle',{cx,cy,r:6,fill:'transparent',stroke:'transparent','stroke-width':8,'pointer-events':'all',class:'fatality-hit',role:'button',tabindex:0,'aria-label':p.region+' · '+p.date+' · '+p.incident_id},pins);
+        const tip=el('title',{},hit);
         tip.textContent=p.region+' · '+p.date+' · one documented civilian death · '+p.incident_id+' · regional reference, not impact point';
-        dot.addEventListener('click',()=>showRegionChronology(p,selected));
+        const dot=el('circle',{cx,cy,r:1.9,fill:'#8f102b','fill-opacity':.94,stroke:'#ffffff','stroke-width':.35,'pointer-events':'none',class:'fatality-pin'},pins);
+        const openPin=()=>showRegionChronology(p,selected);
+        hit.addEventListener('click',openPin);
+        hit.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openPin();}});
       });
     }
   }
@@ -222,13 +225,16 @@ function render(){
       const angle=i*2.399963229728653,spread=3.6*Math.sqrt(i);
       const cx=x+Math.cos(angle)*spread,cy=y+Math.sin(angle)*spread;
       const kind=o.observation_role==='physically_damaged'?'red':'yellow';
-      const dot=el('circle',{cx,cy,r:2.2,fill:kind==='red'?'#ff2020':'#ffd21f','fill-opacity':1,stroke:'#ffffff','stroke-width':.45,class:'mark'},layer);
-      const tip=el('title',{},dot);
+      const hit=el('circle',{cx,cy,r:6,fill:'transparent',stroke:'transparent','stroke-width':8,'pointer-events':'all',class:'mark-hit',role:'button',tabindex:0,'aria-label':o.date+' · '+o.observation_role+' · '+o.observation_id},layer);
+      const tip=el('title',{},hit);
       tip.textContent=o.date+' · '+o.observation_role+' · '+o.observation_id;
-      dot.addEventListener('click',()=>{
+      const dot=el('circle',{cx,cy,r:2.2,fill:kind==='red'?'#ff2020':'#ffd21f','fill-opacity':1,stroke:'#ffffff','stroke-width':.45,'pointer-events':'none',class:'mark'},layer);
+      const openMark=()=>{
         document.getElementById('detail').textContent=o.date+' · '+o.observation_role+'\\n'+o.observation_id+'\\n'+o.geography_text+'\\n'+(o.evidence_text||'');
         document.getElementById('detailPanel').hidden=false;
-      });
+      };
+      hit.addEventListener('click',openMark);
+      hit.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openMark();}});
     });
   }
   }
