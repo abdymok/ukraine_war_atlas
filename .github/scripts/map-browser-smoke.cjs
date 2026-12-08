@@ -57,8 +57,14 @@ const { chromium, webkit } = require('playwright');
     await page.locator('.mark-hit').last().click();
     await page.waitForFunction(() => document.getElementById('detailPanel').hidden === false);
     const infrastructureDetail = await page.locator('#detail').innerText();
-    if (!infrastructureDetail.includes('obs-')) {
-      throw new Error('Infrastructure mark click did not show its observation ID');
+    const infrastructureLinks = await page.locator('#detail a[href]').count();
+    const chronologyLinks = await page.locator('#detail a[href*="critical-infrastructure-damage.html"]').count();
+    if (!infrastructureDetail.includes('obs-') ||
+        !infrastructureDetail.includes('Evidence:') ||
+        !infrastructureDetail.includes('Attribution:') ||
+        infrastructureLinks < 2 ||
+        chronologyLinks < 1) {
+      throw new Error('Infrastructure evidence panel is missing observation details, source links or chronology link');
     }
 
     await page.setViewportSize({ width: 390, height: 844 });
