@@ -32,7 +32,7 @@ const { chromium } = require('playwright');
 
     await page.locator('input[name="mapLayer"][value="fatalities"]').check();
     await page.waitForFunction(() => document.querySelectorAll('.fatality-pin').length === 489);
-    const pin = page.locator('.fatality-pin').first();
+    const pin = page.locator('.fatality-pin').last();
     await pin.click();
     await page.waitForFunction(() => document.getElementById('detailPanel').hidden === false);
     const fatalityDetail = await page.locator('#detail').innerText();
@@ -54,7 +54,7 @@ const { chromium } = require('playwright');
 
     await page.locator('input[name="mapLayer"][value="infrastructure"]').check();
     await page.waitForFunction(() => document.querySelectorAll('.mark').length > 0);
-    await page.locator('.mark').first().click();
+    await page.locator('.mark').last().click();
     await page.waitForFunction(() => document.getElementById('detailPanel').hidden === false);
     const infrastructureDetail = await page.locator('#detail').innerText();
     if (!infrastructureDetail.includes('obs-')) {
@@ -63,7 +63,7 @@ const { chromium } = require('playwright');
 
     await page.setViewportSize({ width: 390, height: 844 });
     await page.locator('input[name="mapLayer"][value="fatalities"]').check();
-    await page.locator('.fatality-pin').first().click();
+    await page.locator('.fatality-pin').last().click();
     const panelBox = await page.locator('#detailPanel').boundingBox();
     const mapBox = await page.locator('#mapbox').boundingBox();
     if (!panelBox || !mapBox || panelBox.width > 390 || panelBox.height < 80) {
