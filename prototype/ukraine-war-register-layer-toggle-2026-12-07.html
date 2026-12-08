@@ -164,7 +164,9 @@ function render(){
           const urls=allUrls.length?'\nSources: '+[...new Set(allUrls)].join('\n'):'';
           const precision='\nReference precision: '+ref.precision+'\nReference source: '+ref.source;
           const allocationNote=allocation.note?'\nAllocation: '+allocation.note:'';
-          const fatalityClass=incident.scope_classification==='mixed_non_combatant'?'documented mixed non-combatant fatalities':'documented civilian deaths';\n          const visualScale=deathsPerDot>1?'\nMap scale: one crimson pin represents '+deathsPerDot+' documented fatalities.':'\nMap scale: one crimson pin represents one documented civilian death.';\n          document.getElementById('detail').textContent=incident.incident_date+' · '+ref.label+district+'\n'+allocation.documented_deaths+' '+fatalityClass+' allocated to this reference in the incident'+visualScale+'\n'+incident.incident_description+allocationNote+'\nGeographic reference: '+ref.label+' ('+ref.pcode+', '+ref.level+')'+precision+'\nThis is a geographic reference, not an incident-impact coordinate.\nIncident ID: '+incident.incident_id+urls;
+          const fatalityClass=incident.scope_classification==='mixed_non_combatant'?'documented mixed non-combatant fatalities':'documented civilian deaths';
+          const visualScale=deathsPerDot>1?'\nMap scale: one crimson pin represents '+deathsPerDot+' documented fatalities.':'\nMap scale: one crimson pin represents one documented civilian death.';
+          document.getElementById('detail').textContent=incident.incident_date+' · '+ref.label+district+'\n'+allocation.documented_deaths+' '+fatalityClass+' allocated to this reference in the incident'+visualScale+'\n'+incident.incident_description+allocationNote+'\nGeographic reference: '+ref.label+' ('+ref.pcode+', '+ref.level+')'+precision+'\nThis is a geographic reference, not an incident-impact coordinate.\nIncident ID: '+incident.incident_id+urls;
         });
       });
     }
